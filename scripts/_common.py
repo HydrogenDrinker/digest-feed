@@ -78,6 +78,22 @@ def read_titles(path):
     return df
 
 
+def first_dates(df):
+    """Recover first-submission dates. arXiv's OAI `created` moves when a paper is revised, so old papers look new.
+    New-style ids are issued in order, so a paper's first date is close to that of its neighbours: the 25th percentile
+    of `created` over the 101 nearest ids of the same month. `created` is kept if at most 3 days later than that,
+    otherwise replaced. Papers whose id is older than the stored history are dropped (they are only revisions)."""
+    df = df.sort_values("created").drop_duplicates("id")
+    df = df[df.id.str.match(r"^\d{4}\.\d{5}$")]
+    ym = "20" + df.id.str[:2] + "-" + df.id.str[2:4]
+    df = df[ym >= df.created.min()[:7]].sort_values("id").reset_index(drop=True)
+    o = pd.to_datetime(df.created).map(pd.Timestamp.toordinal)
+    est = o.groupby(df.id.str[:4]).transform(lambda s: s.rolling(101, center=True, min_periods=1).quantile(.25))
+    fix = {int(e): pd.Timestamp.fromordinal(int(e)).strftime("%Y-%m-%d") for e in est.unique()}
+    df["created"] = df.created.where(o <= est + 3, est.map(lambda e: fix[int(e)]))
+    return df
+
+
 # ---------- title phrases (shared tokenisation; see metrics_and_methods.md) ----------
 STOP_LIGHT = set("a an the of for and in on with to via from by as at is are be using towards toward into over under "
                  "through we our its it this that their beyond between can do does how what when why which without".split())

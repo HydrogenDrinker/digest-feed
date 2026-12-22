@@ -32,7 +32,7 @@ a = p.parse_args()
 D = out_dir(a, "digests"); end = dt.date.fromisoformat(a.end)
 
 files = [Path(f) for f in a.titles] if a.titles else sorted((ROOT / "trends" / "arxiv").glob("arxiv_titles_v1_*.csv"))
-m = pd.concat([read_titles(f) for f in files]).drop_duplicates("id", keep="last")
+m = first_dates(pd.concat([read_titles(f) for f in files]))
 cs = m[m.primary_cat.str.startswith("cs.", na=False)].copy()
 first = dt.date.fromisoformat(cs.created.min())
 avail = ((end - first).days + 1) // 7
@@ -41,6 +41,7 @@ if nprior < 3:
     sys.exit(f"only {avail} full weeks of titles before {end}; need at least {a.recent + 3}")
 W = a.recent + nprior
 cs["wk"] = cs.created.map(lambda s: (end - dt.date.fromisoformat(s)).days // 7)      # 0 = latest week
+last_year = cs[(cs.wk >= 52) & (cs.wk < 52 + W)]
 cs = cs[(cs.wk >= 0) & (cs.wk < W)].reset_index(drop=True)
 wk = cs.wk.to_numpy(); rec, pri = list(range(a.recent)), list(range(a.recent, W))
 n_wk = np.bincount(wk, minlength=W)
@@ -92,6 +93,14 @@ size = np.array([np.bincount(cc[~isrec], minlength=nc), np.bincount(cc[isrec], m
 P = np.zeros((len(terms), nc)); q0 = pairs[~isrec[pairs[:, 0]]]; np.add.at(P, (q0[:, 1], cc[q0[:, 0]]), 1)
 expected = (P * np.divide(size[1], size[0], out=np.zeros(nc), where=size[0] > 0)).sum(1)[k]
 out["mix_adj_ratio"] = np.divide(x, expected, out=np.full(len(k), np.nan), where=expected > 0)
+if last_year.wk.nunique() == W:              # same weeks a year earlier: is the rise seasonal, and is the level higher?
+    lyn = [(last_year.wk < 52 + a.recent).sum(), (last_year.wk >= 52 + a.recent).sum()]
+    ly = [Counter(), Counter()]
+    for g, w in zip(last_year.title.map(title_grams), last_year.wk):
+        ly[int(w >= 52 + a.recent)].update(g)
+    s1, s0 = [np.array([(c[t] + .5) / N for t in out.phrase]) for c, N in zip(ly, lyn)]
+    out["last_year_ratio"] = s1 / s0
+    out["vs_last_year"] = ((x + .5) / n[rec].sum()) / s1
 out = out.sort_values(["q", "phrase"]); out.to_csv(D / f"arxiv_title_trends_{end}.csv", index=False, float_format="%.4g")
 
 rng = np.random.default_rng(1); MN = range(8, 41); hits, nulls = [], {v: [] for v in MN}

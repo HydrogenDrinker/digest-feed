@@ -163,7 +163,7 @@ def arxiv_backfill(start):
 
 def titles():
     fs = sorted((ROOT / "trends" / "arxiv").glob("arxiv_titles_v1_*.csv"))
-    return pd.concat([read_titles(f) for f in fs]).drop_duplicates("id", keep="last").reset_index(drop=True)
+    return first_dates(pd.concat([read_titles(f) for f in fs]))
 
 
 # ---------- attention ----------
@@ -280,15 +280,15 @@ def weekly_brief(end):
     c = cs[(wk >= 0) & (wk < 4)].assign(wk=wk).pivot_table(index="primary_cat", columns="wk", values="id", aggfunc="count", fill_value=0)
     c = c.reindex(columns=range(4), fill_value=0); tot = c.sum(); top = c.sum(axis=1).sort_values(ascending=False).head(15).index
     out += ["## Volume: arXiv cs.* (papers, share of cs.*)", table(
-        [(k, *[f"{c.loc[k, w]:,} ({100 * c.loc[k, w] / max(tot[w], 1):.1f}%)" for w in (3, 2, 1, 0)]) for k in top]
-        + [("**all cs.\\***", *[f"{tot[w]:,}" for w in (3, 2, 1, 0)])], ["category", "3 weeks earlier", "2 earlier", "1 earlier", "this week"])]
+        [(k, *[f"{c.loc[k, w]:,} ({100 * c.loc[k, w] / max(tot[w], 1):.1f}%)" for w in (3, 2, 1, 0)], f"{100 * (cs[wk == 52].primary_cat == k).mean():.1f}%") for k in top]
+        + [("**all cs.\\***", *[f"{tot[w]:,}" for w in (3, 2, 1, 0)], f"{(wk == 52).sum():,}")], ["category", "3 weeks earlier", "2 earlier", "1 earlier", "this week", "same week last year"])]
     f, g = dg / f"arxiv_title_trends_{end}.csv", dg / f"arxiv_title_trends_{end}_calibration.json"
     if f.exists() and g.exists():
         t, cal = pd.read_csv(f), json.loads(g.read_text())
-        t = t[t.candidate]
+        t = t[t.candidate]; ly = "last_year_ratio" in t
         out += [f"## Title trends: last {cal['recent_weeks']} weeks vs {cal['prior_weeks']} before",
-                table([(esc(r.phrase), r.recent_titles, r.prior_titles, f"{r.share_ratio:.2f}x", f"{r.mix_adj_ratio:.2f}x", f"{r.q:.3f}") for r in t.head(25).itertuples()],
-                      ["phrase", "recent", "before", "share ratio", "ratio within categories", "q"]) if len(t) else "No candidates.",
+                table([(esc(r.phrase), r.recent_titles, r.prior_titles, f"{r.share_ratio:.2f}x", f"{r.mix_adj_ratio:.2f}x", *((f"{r.last_year_ratio:.2f}x", f"{r.vs_last_year:.1f}x") if ly else ()), f"{r.q:.3f}") for r in t.head(25).itertuples()],
+                      ["phrase", "recent", "before", "share ratio", "ratio within categories", *(("same rise last year", "level vs last year") if ly else ()), "q"]) if len(t) else "No candidates.",
                 f"{len(t)} candidates, not confirmed trends (q < 0.10 of {cal['phrases_tested']:,} phrases). False-alarm check: {cal['shuffled_runs_with_a_hit']:.0%} of shuffled runs had any hit. "
                 "A ratio within categories near 1 means the phrase only followed a wave of papers in one category. Other seasonality is not removed."]
         nt = pd.read_csv(dg / f"arxiv_new_terms_{end}.csv")
