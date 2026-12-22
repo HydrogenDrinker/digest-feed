@@ -10,7 +10,9 @@ digests found nothing. This compares the latest --recent weeks with up to --prio
      10% as many hits; if none qualifies the list is empty
   5. calibration: the same test on shuffled papers and on swapped weeks
 Outputs (digests/): arxiv_title_trends_<end>.csv, arxiv_new_terms_<end>.csv, arxiv_title_trends_<end>_calibration.json
-Seasonality (conference deadlines) is NOT removed; that needs the same weeks a year earlier.
+mix_adj_ratio = recent count / count expected if every category had kept its earlier phrase rate. Near 1 means the
+phrase moved only because some category (say cs.CV after a deadline) posted more papers.
+Seasonality (conference deadlines) is otherwise NOT removed; that needs the same weeks a year earlier.
 Formulas: ../notes/metrics_and_methods.md, section "arxiv_title_trends". No network needed.
 """
 import itertools
@@ -85,6 +87,11 @@ out = pd.DataFrame({"phrase": [terms[i] for i in k], "recent_titles": x.astype(i
                     "recent_pct": 100 * x / n[rec].sum(), "prior_pct": 100 * y / n[pri].sum(), "z": zz, "z_adj": za, "q": qv})
 out["share_ratio"] = ((x + .5) / n[rec].sum()) / ((y + .5) / n[pri].sum())
 out["candidate"] = out.q < a.q
+cat = cs.primary_cat.astype("category"); cc = cat.cat.codes.to_numpy(); nc = len(cat.cat.categories); isrec = wk < a.recent
+size = np.array([np.bincount(cc[~isrec], minlength=nc), np.bincount(cc[isrec], minlength=nc)], float)
+P = np.zeros((len(terms), nc)); q0 = pairs[~isrec[pairs[:, 0]]]; np.add.at(P, (q0[:, 1], cc[q0[:, 0]]), 1)
+expected = (P * np.divide(size[1], size[0], out=np.zeros(nc), where=size[0] > 0)).sum(1)[k]
+out["mix_adj_ratio"] = np.divide(x, expected, out=np.full(len(k), np.nan), where=expected > 0)
 out = out.sort_values(["q", "phrase"]); out.to_csv(D / f"arxiv_title_trends_{end}.csv", index=False, float_format="%.4g")
 
 rng = np.random.default_rng(1); MN = range(8, 41); hits, nulls = [], {v: [] for v in MN}
@@ -109,4 +116,4 @@ cal = {"end": str(end), "recent_weeks": a.recent, "prior_weeks": nprior, "papers
        "new_terms_at_10_real_vs_shuffled": [len(new_terms(X, 10)), float(np.mean(nulls[10]))]}
 (D / f"arxiv_title_trends_{end}_calibration.json").write_text(json.dumps(cal, indent=1), encoding="utf-8")
 print(json.dumps(cal, indent=1))
-print(out[out.candidate][["phrase", "recent_titles", "prior_titles", "share_ratio", "z_adj", "q"]].round(3).to_string(index=False))
+print(out[out.candidate][["phrase", "recent_titles", "prior_titles", "share_ratio", "mix_adj_ratio", "z_adj", "q"]].round(3).to_string(index=False))

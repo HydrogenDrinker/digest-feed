@@ -7,6 +7,8 @@
 Rules:
 - Keep volume (counts, shares), attention (upvotes, points, stars) and impact (citations, FWCI) separate.
 - List only papers that appear in this data or in a record you retrieved, with the link. No citations from memory.
+- OpenAlex replaced its topic classifier on 2026-10-06 and moved 1,001 topics between subfields in November 2026. Never
+  compare OpenAlex numbers from scans before 2026-12 with later ones; see `trends/scope_changes.md` for later moves.
 - Compare shares, not raw counts. Leave out the partial current year. The last 3-4 days of arXiv are incomplete.
 - Title-trend rows are candidates. Check conference deadlines before calling one a trend.
 - Deep cuts come from `trends/quiet_fields_*.csv`: skip `off_field` rows and any with `deep_cut_done`, and check `top5_author_share_sum`.

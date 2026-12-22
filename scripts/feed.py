@@ -287,10 +287,10 @@ def weekly_brief(end):
         t, cal = pd.read_csv(f), json.loads(g.read_text())
         t = t[t.candidate]
         out += [f"## Title trends: last {cal['recent_weeks']} weeks vs {cal['prior_weeks']} before",
-                table([(esc(r.phrase), r.recent_titles, r.prior_titles, f"{r.share_ratio:.2f}x", f"{r.q:.3f}") for r in t.head(25).itertuples()],
-                      ["phrase", "recent", "before", "share ratio", "q"]) if len(t) else "No candidates.",
+                table([(esc(r.phrase), r.recent_titles, r.prior_titles, f"{r.share_ratio:.2f}x", f"{r.mix_adj_ratio:.2f}x", f"{r.q:.3f}") for r in t.head(25).itertuples()],
+                      ["phrase", "recent", "before", "share ratio", "ratio within categories", "q"]) if len(t) else "No candidates.",
                 f"{len(t)} candidates, not confirmed trends (q < 0.10 of {cal['phrases_tested']:,} phrases). False-alarm check: {cal['shuffled_runs_with_a_hit']:.0%} of shuffled runs had any hit. "
-                "Conference seasonality is not removed."]
+                "A ratio within categories near 1 means the phrase only followed a wave of papers in one category. Other seasonality is not removed."]
         nt = pd.read_csv(dg / f"arxiv_new_terms_{end}.csv")
         out += ["**New terms:** " + (", ".join(f"{esc(r.phrase)} ({r.recent_titles})" for r in nt.itertuples()) or "none above chance.")]
     out += ["## Attention, last 7 days (not impact)", attention_md(TODAY - D(days=7), TODAY, 15)]
@@ -300,7 +300,7 @@ def weekly_brief(end):
         out += [f"## New surveys ({len(s)}; about 10% are false positives, check by eye)", table(
             [(r.date, f"[{esc(r.title)}]({r.link})", esc(r.venue), esc(r.topic_name)) for r in s.itertuples()], ["date", "survey", "venue", "topic"])]
     lab = newest("trends", "cs_topic_trend_labels_*.csv"); qf = sorted((ROOT / "trends").glob("quiet_fields_*.csv"))
-    out += ["## OpenAlex tables in use", f"- Rising topics: `trends/{lab.name}`" + (f"\n- Deep-cut candidates: `trends/{qf[-1].name}`" if qf else "")]
+    out += ["## OpenAlex tables in use", *filter(None, [load_state().get("scope_note")]), f"- Rising topics: `trends/{lab.name}`" + (f"\n- Deep-cut candidates: `trends/{qf[-1].name}`" if qf else "")]
     (dg / f"weekly_{end}.md").write_text("\n\n".join(out) + "\n", encoding="utf-8")
 
 
@@ -322,24 +322,32 @@ def openalex_scan():
         raise RuntimeError(f"implausible CS total for {y}: {n[y].sum()}")
     imp = H["tr_impact"](years="2014-2020", fwci_cut=2)
     lab = H["tr_classify"](n, imp, last_complete=y).join(names)
+    old = pd.read_csv(newest("trends", "cs_topic_year_counts_*.csv"), index_col=0)
+    gone, new = old.index.difference(n.index), n.index.difference(old.index)
+    note = ""
+    if len(gone) + len(new) > 5:                 # OpenAlex moves topics between fields; shares then are not comparable
+        note = f"{TODAY}: OpenAlex moved topics ({len(gone)} left CS, {len(new)} joined). Do not compare OpenAlex numbers with earlier scans."
+        with open(T / "scope_changes.md", "a", encoding="utf-8") as fh:
+            fh.write(f"## {note}\n\nLeft: " + "; ".join(f"{i} {old.topic[i]}" for i in gone) + "\n\nJoined: " + "; ".join(f"{i} {names[i]}" for i in new) + "\n\n")
+    save_state(scope_note=note)
     n.insert(0, "topic", names.reindex(n.index)); n.to_csv(T / f"cs_topic_year_counts_2016-{TODAY.year}.csv")
     lab.to_csv(T / f"cs_topic_trend_labels_{TODAY:%Y-%m}.csv")
 
 
-# Topics that sampled cs.RO papers map to (fields/arxiv_openalex_map_sample.csv, 2026-10). The CS scan misses all but two.
-ROBOTICS = {"T10653": "Eng", "T10879": "Eng", "T11099": "Eng", "T10191": "Eng", "T10868": "Eng", "T12290": "Eng", "T11023": "Eng",
-            "T11615": "Eng", "T10571": "Eng", "T10462": "CS", "T10586": "CS"}
+# Topics that sampled cs.RO papers map to (fields/arxiv_openalex_map_sample.csv, 2026-10). The CS scan misses most.
+ROBOTICS = ["T10653", "T10879", "T11099", "T10191", "T10868", "T12290", "T11023", "T11615", "T10571", "T10462", "T10586"]
 
 
 def robotics():
     """Own baseline: share of all CS + Engineering works. Not comparable with shares in the CS tables."""
     H = load_helpers("research-trends"); y = last_complete(); ga = H["tr_group_all"]
     scope = "primary_topic.id:" + "|".join(ROBOTICS)
+    cs_ids = set(pd.read_csv(newest("trends", "cs_topic_year_counts_*.csv"), index_col=0).index)
     n, names = H["tr_topic_year_matrix"](y - 5, TODAY.year, scope=scope)
     tot = pd.Series({k: sum(ga(f"publication_year:{k},primary_topic.field.id:17|22", "primary_topic.field.id").get(f, (0, 0))[1] for f in ("17", "22"))
                      for k in range(y - 5, y + 1)})
     sh = 100 * n[list(tot.index)] / tot
-    o = pd.DataFrame({"name": names, "field": pd.Series(ROBOTICS), "works_recent": n[[y - 2, y - 1, y]].sum(axis=1),
+    o = pd.DataFrame({"name": names, "in_cs_scan": pd.Series({t: t in cs_ids for t in ROBOTICS}), "works_recent": n[[y - 2, y - 1, y]].sum(axis=1),
                       "share_recent_pct": sh[[y - 2, y - 1, y]].mean(axis=1), "share_prior_pct": sh[[y - 5, y - 4, y - 3]].mean(axis=1)})
     o["momentum_log2"] = np.log2(o.share_recent_pct / o.share_prior_pct)
     for a_, b_ in ((2014, 2020), (2021, 2024)):
