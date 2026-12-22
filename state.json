@@ -1,13 +1,15 @@
 {
  "arxiv_through": "2026-12-21",
  "history_start": "2026-09-24",
+ "scope_note": "",
  "sources": {
   "arxiv": {
    "last_ok": "2026-12-22",
    "status": "ok"
   },
   "cohort_impact": {
-   "status": "FAILED 2026-12-22: RuntimeError: 04_cohort_impact.py: ModuleNotFoundError: No module named 'scipy'"
+   "last_ok": "2026-12-22",
+   "status": "ok"
   },
   "daily_brief": {
    "last_ok": "2026-12-22",

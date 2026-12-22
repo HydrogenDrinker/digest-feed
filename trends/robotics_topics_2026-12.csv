@@ -1,12 +1,12 @@
-topic_id,name,field,works_recent,share_recent_pct,share_prior_pct,momentum_log2,hit_rate_2014_20,hit_rate_2021_24,works_2026_partial
-T12290,Human Motion and Animation,Eng,3252,0.06336,0.04569,0.4719,0.1323,0.1569,2031
-T10462,Reinforcement Learning in Robotics,CS,23534,0.4586,0.3528,0.3782,0.1176,0.1082,18822
-T10653,Robot Manipulation and Learning,Eng,13834,0.2687,0.2103,0.3537,0.2296,0.2385,11703
-T10586,Robotic Path Planning Algorithms,CS,15334,0.2993,0.2383,0.3287,0.2072,0.1988,7086
-T11099,Autonomous Vehicle Technology and Safety,Eng,16669,0.3257,0.2657,0.294,0.1777,0.1594,7702
-T10191,Robotics and Sensor-Based Localization,Eng,15027,0.295,0.257,0.1989,0.08131,0.0784,7098
-T10868,Soft Robotics and Applications,Eng,10086,0.1986,0.1771,0.1653,0.2148,0.1786,4234
-T10879,Robotic Locomotion and Control,Eng,5669,0.1116,0.1154,-0.04882,0.1396,0.1298,2560
-T11023,Prosthetics and Rehabilitation Robotics,Eng,11938,0.2342,0.2477,-0.08069,0.1106,0.08091,4546
-T11615,Control and Dynamics of Mobile Robots,Eng,5145,0.1016,0.1086,-0.09569,0.09075,0.09014,1941
-T10571,Robotic Mechanisms and Dynamics,Eng,12117,0.2394,0.267,-0.1575,0.08593,0.06613,4253
+topic_id,name,in_cs_scan,works_recent,share_recent_pct,share_prior_pct,momentum_log2,hit_rate_2014_20,hit_rate_2021_24,works_2026_partial
+T12290,Human Motion and Animation,True,3252,0.06336,0.04569,0.4719,0.1323,0.1569,2031
+T10462,Reinforcement Learning in Robotics,True,23534,0.4586,0.3528,0.3782,0.1176,0.1082,18822
+T10653,Robot Manipulation and Learning,False,13834,0.2687,0.2103,0.3537,0.2296,0.2385,11703
+T10586,Robotic Path Planning Algorithms,False,15334,0.2993,0.2383,0.3287,0.2072,0.1988,7086
+T11099,Autonomous Vehicle Technology and Safety,False,16669,0.3257,0.2657,0.294,0.1777,0.1594,7702
+T10191,Robotics and Sensor-Based Localization,True,15027,0.295,0.257,0.1989,0.08131,0.0784,7098
+T10868,Soft Robotics and Applications,False,10086,0.1986,0.1771,0.1653,0.2148,0.1786,4234
+T10879,Robotic Locomotion and Control,False,5669,0.1116,0.1154,-0.04882,0.1396,0.1298,2560
+T11023,Prosthetics and Rehabilitation Robotics,False,11938,0.2342,0.2477,-0.08069,0.1106,0.08091,4546
+T11615,Control and Dynamics of Mobile Robots,False,5145,0.1016,0.1086,-0.09569,0.09075,0.09014,1941
+T10571,Robotic Mechanisms and Dynamics,False,12117,0.2394,0.267,-0.1575,0.08593,0.06613,4253
