@@ -19735,6 +19735,7 @@ id,created,primary_cat,categories,title
 2611.21849,2026-11-16,cs.LG,cs.LG,When Does Discrete Ricci Curvature Help? An Edge-Level Analysis of Curvature-Enhanced GCNs for PPI Prediction
 2611.21851,2026-11-16,cs.CV,cs.CV cs.AI cs.RO,AR-WAM: efficient streaming world-action modeling for autonomous driving
 2611.21852,2026-11-16,cs.LG,cs.LG cs.AI cs.CL,The Hidden Cost of MoE Diffusion Decoding: Profiling and Fixing the Sampler
+2611.21854,2026-11-16,stat.ME,stat.ME cs.NA math.NA,Kernel Tuning for the HSIC-Based Global Sensitivity Analysis of High-Dimensional Models
 2611.21855,2026-11-16,physics.soc-ph,physics.soc-ph cond-mat.stat-mech cs.SI quant-ph,Shortest-path percolation and structural robustness of quantum internet networks
 2611.21857,2026-11-16,cs.LG,cs.LG,tmol: a GPU-accelerated implementation of the Rosetta energy function for machine learning
 2611.21858,2026-11-16,eess.SY,eess.SY cs.SY,Tie-Line Scheduling Using Real-Time Contraction Metrics: Hierarchical Reachable Sets for Multi-Area Inverter-Dominated Grids

@@ -3,26 +3,26 @@
  "recent_weeks": 4,
  "prior_weeks": 4,
  "papers_per_week_latest_first": [
-  6698,
-  6848,
-  6844,
-  6208,
-  5169,
-  5663,
-  6155,
-  5014
+  4512,
+  4798,
+  5055,
+  4556,
+  3766,
+  3892,
+  4649,
+  3880
  ],
- "phrases_tested": 1717,
+ "phrases_tested": 1262,
  "pooled_overdispersion": 1.073,
- "candidates": 40,
- "shuffled_runs_with_a_hit": 0.05,
- "shuffled_mean_hits": 0.05,
+ "candidates": 14,
+ "shuffled_runs_with_a_hit": 0.02,
+ "shuffled_mean_hits": 0.02,
  "week_swaps": 69,
- "week_swaps_with_a_hit": 11,
- "new_term_threshold": null,
- "new_terms": 0,
+ "week_swaps_with_a_hit": 7,
+ "new_term_threshold": 16,
+ "new_terms": 1,
  "new_terms_at_10_real_vs_shuffled": [
-  13,
-  12.3
+  6,
+  7.8
  ]
 }
