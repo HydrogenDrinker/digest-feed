@@ -1,0 +1,79 @@
+topic_id,name,bucket,works_primary_alltime,share_of_IS_alltime_pct,works_recent,share_recent_pct,share_prior_pct,momentum_log2,abs_growth_pct_per_yr,hit_rate,label
+T13673,Library Science and Information,"Library & information science, research data",3.217e+05,9.511,1.636e+04,2.94,4.427,-0.5906,-4.786,0.01973,losing_share
+T10430,Software Engineering Techniques and Practices,"Systems & software: SE, cloud, web/mobile, SOA, IoT",1.626e+05,4.808,1.683e+04,3.031,3.701,-0.2881,2.398,0.1069,steady
+T10270,Blockchain Technology Applications and Security,"Security, privacy & blockchain",1.433e+05,4.238,5.73e+04,10.34,9.227,0.1642,13.99,0.2293,steady
+T10101,Cloud Computing and Resource Management,"Systems & software: SE, cloud, web/mobile, SOA, IoT",1.425e+05,4.212,2.306e+04,4.123,4.94,-0.2608,3.496,0.1708,steady
+T10734,Information and Cyber Security,"Security, privacy & blockchain",1.346e+05,3.979,2.47e+04,4.377,4.41,-0.01083,9.831,0.09274,steady
+T14496,Educational Technology and E-Learning,Education & e-learning,1.273e+05,3.765,1.77e+04,3.23,4.014,-0.3137,1.288,0.04254,steady
+T14414,Artificial Intelligence in Education,Education & e-learning,1.23e+05,3.637,6.344e+04,10.41,0.9453,3.462,152,0.1062,hot
+T11813,Library Collection Development and Digital Resources,"Library & information science, research data",1.213e+05,3.588,2721,0.4966,2.902,-2.547,-40.53,0.01037,losing_share
+T10203,Recommender Systems and Techniques,"Core IS: retrieval, recommendation, data/web mining",1.085e+05,3.208,2.758e+04,4.955,4.524,0.1314,13.24,0.2194,steady
+T12799,Mobile and Web Applications,"Systems & software: SE, cloud, web/mobile, SOA, IoT",1.065e+05,3.149,1.623e+04,2.921,3.144,-0.1061,6.709,0.02489,steady
+T14430,Higher Education and Teaching Methods,Education & e-learning,1.032e+05,3.051,4688,0.8438,0.838,0.009952,9.558,0.0008336,steady
+T10286,Information Retrieval and Search Behavior,"Core IS: retrieval, recommendation, data/web mining",1.027e+05,3.037,7777,1.384,1.56,-0.1729,5.564,0.1397,steady
+T11937,Research Data Management Practices,"Library & information science, research data",1.027e+05,3.037,2.01e+04,3.671,3.472,0.0802,10.95,0.08191,steady
+T10260,Software Engineering Research,"Systems & software: SE, cloud, web/mobile, SOA, IoT",9.749e+04,2.883,1.83e+04,3.241,2.786,0.2178,16.01,0.1983,steady
+T14516,English Language Learning and Teaching,Education & e-learning,9.173e+04,2.712,2.363e+04,4.278,4.179,0.03373,10.49,0.06779,steady
+T12863,Web and Library Services,"Library & information science, research data",8.812e+04,2.605,4137,0.7513,2.381,-1.664,-26.71,0.02051,losing_share
+T12338,Digital literacy in education,Education & e-learning,7.334e+04,2.168,2.154e+04,3.83,2.762,0.4718,22.88,0.08829,hot
+T14330,Library Science and Information Systems,"Library & information science, research data",7.074e+04,2.092,4171,0.7768,1.039,-0.4193,-2.084,0.02957,losing_share
+T10679,Service-Oriented Architecture and Web Services,"Systems & software: SE, cloud, web/mobile, SOA, IoT",6.063e+04,1.793,1791,0.3268,0.621,-0.9261,-12.1,0.129,losing_share
+T13373,Data Mining and Machine Learning Applications,"Core IS: retrieval, recommendation, data/web mining",5.589e+04,1.653,1.615e+04,2.955,2.694,0.1331,12.53,0.09108,steady
+T10538,Data Mining Algorithms and Applications,"Core IS: retrieval, recommendation, data/web mining",5.508e+04,1.629,3617,0.6711,1.083,-0.6907,-7.614,0.1599,losing_share
+T13166,Information Science and Libraries,"Library & information science, research data",5.282e+04,1.562,4395,0.8059,1.093,-0.4399,-1.735,0.01771,losing_share
+T14216,Multimedia Learning Systems,Education & e-learning,5.13e+04,1.517,1.24e+04,2.273,2.397,-0.07652,7.231,0.05334,steady
+T14498,Educational Technology in Learning,Education & e-learning,5.128e+04,1.516,5716,1.04,1.3,-0.3219,1.072,0.08966,steady
+T12519,Cybercrime and Law Enforcement Studies,"Security, privacy & blockchain",5.085e+04,1.504,1.081e+04,1.926,1.85,0.05757,11.37,0.08036,steady
+T14103,Educational Management and Quality,Education & e-learning,4.886e+04,1.445,9146,1.639,1.265,0.3736,19.69,0.01977,hot
+T11370,Mobile Learning in Education,Education & e-learning,4.741e+04,1.402,6263,1.154,1.766,-0.6136,-5.948,0.1335,losing_share
+T12408,Educational Innovations and Challenges,Education & e-learning,4.143e+04,1.225,9015,1.62,1.784,-0.1394,6.146,0.05922,steady
+T11800,User Authentication and Security Systems,"Security, privacy & blockchain",3.857e+04,1.141,5858,1.05,1.203,-0.1955,4.727,0.1251,steady
+T13034,Information Systems Education and Curriculum Development,Education & e-learning,3.783e+04,1.119,2652,0.475,1.746,-1.878,-28.34,0.05639,losing_share
+T11644,Spam and Phishing Detection,"Security, privacy & blockchain",3.717e+04,1.099,9841,1.734,1.312,0.4022,21.2,0.2145,hot
+T12601,Web Applications and Data Management,"Systems & software: SE, cloud, web/mobile, SOA, IoT",3.522e+04,1.041,818,0.1523,0.3065,-1.009,-14.59,0.02718,losing_share
+T12395,Educational Innovations and Technology,Education & e-learning,3.374e+04,0.9975,9316,1.703,2.103,-0.304,1.902,0.04597,steady
+T11614,Cloud Data Security Solutions,"Security, privacy & blockchain",3.357e+04,0.9926,5953,1.081,1.328,-0.296,2.04,0.1479,steady
+T13602,Educational Methods and Media Use,Education & e-learning,3.105e+04,0.9182,1.428e+04,2.548,1.362,0.9034,35.96,0.06099,hot
+T11693,Cryptography and Residue Arithmetic,"Security, privacy & blockchain",3.022e+04,0.8934,2996,0.5379,0.6777,-0.3334,1.443,0.133,steady
+T14025,Educational Technology and Assessment,Education & e-learning,3.006e+04,0.8889,3038,0.5532,0.7243,-0.3889,-0.2945,0.06161,steady
+T12479,Web Application Security Vulnerabilities,"Security, privacy & blockchain",2.705e+04,0.7999,5544,0.9779,0.8757,0.1593,14.49,0.1165,steady
+T13194,ICT in Developing Communities,ICT & society / off-field (likely misfiled),2.669e+04,0.7891,4364,0.7769,0.6747,0.2033,15.21,0.1181,steady
+T12016,Web Data Mining and Analysis,"Core IS: retrieval, recommendation, data/web mining",2.542e+04,0.7517,1885,0.3406,0.4727,-0.4728,-2.004,0.08958,losing_share
+T12034,Digital and Cyber Forensics,"Security, privacy & blockchain",2.489e+04,0.736,4174,0.7493,0.8593,-0.1976,4.726,0.1427,steady
+T14215,Chemical and Environmental Engineering Research,ICT & society / off-field (likely misfiled),2.088e+04,0.6174,868,0.1575,0.2505,-0.6694,-6.91,0.01916,losing_share
+T13038,Internet of Things and AI,"Systems & software: SE, cloud, web/mobile, SOA, IoT",2.005e+04,0.5928,7377,1.337,1.314,0.02442,10.36,0.2032,steady
+T13081,Digital Education and Society,Education & e-learning,1.984e+04,0.5867,4621,0.821,0.8095,0.02032,10.66,0.1501,steady
+T14029,Thoreau and American Literature,ICT & society / off-field (likely misfiled),1.678e+04,0.4961,1330,0.2377,0.303,-0.3504,1.154,0.06365,steady
+T14345,Scientific Research and Philosophical Inquiry,"Library & information science, research data",1.506e+04,0.4452,1448,0.2594,0.3223,-0.3137,1.888,0.08832,steady
+T13386,Educational Methods and Teacher Development,Education & e-learning,1.461e+04,0.4319,4785,0.8713,0.6755,0.3671,19.39,0.01997,hot
+T13016,Innovative Educational Technologies,Education & e-learning,1.31e+04,0.3875,3135,0.5714,0.5873,-0.03965,8.126,0.05752,steady
+T13270,QR Code Applications and Technologies,"Systems & software: SE, cloud, web/mobile, SOA, IoT",1.295e+04,0.3829,2179,0.3961,0.4048,-0.03138,8.499,0.06499,steady
+T14519,Innovations in Education and Learning Technologies,Education & e-learning,1.106e+04,0.3269,2310,0.4212,0.5426,-0.3656,0.232,0.03033,steady
+T14307,Bioethics and Human Rights Issues,ICT & society / off-field (likely misfiled),1.076e+04,0.3182,968,0.1781,0.2534,-0.5088,-3.374,0.06717,losing_share
+T13999,Digital Rights Management and Security,"Security, privacy & blockchain",1.004e+04,0.2968,347,0.06328,0.07262,-0.1985,4.054,0.05103,steady
+T13976,Web visibility and informetrics,"Library & information science, research data",9926,0.2935,932,0.1704,0.2586,-0.6021,-5.288,0.04659,losing_share
+T13867,Economic Growth and Development,ICT & society / off-field (likely misfiled),8471,0.2505,2207,0.3959,0.3273,0.2744,17.11,0.1527,quiet_high_impact
+T13874,Information Architecture and Usability,"Library & information science, research data",8396,0.2483,433,0.07921,0.141,-0.8319,-10.3,0.043,losing_share
+T12943,COVID-19 Digital Contact Tracing,ICT & society / off-field (likely misfiled),7675,0.2269,1291,0.2544,1.411,-2.472,-40.19,0.1564,losing_share
+T14042,Technology and Security Systems,"Security, privacy & blockchain",6780,0.2005,500,0.09123,0.1291,-0.5005,-3.068,0.009009,losing_share
+T13274,Expert finding and Q&A systems,"Core IS: retrieval, recommendation, data/web mining",5327,0.1575,627,0.1173,0.1805,-0.6222,-6.334,0.2298,losing_share
+T13913,Blockchain Technology in Education and Learning,"Security, privacy & blockchain",4680,0.1384,1972,0.3577,0.3136,0.19,14.46,0.1992,quiet_high_impact
+T14409,Educational Systems and Policies,Education & e-learning,3478,0.1028,260,0.04764,0.08584,-0.8496,-10.85,0.00258,losing_share
+T13565,Education and Learning Interventions,Education & e-learning,2738,0.08096,773,0.1426,0.1201,0.2475,15.4,0.07965,steady
+T13832,Advanced Decision-Making Techniques,"Core IS: retrieval, recommendation, data/web mining",2613,0.07726,215,0.03972,0.06303,-0.6661,-6.732,0.108,losing_share
+T14435,Information Retrieval and Data Mining,"Core IS: retrieval, recommendation, data/web mining",2232,0.066,209,0.04005,0.06647,-0.7309,-9.503,0.0981,losing_share
+T14071,Healthcare during COVID-19 Pandemic,"Library & information science, research data",1992,0.0589,219,0.04339,0.3594,-3.05,-48.24,0.05556,losing_share
+T13647,AI and Big Data Applications,"Core IS: retrieval, recommendation, data/web mining",1100,0.03252,420,0.07976,0.113,-0.5027,-3.611,0.05512,losing_share
+T14403,Educational Challenges and Innovations,Education & e-learning,887,0.02623,198,0.03507,0.04419,-0.3334,1.743,0,steady
+T13482,Engineering Education and Technology,Education & e-learning,692,0.02046,189,0.03386,0.03705,-0.13,6.379,0.2,quiet_high_impact
+T14347,Big Data and Digital Economy,"Core IS: retrieval, recommendation, data/web mining",613,0.01813,197,0.03571,0.02885,0.3074,17.64,0.05859,steady
+T13932,"Education, Technology, and Economics",Education & e-learning,398,0.01177,120,0.02186,0.02006,0.1241,12.18,0.03604,steady
+T13873,Educational Methods and Technology,Education & e-learning,258,0.007629,,,,,,,
+T14484,Technology and Data Analysis,"Core IS: retrieval, recommendation, data/web mining",136,0.004021,,,,,,,
+T13676,Educational and Technological Research,Education & e-learning,45,0.001331,,,,,,,
+T13608,Advanced Computational Techniques in Science and Engineering,ICT & society / off-field (likely misfiled),38,0.001124,,,,,,,
+T14387,Environmental Engineering and Cultural Studies,ICT & society / off-field (likely misfiled),2,5.914e-05,,,,,,,
+T13964,Educational Technology and Optimization,Education & e-learning,0,0,,,,,,,
+T14155,Advanced Technology in Applications,"Core IS: retrieval, recommendation, data/web mining",0,0,,,,,,,
+T14174,Artificial Intelligence and Decision Support Systems,"Core IS: retrieval, recommendation, data/web mining",0,0,,,,,,,
+T14431,Diverse Research and Applications,ICT & society / off-field (likely misfiled),0,0,,,,,,,
