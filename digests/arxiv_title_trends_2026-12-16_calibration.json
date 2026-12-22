@@ -1,0 +1,28 @@
+{
+ "end": "2026-12-16",
+ "recent_weeks": 4,
+ "prior_weeks": 4,
+ "papers_per_week_latest_first": [
+  6698,
+  6848,
+  6844,
+  6208,
+  5169,
+  5663,
+  6155,
+  5014
+ ],
+ "phrases_tested": 1717,
+ "pooled_overdispersion": 1.073,
+ "candidates": 40,
+ "shuffled_runs_with_a_hit": 0.05,
+ "shuffled_mean_hits": 0.05,
+ "week_swaps": 69,
+ "week_swaps_with_a_hit": 11,
+ "new_term_threshold": null,
+ "new_terms": 0,
+ "new_terms_at_10_real_vs_shuffled": [
+  13,
+  12.3
+ ]
+}

@@ -1863,7 +1863,7 @@ id,created,primary_cat,categories,title
 2607.22797,2026-09-24,cs.LG,cs.LG cs.AI,A Multi-level Information Integration Framework for Physically Verifiable Fault Diagnosis of Rotating Machinery
 2607.23238,2026-09-26,cs.CV,cs.CV,SARATR-X-v2: Scale-Aware Structural Pre-Training for SAR Foundation Models
 2607.23263,2026-09-26,cs.AI,cs.AI,SeekJudge: A Practical Reward Framework for Reinforcement Learning in Computer-Use Agents
-2607.23614,2026-09-28,cs.CR,cs.CR cs.AI cs.LG hep-th,DualityCert: Verifier-Gated Language-Model Repair of Broken Duality Claims in Quantum Field Theory
+2607.23614,2026-09-28,cs.AI,cs.AI cs.LG hep-th,DualityCert: Verifier-Gated Language-Model Repair of Broken Duality Claims in Quantum Field Theory
 2607.23667,2026-09-24,math.NA,math.NA cs.LG cs.NA physics.flu-dyn,No Free Lunch in Flow Surrogates under Time-Varying Boundary Conditions: A Two-Regime Study
 2607.23778,2026-09-30,cs.DM,cs.DM math.PR,Stability in stochastic hypergraph matching I: necessary and sufficient criteria
 2607.23940,2026-09-28,cs.LG,cs.LG,Variational Boosting for Physics-Informed Neural Networks
@@ -3406,7 +3406,7 @@ id,created,primary_cat,categories,title
 2609.30724,2026-09-25,cs.CV,cs.CV,EviDETR: Preserving Query-Relevant Temporal Evidence for Moment Retrieval and Highlight Detection
 2609.30728,2026-09-25,cs.CV,cs.CV eess.IV,Learning Polarization Image Restoration with General Restoration Priors
 2609.30729,2026-09-25,cs.CR,cs.CR cs.LG,Input-Layer Starvation: Why Per-Layer Pruning Breaks IoT Intrusion Detectors
-2609.30731,2026-09-25,cs.NE,cs.NE stat.ME,Structured Bayesian Modeling of Dynamic Receptive1 Fields in Salamander Retinal Ganglion Cells
+2609.30731,2026-09-25,cs.NE,cs.NE stat.ME,Structured Bayesian Modeling of Dynamic Receptive Fields in Salamander Retinal Ganglion Cells
 2609.30732,2026-09-25,math.OC,math.OC cs.LG stat.CO stat.ML,TR-SSQP: A Trust-Region Method for Constrained Stochastic Optimization under Heavy-Tailed Noise
 2609.30733,2026-09-25,cs.CV,cs.CV,Amplify What You Gaze At: Target Saliency Boosting in Text-to-Image Generation
 2609.30734,2026-09-25,cs.AI,cs.AI,Learning What to Skip: Counterfactual Credit Assignment for Efficient Multi-Agent LLM Workflows
@@ -3848,7 +3848,7 @@ id,created,primary_cat,categories,title
 2609.31654,2026-09-29,cs.CV,cs.CV cs.AI,Temporal-Attention Head Specialization During Video Diffusion Training
 2609.31665,2026-09-30,cs.CV,cs.CV,"Language-Augmented Video Action Anticipation: Design Fundamentals, Benchmarks, and Open Challenges"
 2609.31688,2026-09-30,cs.CL,cs.CL,Don't Repeat Yourself: Self-Supervised Fine-Tuning for Coverage
-2609.31763,2026-09-24,cs.AI,cs.AI cs.ET cs.SE,SMARtCARE: Privacy-Preserving Agentic AI Systems for Bounded-Autonomy Clinical Decision Support
+2609.31763,2026-09-24,cs.AI,cs.AI cs.ET cs.LG cs.SE cs.SY eess.SY,SMARtCARE: Privacy-Preserving Agentic AI Systems for Bounded-Autonomy Clinical Decision Support
 2609.31764,2026-09-24,eess.AS,eess.AS cs.SD,Oracle Complementarity Is Not Realizable Complementarity in Frozen-Encoder Audio-Visual Emotion Recognition
 2609.31766,2026-09-24,cs.CV,cs.CV,UNMATCH: Selective Unbalanced Token-Patch Matching for Forensic Image-Claim Verification
 2609.31767,2026-09-24,cs.IT,cs.IT eess.SP math.IT,Litter-Masked Block z-Channel: Designing Cover Distributions Against Public-Design Observers
@@ -5088,7 +5088,7 @@ id,created,primary_cat,categories,title
 2609.33855,2026-09-27,cs.CV,cs.CV cs.AI cs.CL cs.LG cs.NE,Program-Verified Self-Evolution for Vision-Language Models
 2609.33857,2026-09-27,cs.LG,cs.LG cs.AI,PI-NOMT: Physics-Informed Neural Optimal Mass Transport for Brain Fluid Dynamics
 2609.33859,2026-09-27,cs.CY,cs.CY econ.EM,The Potential of Nighttime Light Imagery for Detailed Local Economic Analysis
-2609.33861,2026-09-27,cs.CY,cs.CY,Correlation Between Nighttime Light and Various Statistical Indicators in Japan
+2609.33861,2026-09-27,cs.CY,cs.CY econ.EM,Correlation Between Nighttime Light and Various Statistical Indicators in Japan
 2609.33864,2026-09-27,cs.DL,cs.DL,"Paying for Publication with Peer Review Design and Simulation of a Fee-Free, Credit-Based Open Access Journal for Information Technology"
 2609.33865,2026-09-27,cs.CL,cs.CL cs.SD eess.AS,In-Context Adaptation of Encoder-Decoder Models in Speech Recognition
 2609.33870,2026-09-27,cs.AI,cs.AI,When Successful Strategies Fail: Adaptation to Environmental Novelty in Terminal Agents
@@ -8779,7 +8779,7 @@ id,created,primary_cat,categories,title
 2610.06898,2026-09-29,cs.CR,cs.CR cs.MA,DIBench: Benchmarking Decision Integrity of GUI-based Mobile Agents Under Deceptive Injections
 2610.06902,2026-09-30,cs.CL,cs.CL cs.IR,Tree Navigation Without LLM Summaries: A Matched-Cost Study of Hierarchical Retrieval for Long-Document QA
 2610.06903,2026-09-30,cs.CL,cs.CL cs.AI cs.LG,Component and Dimension Sparsity in Transformer Refusal Mechanisms
-2610.08815,2026-09-24,cs.LG,cs.LG cs.ET cs.SY eess.SY,Bounded Autonomy and Verifiable Safety for Agentic AI Enabled Automation
+2610.08815,2026-09-24,cs.LG,cs.LG cs.AI cs.ET cs.MA cs.SY eess.SY,Bounded Autonomy and Verifiable Safety for Agentic AI Enabled Automation
 2610.08816,2026-09-24,cs.LG,cs.LG,"The Cost of Long Memory: State, Context, and Stability Complexity in Sequence Models"
 2610.08817,2026-09-24,cs.LG,cs.LG,DenoFlow: Flow Matching for SSVEP Denoising under Real Physiological Artifacts
 2610.08819,2026-09-24,cs.LG,cs.LG cs.AI cs.CY cs.ET cs.SY eess.SY,"HydroSphere: A Framework for Governed, Self-Healing Wastewater Infrastructure"
@@ -8885,3 +8885,84 @@ id,created,primary_cat,categories,title
 2610.30160,2026-09-27,cs.CV,cs.CV cs.AI,V-JEPA 2 Meets AQA: Phase-Based Scoring and Reference-Based Feedback for Mountain Biking
 2610.30161,2026-09-30,cs.CL,cs.CL cs.AI,"TauIndianBankBench: Procedure-Aware, Action-Oriented Evaluation of Tool-Using Conversational Agents"
 2610.30162,2026-09-30,cs.CL,cs.CL cs.AI,FusionEval: Benchmarking Model Fusion for Large Language Models
+2611.03667,2026-09-28,stat.AP,stat.AP cs.CE cs.ET,"A signal-processing cascade linking satellite heat exposure, genomic variation, and mortality risk"
+2611.08509,2026-09-27,cs.OS,cs.OS cs.AI,MorphSched: Workload-Aware Adaptive Scheduler Generation for Linux
+2611.08510,2026-09-29,econ.EM,econ.EM cs.LG physics.soc-ph stat.AP,Online and Survey Representations of Well-Being: Coherence and Cross-Source Correspondence
+2611.08511,2026-09-30,cs.OS,cs.OS,Akira: Towards Operating System Architecture for Agile Specialization
+2611.09927,2026-09-25,cs.PL,cs.PL,Implementing Set-Theoretic Types
+2611.12894,2026-09-29,physics.geo-ph,physics.geo-ph cs.CV cs.LG,D-TINs for Track-Sampled Ice Sheet Surface Reconstruction from Satellite Altimetry Data
+2611.14525,2026-09-27,cs.CE,cs.CE cs.AI,EasyFoam: Skill-Oriented OpenFOAM Agents with Evidence-Driven Evolution
+2611.14526,2026-09-30,stat.AP,stat.AP cs.CL cs.CY,"Partial pooling beats synthetic respondents as estimators, not as covariates: a preregistered small-sample tournament"
+2611.14527,2026-09-30,stat.AP,stat.AP cs.CE cs.LG,Credal Wrapper for Uncertainty Modelling in Sparse Geological Data
+2611.18630,2026-09-24,cs.CL,cs.CL,All the Pieces Matter! A Six-stage Analysis of an Underground Fraud Ecosystem on Dread
+2611.18631,2026-09-25,cs.CL,cs.CL,Beyond Binary Audits: Does Guideline Grounding Mitigate Decision-Space Framing in LLM Opioid Prescribing?
+2611.21638,2026-09-25,cs.HC,cs.HC cs.AI,Can AI Help Explain AI? Effects of Multimodal LLM-Generated Explanations on Perceived Understanding and Perceived Trust in XAI Visualizations
+2611.21639,2026-09-25,cs.HC,cs.HC cs.CL,ClearTalk: Data-Driven Mandarin Articulation Analysis and Personalized Communication Support for Children with Dysarthria
+2611.21640,2026-09-25,cs.HC,cs.HC,Digital Qiang Garden: Artist Residency as Interface for Creativity Under Change
+2611.21641,2026-09-25,cs.CL,cs.CL cs.AI cs.HC econ.GN q-fin.EC,"RAW: Refusal Aversion in the Wild, A Causal Measurement Method for Deployed LLMs"
+2611.21642,2026-09-27,cs.HC,cs.HC,RelicTouch: Exploring Fingertip Vibrotactile Feedback for Image Interpretation
+2611.23250,2026-09-24,cs.SE,cs.SE cs.AI cs.LG,"What Moves the Ceiling on Automated Audit: from General Code to Scientific Code, Results and Data"
+2611.23251,2026-09-24,cs.SE,cs.SE,Who Changed the AI Agent's Rules? Measuring How AI Coding Agents Escalate Authority in CI/CD Pipelines
+2611.23252,2026-09-25,cs.SE,cs.SE cs.AI,From Data Quality to Data Trustworthiness in AI-Driven Software-Intensive Embedded Systems: A Systematic Review
+2611.23253,2026-09-25,cs.SE,cs.SE cs.AI cs.CE cs.LG,Measuring What Matters in the Age of AI: The Research Software Metrics Landscape
+2611.23254,2026-09-25,cs.SE,cs.SE cs.SY eess.SY,Structure-Behavior Coalescence: A Definition of Systems
+2611.23255,2026-09-25,cs.SE,cs.SE cs.SY eess.SY,Structure-Behavior Coalescence for Model-Based Systems Engineering
+2611.23256,2026-09-26,cs.SE,cs.SE cs.AI,"Generative AI in Software Testing: Practitioners' Perspectives on the Benefits, Challenges, Opportunities, and Risks"
+2611.28022,2026-09-27,cs.NE,cs.NE cs.HC,FittedGenes: Domain-Aware Sewing Pattern Layout Optimization
+2611.28023,2026-09-29,eess.SY,eess.SY cs.SY,Integrating a one-dimensional convolutional neural network with nonlinear model predictive control for slug flow modeling and control
+2611.31243,2026-09-30,q-bio.QM,q-bio.QM cs.CV cs.ET,Proxy Metrics Can Hide Downstream Collapse: A Case Study on Compressed Cellular Segmentation
+2611.34962,2026-09-29,stat.AP,stat.AP cs.CY,"Reproducing Fine-Grained Intervention Effects in High-Level Urban Air Quality Models: Abstraction Admissibility, Construction and Identifiability"
+2611.37972,2026-09-29,cs.RO,cs.RO cs.AI cs.LG,"Watch, Learn, Assist: Unlocking Autonomous Prosthetic Manipulation via Imitation Learning"
+2611.37973,2026-09-30,cs.RO,cs.RO cs.AI,Robot Operator: Social Robot Based on Large Language Model and Machine Learning for Real-time Phone Fraud Prevention
+2611.37974,2026-09-30,cs.RO,cs.RO cs.LG,How Many Futures Are Enough? Redundancy-Aware Effective Multimodality for End-to-End Autonomous Driving
+2612.08017,2026-09-30,cs.CV,cs.CV,EgoRecall: 3D Visual Grounding from Streaming Egocentric Observations
+2612.17438,2026-09-24,cs.CY,cs.CY cs.AI econ.GN q-fin.EC,The Agentic Task Ecosystem: A Supply-Side Record of Agentic Automation
+2612.17439,2026-09-24,eess.SP,eess.SP cs.IT math.IT,The Butterfly Is Universal: Symmetric Folds of AR($p$) Karhunen--Loève Transforms
+2612.17440,2026-09-24,cs.CY,cs.CY,Children as Co-Researchers in Air Quality Monitoring: A Four Stage Citizen Science and Co-Design Approach
+2612.17442,2026-09-25,cs.HC,cs.HC cs.CV cs.MM,Recurrent facial movements and interpersonal coordination in natural conversation
+2612.17446,2026-09-26,cs.AI,cs.AI stat.ME stat.ML,Proof-carrying hypothesis testing: certified statistical inference by AI
+2612.17448,2026-09-26,math.NA,math.NA cs.IT cs.NA math.IT,Fisher Information and Prony Representability of Fractional Relaxation Models
+2612.17450,2026-09-26,quant-ph,quant-ph cs.IT math.IT,Quantum Locally Repairable Codes from Bicycle Codes
+2612.17451,2026-09-26,cs.AI,cs.AI stat.AP stat.ME,Learning Reusable Partial-Order Skills from Agent Traces
+2612.17452,2026-09-26,cs.AI,cs.AI cs.CL,Who Said What? Decomposing Modality Information in Multimodal Chain of Thought
+2612.17453,2026-09-27,cs.AI,cs.AI cs.SD eess.AS,OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants
+2612.17454,2026-09-27,cs.DC,cs.DC cs.IT cs.MA cs.SY eess.SY math.IT,NetMAT: Memory-Governed Multi-Agent Framework for Agentic Networks
+2612.17455,2026-09-28,cs.CY,cs.CY cs.LG stat.AP,Classifying and Explaining Treatment Access for Children with Visual Disability in India: A Machine Learning and Fairness Auditing Study
+2612.17456,2026-09-28,math.OC,math.OC cs.AI,Certified Semi-Infinite Peak-Constrained Least-Squares Design via Mahalanobis Band Screening
+2612.17457,2026-09-28,quant-ph,quant-ph cs.LG,A Differentiable Ising Module for Hybrid Quantum-Classical Neural Networks
+2612.17459,2026-09-28,physics.soc-ph,physics.soc-ph cs.LG stat.AP,Physics-Informed Inference of Ideological Distribution Dynamics in U.S. Legislatures
+2612.17460,2026-09-28,cs.DC,cs.DC cs.PL,Towards Verified RCU Reclamation in Asterinas under Relaxed Memory
+2612.17463,2026-09-29,cs.AI,cs.AI cs.LG,When Should Agents Build Reusable Tools?
+2612.17464,2026-09-29,cs.IR,cs.IR cs.LG,MaLaCo: Masked Latent Completion for Efficient Generative Recommendation
+2612.17465,2026-09-29,cs.PF,cs.PF cs.CL cs.LG,LightSpec: Resilient Speculative Decoding for Scalable LLM Serving via Dynamic Scheduling
+2612.19051,2026-09-27,q-fin.TR,q-fin.TR cs.LG stat.ME,From Games to Frictional Markets: How Experience Organization Governs the Transfer of Self-Discovered RL Rules
+2612.19052,2026-09-29,eess.SP,eess.SP cs.CY,A Saturation-aware Model for Adaptive Gain Control in Seismic Signal-based Elephant Detection
+2612.19053,2026-09-29,cs.CC,cs.CC cs.FL cs.LG,Revision Provably Reduces Sequential Computation in Diffusion Language Models
+2612.19055,2026-09-29,cs.HC,cs.HC cs.AI,Conceptualizing the Conditions for Generative AI to Learn Implicit Knowledge -- Using the Example of Vibe Coding and Debugging
+2612.19056,2026-09-29,eess.SP,eess.SP cs.AI cs.LG,BioLT: Streaming Biosignal Modeling
+2612.19057,2026-09-29,cs.AI,cs.AI cs.CL,The Last Mile of Model Safety: Targeted Model Repair
+2612.19058,2026-09-29,cs.DL,cs.DL quant-ph,Categorization of scientific publications using large language models as applied to atomic spectroscopy
+2612.19059,2026-09-29,math.OC,math.OC cs.NE,Distribution strategy and planning by optimising the algorithm to distribute relief items in disaster environments
+2612.19065,2026-09-30,cs.DC,cs.DC cs.AI,Minara Agent: A Finance-Native Runtime with Outcome-Gated Self-Improvement
+2612.19066,2026-09-30,cs.CY,cs.CY cs.LG,An Integrated Text Mining Framework for Crime Intelligence Extraction from Multi-Source Online News Reports in Nigeria
+2612.19067,2026-09-30,cs.AI,cs.AI cs.LG cs.MA,CloudGym: Can AI Agents Manage Shared Cloud Infrastructure?
+2612.19068,2026-09-30,q-fin.ST,q-fin.ST cs.CL,"Sorting, Not Calibration: A Price-Blind Comparison of Language Models and Prediction Markets"
+2612.19069,2026-09-30,cs.IR,cs.IR cs.AI cs.CL,PoliRAG-Bench: A Multi-Domain Benchmark for Citation-Aware Retrieval-Augmented Generation in Polish
+2612.22964,2026-09-30,cs.NI,cs.NI,Cognitive Digital Twins for Low-Altitude Networks: Environment-Aware Radio Modeling and Proactive Network Control
+2612.22965,2026-09-30,cs.DC,cs.DC cs.AI cs.PF,Client-Side Measurement of Free-Tier LLM Inference: Server-Side TTFT Tails and Reasoning Overhead across Three Providers
+2612.22966,2026-09-30,cs.AI,cs.AI cs.MA,An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification
+2612.22967,2026-09-30,cs.DC,cs.DC cs.CL,MIA: Runtime-Reconfigurable Access to Model Internals in LLM Inference Engines
+2612.22969,2026-09-30,cs.AI,cs.AI cs.CL,SkillRefiner: Offline Skill Refinement from Historical Agent Traces
+2612.22970,2026-09-30,cs.DC,cs.DC cs.AI,Pushdown Is Not Free: A Small-Scale Measurement of Storage-Side PII Redaction in Text-Cleaning Pipelines
+2612.22971,2026-09-30,eess.SY,eess.SY cs.AI cs.SY stat.AP,AI-assisted Validation of Inverter-based Resource Dynamic Models: The AIMS Model Quality Testing Framework
+2612.28525,2026-09-29,cs.HC,cs.HC,Evaluating an Agentic Hyper-Communication Framework for Optimized Human Deliberation Across Distributed Teams
+2612.28839,2026-09-24,cs.LG,cs.LG,Checkpoint accuracy is insufficient for deployable AI virtual sensing
+2612.28875,2026-09-25,cs.LG,cs.LG cs.AI physics.bio-ph,Decoding the Living Organism: A Deep Learning Digital Twin for Plant Stress Forecasting
+2612.28957,2026-09-30,cs.LG,cs.LG cs.CV,"Operationalizing a Geospatial Foundation Model: Principles, Framework, Readiness Profile, Failure Modes, and Future Directions"
+2612.29493,2026-09-28,cs.CY,cs.CY,Predicting Type 2 Diabetes Mellitus Using Machine Learning: A Cross-Dataset Approach Based on Sociodemographic Factors
+2612.30330,2026-09-28,cs.AI,cs.AI eess.IV,xFract: An Agent-Driven Approach for Detecting Pathological Fractures in Paediatric Radiology Reports
+2612.30617,2026-09-25,cs.NI,cs.NI,Safety-Message Freshness and Security Under DSRC-Like and C-V2X-Like Impairments
+2612.31866,2026-09-29,cs.LG,cs.LG cs.AI,Reading the Plan: Multi-Horizon Future-Action Prediction from Frozen Hidden States in LLM Agents
+2612.31876,2026-09-24,cs.LG,cs.LG cs.NE,Transferring Interpretable Arithmetic Skeletons Across Scientific Equations
+2612.32080,2026-09-26,cs.MA,cs.MA cs.CE cs.CY,TAREEK: An Automated Traffic Simulation Framework for Any U.S. Metropolitan Area
+2612.32083,2026-09-28,cs.MA,cs.MA cs.AI cs.PL,Linden: Linear-Typed Agent Collaboration

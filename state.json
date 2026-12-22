@@ -1,5 +1,53 @@
 {
- "arxiv_through": "2026-11-10",
+ "arxiv_through": "2026-12-21",
  "history_start": "2026-09-24",
- "sources": {}
+ "sources": {
+  "arxiv": {
+   "last_ok": "2026-12-22",
+   "status": "ok"
+  },
+  "cohort_impact": {
+   "status": "FAILED 2026-12-22: RuntimeError: 04_cohort_impact.py: ModuleNotFoundError: No module named 'scipy'"
+  },
+  "daily_brief": {
+   "last_ok": "2026-12-22",
+   "status": "ok"
+  },
+  "github": {
+   "last_ok": "2026-12-22",
+   "status": "ok"
+  },
+  "hackernews": {
+   "last_ok": "2026-12-22",
+   "status": "ok"
+  },
+  "huggingface": {
+   "last_ok": "2026-12-22",
+   "status": "ok"
+  },
+  "openalex_scan": {
+   "last_ok": "2026-12-22",
+   "status": "ok"
+  },
+  "quiet_fields": {
+   "last_ok": "2026-12-22",
+   "status": "ok"
+  },
+  "robotics": {
+   "last_ok": "2026-12-22",
+   "status": "ok"
+  },
+  "surveys": {
+   "last_ok": "2026-12-22",
+   "status": "ok"
+  },
+  "weekly_brief": {
+   "last_ok": "2026-12-22",
+   "status": "ok"
+  },
+  "weekly_stats": {
+   "last_ok": "2026-12-22",
+   "status": "ok"
+  }
+ }
 }

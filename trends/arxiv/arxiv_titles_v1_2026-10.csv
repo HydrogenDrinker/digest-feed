@@ -597,7 +597,7 @@ id,created,primary_cat,categories,title
 2502.04892,2026-10-01,cs.LG,cs.LG q-bio.NC stat.ML,Stochastic Optimal Control for Continuous-Time fMRI Representation Learning
 2502.05059,2026-10-09,cs.DS,cs.DS cs.CC,Exact Algorithms for Distance to Unique Vertex Cover
 2502.05073,2026-10-01,math.PR,math.PR cs.CC cs.LG math.CO,Noise Sensitivity and Learning Lower Bounds for Hierarchical Functions
-2502.05505,2026-10-11,cs.LG,cs.LG cs.CR cs.CV stat.ML,Differentially Private Synthetic Data via APIs 3: Using Simulators Instead of Foundation Model
+2502.05505,2026-10-11,cs.LG,cs.LG cs.CR cs.CV stat.ML,Differentially Private Synthetic Data via APIs 3: Using Simulators Instead of Foundation Models
 2502.06359,2026-10-05,cs.RO,cs.RO,Occlusion-Aware Contingency Safety-Critical Planning for Autonomous Driving
 2502.06399,2026-10-17,quant-ph,quant-ph cs.IT math.IT math.OC,A Linearly Convergent Algorithm for Petz-Augustin Means with Applications to Computing Petz-Augustin Capacity and Equilibrium Prices in Fisher Markets
 2502.06970,2026-10-19,cs.LG,cs.LG stat.ML,Weight Space Learning for Certifiable Few-shot Transfer Learning
@@ -3304,7 +3304,7 @@ id,created,primary_cat,categories,title
 2603.07815,2026-10-14,cs.CV,cs.CV cs.AI,HybridStitch: Token-Adaptive Model Stitching for Efficient Diffusion Generation
 2603.07819,2026-10-12,cs.CV,cs.CV cs.LG,"Fusion Complexity Is Not Fusion Quality: Backbone, Cross View Fusion and Metadata as Separate Factors in Pasture Biomass Regression"
 2603.07850,2026-10-07,cs.MS,cs.MS cs.DC cs.PF math.NT,"A Lock-Free, Fully GPU-Resident Architecture for the Verification of Goldbach's Conjecture"
-2603.07865,2026-10-03,cs.SD,cs.SD cs.CV eess.AS,SoundWeaver: Compositional Warm-Starting for Text-to-Audio Diffusion Serving
+2603.07865,2026-10-03,cs.SD,cs.SD cs.AI cs.CV cs.LG eess.AS,SoundWeaver: Compositional Warm-Starting for Text-to-Audio Diffusion Serving
 2603.07904,2026-10-04,cs.LG,cs.LG cs.RO,DyQ-VLA: Temporal-Dynamic-Aware Quantization for Embodied Vision-Language-Action Models
 2603.07949,2026-10-26,cs.DC,cs.DC cs.RO,ActECC: Action Chunk Temporal Harnessing for Edge-Cloud Collaborative VLA Inference System
 2603.07973,2026-10-23,cs.RO,cs.RO cs.AI,VORL-EXPLORE: A Hybrid Learning Planning Approach to Multi-Robot Exploration in Dynamic Environments
@@ -5575,7 +5575,7 @@ id,created,primary_cat,categories,title
 2606.05328,2026-10-09,cs.GR,cs.GR cs.AI cs.CV cs.LG,The Invisible Hand of Physics: When Video Diffusion Models Know More Than They Show
 2606.05335,2026-10-06,cs.LG,cs.LG stat.ML,A prism hierarchy of learning regimes in large linear autoencoders
 2606.05363,2026-10-01,cs.GT,cs.GT cs.LG econ.TH math.OC,Oblivious Learning and Collusive Pricing
-2606.05366,2026-10-05,cs.DS,cs.DS cs.CC,Exponential Quantum Space Advantage for Approximating Max-$k$SAT in the Streaming Setting
+2606.05366,2026-10-05,quant-ph,quant-ph cs.CC cs.DS,Exponential Quantum Space Advantage for Approximating Max-$k$SAT in the Streaming Setting
 2606.05405,2026-10-25,cs.AI,cs.AI cs.CL cs.LG,Agents' Last Exam
 2606.05409,2026-10-16,cs.CV,cs.CV cs.CL,Would you still call this Dax? Novel Visual References in VLMs and Humans
 2606.05414,2026-10-30,cs.CL,cs.CL cs.AI cs.HC cs.LG,When Evidence is Sparse: Weakly Supervised Early Failure Alerting in Dialogs and LLM-Agent Trajectories
@@ -8140,7 +8140,7 @@ id,created,primary_cat,categories,title
 2609.09815,2026-10-06,cs.AI,cs.AI cs.CL cs.MA,"UnitBoost: Managing Compound LLM Systems with a Merge Operator, Not a Model"
 2609.09838,2026-10-31,cs.IT,cs.IT cs.CR math.IT,Proximity Gaps for Gabidulin Codes and Applications
 2609.09860,2026-10-25,cs.LG,cs.LG,Exact Degeneracy Under Balanced k-Shot Sampling:Consequences for Small-Sample Discriminant Analysis on LLM Embeddings
-2609.09867,2026-10-16,cs.DB,cs.DB,Contextual Utility of Quantization Moves in Extreme Low-Bit LLMs
+2609.09867,2026-10-16,cs.DB,cs.DB cs.LG,Contextual Utility of Quantization Moves in Extreme Low-Bit LLMs
 2609.09910,2026-10-27,cs.LG,cs.LG,Structure and Regularization of Fused Objectives in Kernel Discriminant Analysis for Small-Sample-Size Problems
 2609.09934,2026-10-28,cs.IT,cs.IT math.IT,Collision-Free Schedule Acquisition through Slotted ALOHA: Scaling Laws and Fluctuations
 2609.10002,2026-10-09,cs.CV,cs.CV cs.AI cs.CR cs.LG,What Makes Adversarial Examples Transfer Across Deepfake Detectors?
@@ -8269,6 +8269,7 @@ id,created,primary_cat,categories,title
 2609.14490,2026-10-10,cs.FL,cs.FL,Compressed Subsequence Checking is PSPACE-complete
 2609.14501,2026-10-25,math.NA,math.NA cs.NA,Hankel-Koopman Finite-Horizon Energy Decomposition of Coupled Experimental Data: A Three-Phase Data-Driven Twin Forecasting Framework
 2609.14545,2026-10-13,math.NA,math.NA cs.NA,On a class of supraconvergent Hermite-type methods for advection-diffusion equations
+2609.14550,2026-10-13,cond-mat.dis-nn,cond-mat.dis-nn cond-mat.stat-mech cs.NE,Statistical Landscape Exploration and Weak-Field Defects in Selective Oscillator Ising Machines
 2609.14621,2026-10-06,quant-ph,quant-ph cs.IT math.IT,The classical capacity of generalized amplitude-damping channels and its strong-converse exponent
 2609.14640,2026-10-01,cs.DC,cs.DC,PaxosLease Revisited: A Checked Model of Diskless Distributed Leases
 2609.14643,2026-10-03,cs.AR,cs.AR cs.DC,BigMoMo: Efficient Inference of Large-Scale MoE with Speculative Decoding on Mobile Devices
@@ -8948,7 +8949,7 @@ id,created,primary_cat,categories,title
 2609.33334,2026-10-08,cs.LG,cs.LG cs.CL,"When to Evict, Not What to Keep: Draft-Guided Eviction for Training-Free KV-Cache Compression"
 2609.33357,2026-10-26,cs.AI,cs.AI,DISCERN: Can AI Agents Work Like Scientists and Guide Discovery?
 2609.33367,2026-10-20,cs.CY,cs.CY,Is AI Widening the Wage Gap? A Hybrid Agentic Simulation for Labor Equity
-2609.33386,2026-10-13,cs.GR,cs.GR cs.MA,"Sivia: Learning to Draw, Learning to Learn"
+2609.33386,2026-10-13,cs.GR,cs.GR cs.AI cs.CV cs.MA,"Sivia: Learning to Draw, Learning to Learn"
 2609.33401,2026-10-03,cs.CR,cs.CR cs.AI cs.SE,"Evaluating System One Models for Agent Security Decisions: Reliability, Calibration, and Selective Automation"
 2609.33402,2026-10-09,cs.CV,cs.CV,VaME: Exploring Variational Latent Reasoning for Multimodal Embeddings
 2609.33423,2026-10-12,cs.RO,cs.RO,Large Language Models for Model-Based Robot Design
@@ -10404,7 +10405,7 @@ id,created,primary_cat,categories,title
 2610.02510,2026-10-01,cs.AI,cs.AI cs.IR,On-Premises Multi-Course RAG Tutoring for Business Education: Hardware-Software Trade-offs in a Campus AI Tutor
 2610.02511,2026-10-01,cs.LG,cs.LG astro-ph.EP,Post-Training Quantization of Autoregressive Weather Models
 2610.02513,2026-10-01,cs.CV,cs.CV cs.AI,From Fragments to Global Maps: Learning Vectorized Map Aggregation with Large Language Models
-2610.02515,2026-10-01,physics.plasm-ph,physics.plasm-ph cs.AI cs.LG,IGNITE Tokamak World Model Architecture
+2610.02515,2026-10-01,physics.plasm-ph,physics.plasm-ph cs.AI cs.LG cs.RO,IGNITE Tokamak World Model Architecture
 2610.02516,2026-10-01,cs.LG,cs.LG cs.AI,Student-Guided Teacher Distillation for Efficient LLM Task Routing: Positioning Against Jev-Style System-1 Classifiers
 2610.02517,2026-10-01,cs.LG,cs.LG,Learning the Latent Structure: A Feature-Centric Approach to Graph Data Augmentation
 2610.02520,2026-10-01,cs.LG,cs.LG cs.AI,Instance-Dependent Regret for CMDPs with Step-Wise Constraints
@@ -11031,7 +11032,7 @@ id,created,primary_cat,categories,title
 2610.03615,2026-10-02,cs.RO,cs.RO,Bridging Frontier Reasoning and Robot Execution: From Autonomous Demonstration Generation to Dense Language Supervision
 2610.03616,2026-10-02,cs.RO,cs.RO cs.SY eess.SY,LLA-MPC on Embedded Hardware: Rapid Adaptive Control with Thousands of Parallel Models
 2610.03617,2026-10-02,cs.CV,cs.CV,DEPICT: Scoring Text-to-Image Alignment by Answer Agreement
-2610.03618,2026-10-14,cs.AI,cs.AI cs.CV cs.MM,Video-Time Priors for EEG-fNIRS Emotion Regression on Familiar Videos
+2610.03618,2026-10-14,cs.AI,cs.AI cs.CV cs.MM cs.SD,Video-Time Priors for EEG-fNIRS Emotion Regression on Familiar Videos
 2610.03620,2026-10-02,cs.LG,cs.LG cs.RO,UniIntervene++: An Adaptive Intervention Agent for Efficient Real-World Reinforcement Learning
 2610.03621,2026-10-02,cs.GT,cs.GT cs.CC cs.DS cs.LG,Normal-Form Correlation in Markov Games
 2610.03622,2026-10-02,cs.RO,cs.RO,CORNAV: Construction-Aware Reasoning for Robot Navigation on Active Worksites
@@ -16007,7 +16008,7 @@ id,created,primary_cat,categories,title
 2610.12888,2026-10-09,math.NA,math.NA cs.NA,Numerical Smoothness and Error Analysis for Evolution Equations
 2610.12890,2026-10-09,cs.SE,cs.SE,Evaluation of Software Quality Through Refactoring Commit-Impact Analysis
 2610.12891,2026-10-09,cs.HC,cs.HC,The AI Side of the Human-AI Companion Relationship: Contributions to Users' Mental Models
-2610.12893,2026-10-09,cs.CR,cs.CR cs.SE,"Vulnerable Models in the AI Supply Chain: An Empirical Study of Adoption, Propagation, and Usage Patterns"
+2610.12893,2026-10-09,cs.CR,cs.CR cs.AI cs.SE,"Vulnerable Models in the AI Supply Chain: An Empirical Study of Adoption, Propagation, and Usage Patterns"
 2610.12894,2026-10-09,stat.ML,stat.ML cs.LG stat.CO,Generalized Determinantal Point Processes for Attraction and Repulsion with Distinct Interaction Kernels
 2610.12895,2026-10-09,cs.CV,cs.CV,MeshBind: Point-to-Mesh Binding for Non-Rigid Scene Flow Automatic Annotation
 2610.12897,2026-10-09,cs.CV,cs.CV,AD-SRF: Attack-Defense Semantic Reinforcement for Multi-Modal Image Fusion
@@ -17129,6 +17130,7 @@ id,created,primary_cat,categories,title
 2610.14989,2026-10-10,cs.LG,cs.LG stat.ML,Characterizing the Separability Gap in Prior-Data Fitted Networks
 2610.14993,2026-10-10,cs.SD,cs.SD,Learning Where to Split: Dynamic Band Splitting for Audio Source Separation
 2610.14994,2026-10-10,cs.GT,cs.GT,Best-of-Both-Worlds Fair Division via Subsidies
+2610.14995,2026-10-10,eess.SP,eess.SP cs.SY eess.SY,Optimally Setting RMS Energy Bands for Detecting Oscillations
 2610.14996,2026-10-10,cs.AI,cs.AI,"Certify the Decision, Not Every Score: Exact Top-k Selection from Few Evaluations"
 2610.14997,2026-10-10,cs.RO,cs.RO,Barrier-Constrained Guidance For Real-time Asynchronous VLA Execution
 2610.14998,2026-10-10,cs.LG,cs.LG cs.AI,Recurrent In-Context Learning for Tabular Foundation Models
@@ -20762,7 +20764,7 @@ id,created,primary_cat,categories,title
 2610.21763,2026-10-15,cs.CL,cs.CL cs.SD,Bias Mitigation in Audio-Enabled LLMs through Adversarial Training and Distillation Methods
 2610.21764,2026-10-15,cs.LG,cs.LG,Q($γ_H$): Entropy-Guided Horizon Mixing in Multi-Discount Q-Learning
 2610.21767,2026-10-15,cs.AI,cs.AI,From Research Goals to Scientific Closure: Evaluating Agents Through Evidence-Supported Physics Research
-2610.21772,2026-10-15,eess.SY,eess.SY cs.SY,Scaling up statistical model checking of cyber-physical systems via algorithm ensemble and parallel simulations over HPC infrastructures
+2610.21772,2026-10-15,eess.SY,eess.SY cs.SE cs.SY,Scaling up statistical model checking of cyber-physical systems via algorithm ensemble and parallel simulations over HPC infrastructures
 2610.21773,2026-10-15,cs.SD,cs.SD cs.AI,CF-AVSS: A Coarse-to-Fine Audio-Visual Speech Separation Framework with Target-Speaker Refinement and Post-Fusion for Real-World AVSE Challenge
 2610.21778,2026-10-15,quant-ph,quant-ph cs.LG,"Same Spectrum, Harder First-Order Training: Phase-Locking in Single- versus Multi-Qubit Re-Uploading Circuits"
 2610.21780,2026-10-15,cs.CV,cs.CV cs.AI,DINO-FIL: Multi-Layer Transformer Fusion for Generative Inpainting Forgery Localization
@@ -22636,7 +22638,7 @@ id,created,primary_cat,categories,title
 2610.25290,2026-10-18,cs.CV,cs.CV,MotionShift: Environment-Compatible Motion Transfer via Planner-Evaluator Synergistic Adaptation
 2610.25292,2026-10-18,cs.SD,cs.SD eess.AS,Does Expert Supervision Improve Text-to-Speech? An Empirical Study of Preference Optimization
 2610.25296,2026-10-18,cs.LG,cs.LG cs.AI,World Model Interpretability: From Decoding Representations to Understanding Latent Worlds
-2610.25297,2026-10-18,cs.GR,cs.GR,Walk in Envelopes: Efficient Branching Walk-on-Spheres via Certified Solution Bounds
+2610.25297,2026-10-18,cs.GR,cs.GR cs.NA math.NA,Walk in Envelopes: Efficient Branching Walk-on-Spheres via Certified Solution Bounds
 2610.25298,2026-10-18,cs.AI,cs.AI cs.CL cs.CY,Aligning Language Models with Indigenous Community Cosmovision through Constitutional AI
 2610.25300,2026-10-18,cs.LG,cs.LG cs.AI cs.CL,Learning When to Abort in Transformer Planning: A Mechanistic Study
 2610.25301,2026-10-18,cs.SD,cs.SD cs.AI eess.AS,Shared-Private Cross-Modal Discrepancy Learning for Imbalanced Multi-Source Audio-Visual Deepfake Detection
@@ -23102,7 +23104,7 @@ id,created,primary_cat,categories,title
 2610.26104,2026-10-19,cs.LG,cs.LG,Declarative Explanations for Graph Neural Networks: A Demonstration
 2610.26105,2026-10-19,cs.IR,cs.IR cs.AI,Don't Rewrite the SID Map: Topology Preservation for Generative Retrieval in Dynamic E-Commerce Search
 2610.26106,2026-10-19,cs.RO,cs.RO cs.MA,A GPU-Resident Pipeline for Multi-Robot 3D Inspection with Limited Perception
-2610.26110,2026-10-19,math.NA,math.NA cs.NA,Full-horizon magnetic control of the Vlasov--Poisson system for plasma confinement
+2610.26110,2026-10-19,math.NA,math.NA cs.NA math.OC physics.comp-ph physics.plasm-ph,Full-horizon magnetic control of the Vlasov--Poisson system for plasma confinement
 2610.26112,2026-10-19,cs.SD,cs.SD cs.MM eess.AS,Applicability and Generalization of Audio Fingerprinting Methods to Speech
 2610.26114,2026-10-19,cs.LG,cs.LG,From Retrieval to Recognition:Knowledge-Enhanced Post-training of Time Series Foundation Models for Classification
 2610.26116,2026-10-19,cs.LG,cs.LG,Variance-Aware Non-Stationary Bandits:All-Budget Regret Bounds and Adaptation Costs
@@ -25901,7 +25903,7 @@ id,created,primary_cat,categories,title
 2610.31799,2026-10-22,eess.SY,eess.SY cs.SY,Exposing Noise-Deficiency Signatures of Deep Learning-Based False Data Injection Attacks Through AC State Estimation
 2610.31801,2026-10-22,cs.RO,cs.RO,KiRoSe: Using Kinematic Data for Efficient Segmentation of Robot Demonstrations
 2610.31803,2026-10-22,cs.CV,cs.CV cs.RO,StackGen3D: Stable 3D Block Stack Generation from Multiview Silhouettes
-2610.31808,2026-10-22,cs.AI,cs.AI,Patronizing and Condescending Language Detection in English and Mandarin
+2610.31808,2026-10-22,cs.AI,cs.AI cs.CL,Patronizing and Condescending Language Detection in English and Mandarin
 2610.31809,2026-10-26,cs.LG,cs.LG cs.SE,CuraLoc: Repository-Level Fault Localization via Planned Code Inspection
 2610.31810,2026-10-26,cs.AI,cs.AI cs.LO,PaperFormalizer: Author-in-the-Loop Autoformalization of Research Papers in Lean
 2610.31812,2026-10-22,cs.RO,cs.RO cs.AI,PrefO2O: Zero-Shot Preference-Based Reinforcement Learning via Offline-to-Online Latent Preference Transfer
@@ -26213,7 +26215,7 @@ id,created,primary_cat,categories,title
 2610.32345,2026-10-23,cs.SE,cs.SE cs.CR,DeepAVR: Deep Analysis via Multi-Agent Collaboration for Automated Vulnerability Repair
 2610.32346,2026-10-23,cs.CC,cs.CC,Settling Nondeterministic Communication Complexity of Graph Connectivity
 2610.32348,2026-10-23,cs.RO,cs.RO,LogLook: Execution-Grounded Memory for Frontier-Model Robot Planners
-2610.32349,2026-10-23,cs.CL,cs.CL cs.SD,Why Full-Duplex Speech Models Collapse in Long Conversations
+2610.32349,2026-10-23,cs.CL,cs.CL cs.AI cs.SD,Why Full-Duplex Speech Models Collapse in Long Conversations
 2610.32356,2026-10-23,cs.CR,cs.CR,Embedding Large PQC KEMs in IKEv2
 2610.32360,2026-10-23,cs.CV,cs.CV cs.SE,Search-Based Testing of Modality Sensitivity in Vision Language Models
 2610.32361,2026-10-23,cs.AI,cs.AI,FOCUS: A Lightweight Mamba-2 Model for EEG-Based Cognitive Workload Classification
@@ -26391,7 +26393,7 @@ id,created,primary_cat,categories,title
 2610.32697,2026-10-23,cs.CV,cs.CV cs.AI,SP-Guide: Enhancing Aerial Vision-Language Navigation with Spatial Priors
 2610.32698,2026-10-23,cs.MA,cs.MA,Agent-Based Transport Model Calibration via Online Stochastic Batch Optimization
 2610.32699,2026-10-23,math.NA,math.NA cs.NA,Random nodes with positive weights: Richter-Tchakaloff rules and optimal positive quadrature
-2610.32702,2026-10-23,cs.CL,cs.CL cs.SD,CounselPlex: A Stressor-Aware Full-Duplex Counseling Model
+2610.32702,2026-10-23,cs.CL,cs.CL cs.AI cs.SD,CounselPlex: A Stressor-Aware Full-Duplex Counseling Model
 2610.32705,2026-10-23,math.OC,math.OC cs.NA math.NA,Superlinear Convergence of Cyclic Gradient Methods with Historical Ritz Step Sizes
 2610.32708,2026-10-23,stat.ML,stat.ML cs.LG math.ST stat.TH,Score-Preserving Continual Lasso under Task Shift
 2610.32709,2026-10-23,cs.CV,cs.CV,Are Textual Residuals Truly Complementary? Learning Visual Complements under Semantic Superposition for Visible-Infrared Person Re-Identification
@@ -26520,6 +26522,7 @@ id,created,primary_cat,categories,title
 2610.32983,2026-10-27,cs.CY,cs.CY cs.HC,New Lenses on Learning Design: Course Types and Indicators from Large-Scale Moodle Data
 2610.32988,2026-10-31,cs.MA,cs.MA cs.AI cs.SI,LLM-Augmented Agent-Based Simulation of Cyber Social Agents
 2610.33005,2026-10-29,cs.CL,cs.CL cs.LG,OpenEBFM: Energy-based Foundation Models Are Scalable Architecture
+2610.33034,2026-10-14,cs.SI,cs.SI,"Algorithmic Fairness for Influence Maximization: A Survey of Models, Metrics, and Optimization Techniques"
 2610.33036,2026-10-27,cs.CL,cs.CL cs.AI cs.SD eess.AS,A Benchmark for Controllable Speaking-Style Captioning in Audio-Language Models
 2610.33038,2026-10-15,cs.CL,cs.CL cs.CV cs.LG,EviGround-CT: Sentence-to-Volume Grounding for Verifying LLM-Generated Chest CT Reports
 2610.33039,2026-10-15,cs.CV,cs.CV,Nemotron 3.5 Bolt 74B-A9B 24GB: A Hybrid Vision-Language Model for Local AI
@@ -27407,7 +27410,7 @@ id,created,primary_cat,categories,title
 2610.34778,2026-10-26,cs.AI,cs.AI cs.CY cs.SE,Arya Forge: Auditing Validation and Release Approval for Financial Instruction Data
 2610.34781,2026-10-26,cs.AI,cs.AI,Uncovering the Turing Test's Latent Signal: Indistinguishability as a Reward
 2610.34782,2026-10-26,cs.CV,cs.CV cs.AI,ToDoPro: Faster and Better Reference-Based Generation: Early Token Reduction via Downsampled Self-Probing
-2610.34785,2026-10-26,cs.CV,cs.CV cs.CL,Natural Jammers: When Non-Robust Features Become Antagonistic
+2610.34785,2026-10-26,cs.CV,cs.CV,Natural Jammers: When Non-Robust Features Become Antagonistic
 2610.34789,2026-10-26,cs.RO,cs.RO,ISB-NMPC: Interception-Oriented Spherical-Bearing Nonlinear Model Predictive Control for Quadrotors
 2610.34790,2026-10-26,cs.CL,cs.CL,BehaviorMem: Building and Evaluating User Memory from Real-World E-Commerce Behavior Streams
 2610.34791,2026-10-26,cs.CL,cs.CL,Text Is the Bottleneck: A Small-Scale Replication of LLM Game Playing in Riichi Mahjong
@@ -27993,7 +27996,7 @@ id,created,primary_cat,categories,title
 2610.36082,2026-10-26,cs.LG,cs.LG cs.AI cs.CL,How Much Does the Hint Matter? Scope Conditions for Hindsight Self-Distillation in Financial Reasoning
 2610.36083,2026-10-26,cs.CL,cs.CL cs.LG q-fin.ST q-fin.TR,FinLLM-KG: Knowledge Graph-Enhanced LLMs for Financial Sentiment Analysis in Algorithmic Trading
 2610.36092,2026-10-26,physics.comp-ph,physics.comp-ph cs.CE,Efficient regime boundary detection in discontinuous simulation models
-2610.36095,2026-10-26,cs.LG,cs.LG,Instruction Capacity: Behavior and Degradation of Language Models under Controlled Load
+2610.36095,2026-10-26,cs.LG,cs.LG cs.CL,Instruction Capacity: Behavior and Degradation of Language Models under Controlled Load
 2610.36097,2026-10-26,cs.LG,cs.LG math.OC stat.ML,Minimax-Optimal Small-Loss Bounds for Online Linear Optimisation on $\ell_p$ Balls
 2610.36098,2026-10-26,cs.GR,cs.GR,Texture Consolidation of Generated Multi-View Renderings
 2610.36100,2026-10-26,cs.AI,cs.AI,CohortFlow: A Steerable Clinical Cohort Curation Agent with Localized Semantic Correction
@@ -30416,7 +30419,7 @@ id,created,primary_cat,categories,title
 2610.41418,2026-10-30,cs.SI,cs.SI,Robust Opinion Maximization
 2610.41420,2026-10-30,cs.LG,cs.LG cs.AI cs.CL,SparseGDN: Chunk Sparse in Linear Attention
 2610.41423,2026-10-30,cs.NI,cs.NI cs.SY eess.SY,Vehicle clustering and resource scheduling scheme based on collaborative perception of wireless resources
-2610.41424,2026-10-30,cs.LG,cs.LG,A Unified XAI-NSAI Analytical Framework for Trustworthy IoT Anomaly Detection
+2610.41424,2026-10-30,cs.LG,cs.LG cs.AI cs.CR,A Unified XAI-NSAI Analytical Framework for Trustworthy IoT Anomaly Detection
 2610.41425,2026-10-30,cs.IR,cs.IR,How BERT-based Cross-Encoders Model Relevance in Information Retrieval?
 2610.41426,2026-10-30,cs.CV,cs.CV,FlexReader: Towards Adaptive Decoding Paths for Efficient Arbitrary-Length Scene Text Recognition
 2610.41429,2026-10-30,cs.RO,cs.RO cs.SY eess.SY math.OC,Physically Constrained Kinematic Calibration for High-Precision Robotic Needle Guidance
@@ -30648,7 +30651,7 @@ id,created,primary_cat,categories,title
 2610.41900,2026-10-30,cs.AI,cs.AI,Using Machine Learning to Measure Self-Efficacy Belief Through Learners' Interaction Traces in Technology-Enhanced Learning
 2610.41901,2026-10-30,cs.AI,cs.AI,ReX-GG: a LLM Ensemble Pipeline for Relation-extraction and Graph Generation
 2610.41902,2026-10-30,math.FA,math.FA cs.IT math.IT,On approximate support versions of Donoho--Stark uncertainty principles for $k$-Hadamard operators
-2610.41903,2026-10-30,stat.ML,stat.ML cs.IT cs.LG math.IT,Statistical Foundations of Reinforcement Learning: A Non-Asymptotic Perspective
+2610.41903,2026-10-30,stat.ML,stat.ML cs.IT cs.LG math.IT math.OC,Statistical Foundations of Reinforcement Learning: A Non-Asymptotic Perspective
 2610.41905,2026-10-30,cs.IR,cs.IR cs.CL,Completeness and Cost of Retrieval Structures for Multi-Tool Requests in LLM Agents
 2610.41909,2026-10-30,cs.AI,cs.AI,Structure-Aware Skill Retrieval and Arbitration for Optimization Modeling
 2610.41910,2026-10-30,eess.SY,eess.SY cs.SY math.OC,Safety Verification for Voltage Control in Inverter Dominated Radial Distribution Networks under Actuator and Sensor Adversarial Attacks
@@ -30703,7 +30706,7 @@ id,created,primary_cat,categories,title
 2610.42032,2026-10-30,cs.CR,cs.CR,"Beyond Smart Homes: Characterizing IoT Vulnerabilities Across Sectors, Vendors, and Products"
 2610.42033,2026-10-30,cs.DM,cs.DM cs.CC math.CO,Treedepth is NP-Hard on Planar Graphs of Maximum Degree 3
 2610.42036,2026-10-30,cs.CV,cs.CV cs.AI cs.LG,Learning Clean Generative Processes from Noisy Measurements
-2610.42039,2026-10-30,cs.AI,cs.AI cs.CL cs.LG,"Same Question, Different Answers: Auditing Persona-Dependent Variation in Six LLMs on Smoking-Cessation Advice"
+2610.42039,2026-10-30,cs.AI,cs.AI cs.CL cs.CY cs.LG cs.SC,"Same Question, Different Answers: Auditing Persona-Dependent Variation in Six LLMs on Smoking-Cessation Advice"
 2610.42040,2026-10-30,math.OC,math.OC cs.AI stat.ML,Near-Optimal Second-Order Convex Finite-Sum Optimization under Individual Smoothness
 2610.42042,2026-10-30,cs.LG,cs.LG cs.SD q-bio.QM,"A richness-sensitive Acoustic Biodiversity Index from species-level detections: classifier benchmarking, false-positive control and validation against standard soundscape indices in an African savanna and an urban zoo"
 2610.42043,2026-10-30,cs.RO,cs.RO cs.NE cs.SY eess.SY,"Proof-Carrying Evolution: Black-Box Search, White-Box Flight"
@@ -31347,13 +31350,547 @@ id,created,primary_cat,categories,title
 2611.03713,2026-10-31,cs.AI,cs.AI cs.LG,Unsatz: Evaluating Scientific Discovery Without a Given Ansatz
 2611.03717,2026-10-31,cs.CV,cs.CV cs.AI,Physics-Informed Functional Tucker Method with RKHS Factors for Sparse Spatiotemporal Reconstruction
 2611.03718,2026-10-31,eess.AS,eess.AS cs.AI,NepTTS-Bench: Native-Speaker Benchmarking and NepaliMOS for Nepali Text-to-Speech
+2611.05400,2026-10-16,q-bio.QM,q-bio.QM cs.CV eess.IV,Deep-Learning Algorithm for Indeterminate Thyroid Nodules: Comparison and Combination with Molecular Testing
 2611.05415,2026-10-30,cs.AR,cs.AR,HippocamPEX: A Hippocampus-Inspired In-Silico Architecture for Context-Aware Sequence Prediction
 2611.06938,2026-10-30,math.HO,math.HO cs.NA math.NA,Support in the domain of numerical algorithms in the education of future secondary school mathematics teachers
 2611.06939,2026-10-30,cs.SE,cs.SE,A Multi-Modal Robotic Framework for Physical GUI Interaction Testing
 2611.06940,2026-10-31,q-bio.NC,q-bio.NC cs.NE,From Connection Loss to Collision: Closed-Loop Fault Assessment of a Fly-Connectome SNN
+2611.08512,2026-10-04,cs.LG,cs.LG,Interpretable Multifidelity Learning with Kolmogorov-Arnold Networks for Spatiotemporal Nuclear Reactor Flow Modeling
+2611.08516,2026-10-22,cs.OS,cs.OS cs.CR cs.MA cs.SE,Aegis OS: A Transactional Multi-Tenant Operating System Runtime for Eliminating Authorization Fatigue in Autonomous Coding Agents
+2611.08519,2026-10-26,cs.IR,cs.IR,RedMall: Generative Recommendation for Large-Scale E-commerce
 2611.08522,2026-10-30,cs.LG,cs.LG,What Are LLM Agents Actually Learning on Low-Budget Molecular Optimization Benchmarks?
+2611.09932,2026-10-13,cs.RO,cs.RO cs.LG,Preference-Augmented Distributional Reinforcement Learning for Risk-Sensitive Navigation
+2611.09933,2026-10-13,cs.CL,cs.CL,BIBIMBAP: A Benchmark for Instructional BIM-Based Automated Programming
+2611.09935,2026-10-13,cs.LG,cs.LG cs.DC cs.IT cs.SY eess.SY math.IT,Fresh Enough to Decide: Age of Intelligence for Cost-Aware Model Synchronization in Dynamic IoT Systems
+2611.09936,2026-10-13,cs.CL,cs.CL cs.AI,"How Many Examples, and Which Ones? A Study of In-Context Learning for Natural Language Inference"
+2611.09937,2026-10-13,cs.RO,cs.RO cs.AI cs.LG,Efficient Learning of Differentiable MPC Policies on the GPU via Smoothed ADMM and First-Order Reinforcement Learning
+2611.09939,2026-10-14,cs.CL,cs.CL cs.CV cs.LG,"Rethinking Supervision Targets for Multimodal LLM Unlearning: Less Private Information, Reduced Distribution Shift"
+2611.09941,2026-10-14,cs.CL,cs.CL cs.AI cs.LG,Topic-Aware Multi-Task Mental Health Classification with Active Learning-Based Stepwise Relabeling for Social Media Conversations
+2611.09942,2026-10-15,cs.CL,cs.CL cs.AI,MedToolFault and MedGuard: evaluating and improving clinical agent reliability
+2611.09953,2026-10-22,cs.CV,cs.CV cs.LG,Confusion-Adaptive Margin Learning for Handwritten Letter Recognition: A Controlled Study on EMNIST Letters
+2611.09954,2026-10-23,cs.CV,cs.CV cs.AI,DiffusedSplitFed: Latent Diffusion-based Obfuscation for Reconstruction-Resilient Split Federated Medical Image Segmentation
+2611.09955,2026-10-24,cs.CV,cs.CV,RadAI: Gaze-Intention Fusion Pipeline for Attention-Guided Educational Videos in Chest X-Ray Interpretation
+2611.09956,2026-10-26,cs.CV,cs.CV,MAPA: Mode-Aware Prototype Allocation for Latent Dataset Distillation in 3D Medical Classification
+2611.09957,2026-10-26,cs.CV,cs.CV cs.AI,HALMES: Knowing When to Intervene in LVLM Hallucination Mitigation
+2611.09958,2026-10-26,cs.CV,cs.CV cs.LG,HippoMamba: A Mamba-augmented network for hippocampal segmentation and serial volumetry in Alzheimers disease
+2611.09959,2026-10-26,cs.CV,cs.CV cs.LG,"A four-view smartphone video dataset of a robot-held flexible strip, with camera poses and a 3D LaGSplat baseline"
+2611.09960,2026-10-26,cs.CV,cs.CV,SceneShifter: Training-free Multi-Scene Temporal Control for Audio-driven Human Animation
 2611.09968,2026-10-30,cond-mat.soft,cond-mat.soft cs.DM cs.IT math.IT,Topology and Information in Regularized Transport on Graphs
 2611.09971,2026-10-30,cs.CV,cs.CV,Clinically Informed Colour Encoding Improves the Localisation and Stability of Explanations in Deep Learning ECG Models: External Validation in a UK Biobank Epilepsy Cohort
 2611.09973,2026-10-31,cs.CV,cs.CV cs.DC,ReelCache: An Efficient KV Cache Compression and Management System for Multi-Round Video Generation
 2611.09977,2026-10-31,cs.CV,cs.CV cs.AI,Seeing Like a Shopper: Validating Vision-Language Models as Synthetic Consumers
+2611.12896,2026-10-10,cs.MS,cs.MS cs.PL math.OC,Efficient Conversion of Algorithms to Linear Programs
+2611.12899,2026-10-13,q-fin.CP,q-fin.CP cs.AI cs.CE,AFNO: Universal Certifiably-Arbitrage-Free Operator Learning Framework for European Call-Price Surfaces
+2611.12900,2026-10-14,cs.CL,cs.CL,From Relevant Posts to Attributable Spans: Explicit Symptom Evidence for Depression Questionnaire Inference
+2611.12901,2026-10-14,cs.CL,cs.CL cs.AI,Rethinking in Spikes: Mitigating Hallucinations in MDLMs with Step-Aware Decoding
+2611.12902,2026-10-14,cs.CL,cs.CL,TimeOmni-o1: Bidirectionally Coupling Time Series Foundation Models and LLMs for Multimodal Reasoning and Forecasting
+2611.12903,2026-10-14,cs.CL,cs.CL cs.AI,SELD: Detecting Silent Evidence Loss in Context Compression beyond the Answer
+2611.12904,2026-10-14,cs.CL,cs.CL cs.AI cs.LG,Actionable Feedback: Improving Model Capabilities from User Edit Data on Clinical Documentation
+2611.12906,2026-10-15,cs.CL,cs.CL cs.AI,Brasilidade: Measuring Brazilian Identity for Large Language Models
+2611.12907,2026-10-17,cs.MS,cs.MS cs.CC cs.DS cs.SC,"51 Additions per Recursive Step for Rank-23 $3\times3$ Matrix Multiplication, Machine-Checked over Arbitrary Rings"
+2611.12908,2026-10-21,physics.geo-ph,physics.geo-ph cs.LG physics.data-an stat.ML,Generative Learning on Manifolds for Probabilistic Seismic Performance Assessment and Structural Identifiability
+2611.12911,2026-10-22,cs.CV,cs.CV,"Uncovering the Blind Spots of OKS-mAP: A Unified Protocol for Occlusion, Joint-Angle, and Temporal Evaluation of 2D Pose Estimators"
+2611.12912,2026-10-22,cs.MM,cs.MM cs.CV,Large-area Spatially Aligned Anchors
+2611.12913,2026-10-25,cs.MM,cs.MM cs.AI cs.CL cs.LG,Möbius Interaction Filtering: Order-Selective Spectral Regularization for Multimodal Humor Detection
+2611.12916,2026-10-27,cs.MM,cs.MM cs.NI eess.IV,One Rater to Score Them All: Frozen Large Language Model Anchoring for Video Quality of Experience
+2611.14528,2026-10-02,stat.AP,stat.AP cs.NA math.NA math.PR,A Goal-Oriented Bayesian Experimental Design to Reduce Uncertainty in Sparse-Angle X-ray Computed Tomography
+2611.14529,2026-10-05,stat.AP,stat.AP cs.LG stat.ME,"Clustering trajectories of modelled estimates: an uncertainty-aware framework, with an application to global cardiovascular disease burden, 1990 to 2023"
+2611.14532,2026-10-08,cs.CE,cs.CE cs.LG,Enhancing Resolution and Reliability with Attention Mechanisms in Nuclear Accident Surrogate Modeling
+2611.14533,2026-10-09,stat.AP,stat.AP cs.LG,Quantifying Methodological Inflation in Clinical Machine Learning: A Cross-Modality Audit of Subject-Level Leakage and Nested Feature Selection for Parkinson's Disease
+2611.14534,2026-10-12,cs.CE,cs.CE cs.LG physics.flu-dyn,Learning Nonlinear Transient Dynamics in Fluid Flow Networks with the Neural Basis Method
+2611.14536,2026-10-13,stat.AP,stat.AP cs.AI cs.LG cs.SY eess.SY,Gaussian processes for real-time urban traffic estimation using a fleet of drones
+2611.14537,2026-10-13,stat.AP,stat.AP cs.LG,Modeling Drug Overdose Mortality Levels Using Social Vulnerability Indicators in U.S. Counties: A Double Machine Learning Approach for Causal Analysis
+2611.14539,2026-10-14,stat.AP,stat.AP cs.LG q-fin.ST,Can a search hold its own bar? In-loop deflation and its exploits in autonomous strategy discovery
+2611.14542,2026-10-19,stat.AP,stat.AP cs.LG,Modelling the occurrence and reporting dynamics of weather-related home insurance claims
+2611.14544,2026-10-26,cs.AI,cs.AI eess.IV,Zugwise: Domain-Aware Game Reconstruction for Digitizing Handwritten Chess Scoresheets
+2611.14545,2026-10-27,cs.CE,cs.CE cs.AI cs.LG,metalSPARSE: A 2:4 Semi-Structured Sparse GEMV Kernel for Apple Silicon GPUs
 2611.14548,2026-10-29,cs.CR,cs.CR cs.AI,SideTaskBench: Measuring Unauthorized Side-Task Delivery in Coding Agents
+2611.17351,2026-10-08,physics.ins-det,physics.ins-det cs.LG,Unsupervised Anomaly Detection in Measured Neutron Flux Profiles of the SAFARI-1 Research Reactor
+2611.17354,2026-10-11,physics.ins-det,physics.ins-det cs.AI cs.LG hep-ex hep-ph,Hybrid Quantum-Classical Sequence Models for Sample-Efficient Energy Regression in Simulated Calorimeter Showers
+2611.17355,2026-10-17,cs.HC,cs.HC cs.SE,Everything is an Operational View: UI as a Projection over Context in Agentic Systems
+2611.17356,2026-10-19,physics.ins-det,physics.ins-det cs.LG physics.data-an,Waveform-based pulse timing enhanced by self-supervised neural regression models for digital nuclear instrumentation
+2611.17359,2026-10-28,cs.SC,cs.SC hep-th,fieldsmith: Automated symbolic derivation in classical field theory and gauge theory from LaTeX input
+2611.18632,2026-10-05,cs.SE,cs.SE,"LLMs in DevSecOps: A Systematic Mapping of Models, Evidence, and Research Gaps Across the Software Lifecycle"
+2611.18633,2026-10-06,cs.SI,cs.SI cs.AI math.CO,Minimum cores in lattice graphs: zonotope structure and quartic growth
+2611.18634,2026-10-06,q-bio.QM,q-bio.QM cs.AI cs.IR cs.MA q-bio.NC,Brain AI Scientist: An Evidence-Based Multi-Agent System for Translational Neuroimaging in Precision Psychiatry
+2611.18635,2026-10-13,cs.LG,cs.LG cs.AI,Multimodal Fusion with Pre-trained Models for Psychotherapy Outcome Prediction from Emotional Dynamics
+2611.18636,2026-10-13,cs.LG,cs.LG stat.AP,Predictive maintenance in manufacturing: The operational value of continual machine learning
+2611.18637,2026-10-14,cs.CL,cs.CL cs.AI cs.CV cs.LG,"ReVision: Selective Intrinsic Reasoning for Tool-Augmented, Reasoning-Intensive VQA"
+2611.18640,2026-10-14,cs.LG,cs.LG cs.CL,SERAG: SEmantical and Relational approach for Anomaly detection on knowledge Graphs
+2611.18641,2026-10-14,cs.LG,cs.LG cs.CV,HIMX: mixed-format matrix multiplication based on customized HIFLOAT4 representations
+2611.18642,2026-10-14,cs.AI,cs.AI cs.LG,Agents Cannot Hand Over What They Have Not Yet Understood
+2611.18643,2026-10-14,cs.LG,cs.LG cs.AI,FedFit: Federated Dynamic Sparse Training via Fisher Information scoring
+2611.18644,2026-10-14,cs.LG,cs.LG cs.AI,Minari: Infrastructure for Collaborative Reinforcement Learning Datasets
+2611.18645,2026-10-14,stat.ML,stat.ML cs.LG,Domino: Joint Unmasking via First-order Markov Chain for Few-Step Masked Diffusion
+2611.18646,2026-10-15,cs.LG,cs.LG cs.AI,RSIMed: Scaling Medical Foundation Models beyond Limited Clinical Data via Retrieval-Grounded Self-Evolution
+2611.18647,2026-10-15,cs.LG,cs.LG cs.AI cs.MA,Screen Before You Add: Reducing Candidate Inference in Model Ensembles
+2611.18648,2026-10-15,cs.LG,cs.LG cs.AI cs.CL,Rethinking Offline On-Policy Distillation: From Scalar Advantages to Distributional Supervision
+2611.18649,2026-10-15,cs.LG,cs.LG cs.AI,Algebraic Interaction: A Recipe for Neural Architecture Generation
+2611.18650,2026-10-15,cond-mat.dis-nn,cond-mat.dis-nn cs.IT cs.LG math.IT math.PR,Random matrix discrepancy -- CLuP algorithm and parametric RDT approach
+2611.18652,2026-10-16,cs.LG,cs.LG,MeltKV: Memory-Aligned KV Cache Compression via Variable-Bit Packed Vector Quantization for Long-Context LLMs
+2611.18653,2026-10-16,cs.CL,cs.CL cs.SD eess.AS,"Winning the Leaderboard, Losing the Distribution: Diagnosing and Mitigating Acoustic Narrowing in Low-Resource ASR"
+2611.18654,2026-10-16,cs.LG,cs.LG,Earth World Model: Physics-constrained latent dynamics for forecasting and environmental scenario analysis
+2611.18655,2026-10-17,cs.LG,cs.LG,Beveridge: Open Weight System One Decision Models with Calibrated Probabilities
+2611.18656,2026-10-17,cs.LG,cs.LG cs.CV,ECOD: Experience-Calibrated On-Policy Distillation for Multi-Turn Agents
+2611.18657,2026-10-18,cs.LG,cs.LG cs.AI cs.NE,SART: Sign-Absolute Reformulation Theory for Binary Variable Reduction in Neural Network Verification
+2611.18658,2026-10-19,cs.LG,cs.LG,Rethinking the Verification of Machine Unlearning
+2611.18661,2026-10-19,cs.CL,cs.CL cs.FL,Non-Deterministic Finite Automata for Telugu Letters and Visualizations for Metrical Poetry
+2611.18662,2026-10-19,cs.LG,cs.LG stat.ML,Stagewise Adaptive Boosting
+2611.18663,2026-10-20,cs.CL,cs.CL,Criterion-Activated Preference Synthesis: Attribution-Preserving Preference Data from Explicit Standards
+2611.18666,2026-10-25,cs.CV,cs.CV cs.AI cs.GR,ReMoVe: Refining a Video Model's Own Motion for Coherent Human Video Generation
+2611.18667,2026-10-25,cs.CV,cs.CV cs.CL cs.MM,Speaking-Clock Mamba: Phoneme-Conditioned State-Space Modeling for Visual Forced Alignment
+2611.18668,2026-10-26,cs.CV,cs.CV,UMM-JEPA: Generative Pretraining via Masked Next-Scale Representation Prediction for Unified Multimodal Models
+2611.18669,2026-10-26,cs.CV,cs.CV,LogicEye: Agent Driven Multimodal Dataset for Interpretable Ophthalmic Diagnosis
+2611.18670,2026-10-26,cs.CV,cs.CV,Evidence-Calibrated Selective Decoding for Reliable Visual Question Answering
+2611.18671,2026-10-26,cs.CV,cs.CV,Thinking from Another Side of the Box: Spacetime Images for Computer Vision
+2611.18672,2026-10-28,cs.CV,cs.CV,"Exists, Valid: Calibrated Validity of Stored 3D Geometry Across Long Observation Gaps"
+2611.18673,2026-10-28,cs.CV,cs.CV cs.LG,Robust-GCD
+2611.18674,2026-10-28,cs.CV,cs.CV,SynPanZ: A Synthetic Dataset to Improve Multi-Animal Pose Estimation in Chimpanzees (Pan troglodytes)
+2611.18676,2026-10-29,physics.chem-ph,physics.chem-ph cs.ET cs.PF quant-ph,Application-Oriented Evaluation of CPU/GPU Quantum Simulators: From Foundational Circuits to Quantum Chemistry
+2611.18678,2026-10-30,cs.CV,cs.CV,Not All Steps Matter: Temporally Adaptive Spectral Control for Concept Removal in Diffusion Models
+2611.21643,2026-10-14,cs.CL,cs.CL cs.SD eess.AS,Sleep2Word: Peripheral-to-EEG Translation via Duration-Aware Wordization
+2611.21644,2026-10-14,cs.CL,cs.CL cs.CV,MInfoVisQA: A Multilingual Benchmark for Information-Rich Visual Question Answering
+2611.21645,2026-10-14,cs.DB,cs.DB cs.CL,Asking What Matters: Disagreement-Guided Ambiguity Detection for Interactive Text-to-SQL
+2611.21646,2026-10-14,cs.CL,cs.CL cs.LG,Limite 1B - Violetto: Technical Report
+2611.21647,2026-10-14,cs.CL,cs.CL cs.MA,FieldGuide: A Corpus Map for Token-Efficient Agentic Document Exploration
+2611.21648,2026-10-14,cs.CL,cs.CL cs.AI,Can an LLM dream? Testing the overfitted brain hypothesis on an agent with text memory
+2611.21649,2026-10-15,cs.CL,cs.CL cs.AI,Literary Language Mashup: Curating Fictions with Large Language Models
+2611.21650,2026-10-15,cs.CL,cs.CL cs.AI,From Preference Data to Personalization: Tracing Sycophancy in Large Language Models
+2611.21651,2026-10-15,cs.CL,cs.CL cs.AI cs.MA,"Consistency Is Not Correction: Separating Confidence, Abstention, and Recovery in LLM Agents"
+2611.21653,2026-10-18,cs.CL,cs.CL cs.AI,Evaluating Semantic Insensitivity in Financial Sentiment Analysis: Implications for Sustainable Financial Decision-Making
+2611.21655,2026-10-27,cs.CV,cs.CV cs.AI,Depth-Aware Activation Steering via Attention Residuals
+2611.21656,2026-10-30,physics.soc-ph,physics.soc-ph cs.MA cs.SI cs.SY eess.SY math.DS math.OC,Cycles of Arbitrary Period in Multidimensional Heterogeneous Hegselmann-Krause Dynamics
+2611.23258,2026-10-01,cs.SE,cs.SE cs.AI,EnvAgent: Multi-Agent Approach to Building Science Environments in the Clouds
+2611.23259,2026-10-02,cs.SE,cs.SE,Controlled Natural Language for Requirements Specification: A Systematic Literature Review
+2611.23260,2026-10-03,cs.SE,cs.SE,Software Engineering for LLM-Based Agents: A Lifecycle-Oriented Survey
+2611.23261,2026-10-07,cs.SE,cs.SE,"Artificial Intelligence in Finance and the Early-Career Skills Shift: A Structured Evidence Synthesis of Decision Delegation, Bank Deployments, and Business Education"
+2611.23263,2026-10-08,cs.SE,cs.SE,Perceived Effectiveness of Social Debt Mitigation Measures: A Preliminary Vignette-Based Survey
+2611.23264,2026-10-08,cs.SE,cs.SE,Escaping the Anthropomorphic Trap: Resolving the Cognitive Mismatch in Future AI Software Development
+2611.23266,2026-10-11,cs.SE,cs.SE,Skill Roulette: Measuring Skill Invocation Rate Across LLM Coding Agents
+2611.23267,2026-10-13,cs.SE,cs.SE cs.CR,"An Industry Perspective on Software Vulnerability Management: A Systematic Review of Approaches, Tools, Practices, and Challenges"
+2611.23268,2026-10-14,cs.SE,cs.SE cs.PL,f2x50: A Repository-Scale Benchmark for Fortran-to-X Software Migration
+2611.23271,2026-10-15,cs.SE,cs.SE,"Skip-Level Meetings: Benefits, Risks, and Design Considerations Informed by Bypassed Managers' Experiences"
+2611.23273,2026-10-16,cs.SE,cs.SE cs.CV,"torchtest2: One-Call Sanity Checks for PyTorch Models,Evaluated on Real and Unseen Architectures"
+2611.23274,2026-10-20,cs.SE,cs.SE cs.CL,A Concurrent Structured Record Mirrored the Prose It Accompanied: A Pre-Registered Conceptual Replication and Extension of the Hide Pending Tool Call Scenario
+2611.23275,2026-10-21,cs.SE,cs.SE,AI Code Review Requires Revision-Aware Evidence of Concern Resolution
+2611.23276,2026-10-21,cs.SE,cs.SE,Evidence-Carrying Contracts for Safe Claim Composition in Data Marketplace Workflows
+2611.23278,2026-10-22,cs.SE,cs.SE,Agents as Architecture Evaluators: Automating ATAM and SAAM for Continuous Assessment
+2611.23281,2026-10-23,cs.SE,cs.SE,Log Analysis for LLM-Based Agents: A Lifecycle-Oriented Survey
+2611.23282,2026-10-23,cs.SE,cs.SE cs.AI,Ephyra: A Property-Based Testing Framework for the LLM Era
+2611.23283,2026-10-24,cs.SE,cs.SE cs.AI,When Single Agent Is Enough: Rethinking Multi-Agent Systems for Automated Code Review
+2611.23284,2026-10-24,cs.SE,cs.SE,Code Cloning and Procedural Abstraction in Scratch: A Large-Scale Study of Co-Existing Reuse Practices
+2611.23285,2026-10-25,cs.SE,cs.SE cs.CR,"Beyond Stars: MTTX Brings Developer Responsiveness to Dependency Decisions, from Dashboard to IDE to GitHub Actions"
+2611.23286,2026-10-25,cs.SE,cs.SE cs.AI,The Illusion of Relief: How GenAI Redistributes Cognitive Workload in Software Organizations
+2611.23287,2026-10-26,cs.SE,cs.SE,Decided or Open? Comparing Program Repair Techniques When Patch Correctness Is Unknown
+2611.23289,2026-10-28,cs.SE,cs.SE,An Empirical Study of Visual Artifacts in Pull Request Descriptions
+2611.24943,2026-10-19,cs.CL,cs.CL cs.AI cs.LG,LLM Complexity: Towards a Computational Complexity View of Large Language Model Inference
+2611.26637,2026-10-16,stat.ML,stat.ML cs.CL cs.LG,SDG: State-Dependent Gating at Chunk Boundaries for Linear Attention
+2611.28024,2026-10-04,cs.HC,cs.HC cs.CL,Do Simulated Users Push Back Like Real Users? Correctness vs. Stance
+2611.28025,2026-10-05,cs.HC,cs.HC cs.AI cs.CL,Measuring Human-AI and AI-AI Teams in Multi-turn Layout Creation
+2611.28026,2026-10-05,cs.HC,cs.HC cs.AI eess.AS,REMORA: A Voice-First Memory Assistant for Grounded Personal Recall and Independent Living
+2611.28027,2026-10-05,cs.HC,cs.HC cs.SE,A No-Code Toolchain for Validating Wearable Motion Sensing Systems
+2611.28028,2026-10-05,cs.HC,cs.HC cs.DL,A Data-Mining Approach to Library User Segmentation: Clustering Readers by Perceived Marketing Communication
+2611.28029,2026-10-06,cs.HC,cs.HC cs.AI,"Safety Systems Watch What the Model Says, Not What the Child Says"
+2611.28030,2026-10-06,eess.SP,eess.SP cs.LG,DRU-Mixer: An Explainable Dilated Recurrent Unit-Based Mixer Model with Focal Loss for EEG-Based Interictal Epileptiform Discharges Detection
+2611.28033,2026-10-07,cs.LG,cs.LG cs.HC,WISP: Composable Representations for Wrist-Worn Activity Recognition
+2611.28034,2026-10-13,eess.SP,eess.SP cs.DC cs.LG,Distributed Multimodal Monitoring and Prediction for PV Asset and Site Conditions
+2611.28038,2026-10-20,cs.CL,cs.CL cs.AI cs.CY cs.HC,What Counts as Attack Success? Evaluating Harmfulness in Red Teaming LLMs
+2611.28047,2026-10-30,cs.CE,cs.CE,Simulation of the oscillation-induced self-propulsion of an immersed body
+2611.31245,2026-10-02,cs.LG,cs.LG eess.SP stat.CO stat.ME stat.ML,Local subspace encoding for spectral prediction: from TabPFN to operator-adaptive calibration
+2611.31246,2026-10-03,stat.ME,stat.ME cs.AI physics.flu-dyn,InletScope: Multiscale pressure-based inlet unstart monitoring under changing sensor configurations
+2611.31251,2026-10-17,cs.CL,cs.CL cs.AI,Validation Bias in Large Language Model Responses to Cancer Treatment Queries: A Factorial Cross-Sectional Study
+2611.31252,2026-10-17,cs.CL,cs.CL cs.AI,DAGGER: Deployment-Free Quality Estimation for Generative AI Workflows
+2611.31253,2026-10-17,cs.CL,cs.CL cs.AI,Instantiation of Human Values in Image Generation
+2611.31254,2026-10-17,cs.CL,cs.CL cs.AI cs.CR,The Date You Didn't Set: The System-Prompt Date as a Hidden Variable in LLM Evaluation
+2611.31255,2026-10-18,cs.CL,cs.CL cs.AI,INCLUDE-2.0: Disentangling Knowledge Gaps in Multilingual LLM Evaluation
+2611.31256,2026-10-19,cs.CL,cs.CL cs.AI,Directly Maximizing On-policy Expected Accepted Length for Speculative Decoding
+2611.31257,2026-10-19,cs.CL,cs.CL cs.AI,scOPD: Routed On-Policy Self-Distillation for LLM-Based Single-Cell Annotation
+2611.31258,2026-10-19,cs.CL,cs.CL cs.AI,RECAP: Training Long-horizon LLM Agents with Context Compaction
+2611.31259,2026-10-19,cs.CL,cs.CL cs.AI,RecipeADQA: A User-aware Question-Answering Dataset for Multi-Constraint Recipe Recommendation
+2611.31260,2026-10-19,cs.CL,cs.CL cs.AI,Capability and Interpretability of Transformers on Multi-task Recurrence
+2611.31261,2026-10-19,cs.CL,cs.CL cs.AI,Does Item Response Theory Generalize Across Languages? Evidence from Cross-Lingual LLM Benchmarks
+2611.31262,2026-10-20,cs.CL,cs.CL cs.AI,RegioZH: Unveiling Comprehension Disparities across Regional Chinese Varieties in LLMs
+2611.31263,2026-10-21,cs.CL,cs.CL cs.AI,Evaluating Large Language Models on Iranian Doctoral Entrance Exams in Electrical and Computer Engineering
+2611.31264,2026-10-21,cs.CL,cs.CL cs.AI,How Persona Conditioning Changes Open-Ended Task Execution: A Paired Evaluation of Behavioral Gains and Reliability Costs
+2611.31265,2026-10-21,cs.CL,cs.CL cs.AI cs.LG,SD-Cache: Learnable Memory Consolidation with State-Guided Dynamic Caching
+2611.31266,2026-10-21,cs.CL,cs.CL,Agentic Systems Need Multi-Run Evaluation: A Study of Retrieval and Response Variability in a Deployed Enterprise RAG System
+2611.31268,2026-10-21,cs.CL,cs.CL cs.AI,AhaPro: A Process-level Rebus benchmark for probing Aha moments in LLM reasoning
+2611.31269,2026-10-21,cs.CL,cs.CL cond-mat.mtrl-sci cs.AI cs.IR,Reliability of Language-Model Judges for Quantitative Scientific Question Answering: Evidence from Perovskite Photovoltaics
+2611.33164,2026-10-01,cs.SI,cs.SI,Collective-Influence-Guided Feedback-Vertex-Set Selection for Network Dismantling
+2611.33165,2026-10-04,cs.AI,cs.AI,AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics
+2611.33167,2026-10-14,cs.LG,cs.LG stat.ME,Code availability is not enough: schemas for documenting and extending data analysis
+2611.33168,2026-10-15,cs.LG,cs.LG,Temporal Exposure to Byzantine Vulnerability Under Intermittent Participation in Federated Learning
+2611.33169,2026-10-15,stat.ML,stat.ML cs.LG,The Symmetry Budget: How Much Group Structure Should a Network Architecture Assume?
+2611.33172,2026-10-20,cs.MA,cs.MA cs.DC cs.GT,On the Tragedy of the Commons in Heterogeneous Distributed Resource Allocation
+2611.33173,2026-10-21,cs.CL,cs.CL cs.CY,The Bundesrat corpus: A dataset of political discourse in the German Federal Council
+2611.33174,2026-10-21,cs.CL,cs.CL,"MGMem: An Efficient, Deterministic, and Provenance-Preserving Framework for Long-Horizon Agent Memory"
+2611.33175,2026-10-21,cs.CL,cs.CL cs.LG,Feature-Based Explainability of Transformer Scoring Models: A Fidelity-First Framework for Automated Writing Assessment
+2611.33176,2026-10-21,cs.CL,cs.CL cs.AI cs.SD eess.AS,Psychophysics of Duration Perception in Multimodal Large Language Models
+2611.33177,2026-10-22,cs.MM,cs.MM cs.CV eess.IV,Real-time Food Recipe Generation with Mobile Deep Learning and Large Language Model
+2611.33178,2026-10-23,cs.LG,cs.LG,Geophysics-informed invertible operator network for Bayesian geophysical inversion
+2611.33179,2026-10-24,cs.LG,cs.LG cs.CE cs.MA,Deep Learning-Based Mesoscopic Emission Modeling
+2611.33181,2026-10-25,cs.PL,cs.PL cs.DB,SeQLean: Verifying SQL queries using Lean
+2611.33182,2026-10-25,cs.LG,cs.LG cs.AI,Neighbor Crowding Predicts Feature Stability in Sparse Autoencoders
+2611.33183,2026-10-28,cs.LG,cs.LG cs.AI,REI: Learning Ideation from Repository Evolution
+2611.33184,2026-10-28,cs.LG,cs.LG cs.AI cs.CL,Semantic Density Does Not Predict Agent-Memory Collapse
+2611.34966,2026-10-07,stat.AP,stat.AP cs.LG eess.SP,Identifiability of degradation severities from condition-monitoring records: exact residual ambiguity under partial intervention labels
+2611.34968,2026-10-14,math.AT,math.AT cs.LG math.CO,Hasse Refinement and Message-Passing Depth for Sheaf-Inspired Learning
+2611.34970,2026-10-17,physics.ao-ph,physics.ao-ph cs.AI,Snow water equivalent forecast maps seven days ahead from weather and remote sensing
+2611.34973,2026-10-23,q-bio.BM,q-bio.BM cs.AI cs.LG,Guiding Where the Antibody Binds: Amortised Cross-Subsample Particle Steering for Antibody--Antigen Co-Folding
+2611.34976,2026-10-26,stat.AP,stat.AP cs.LG,Daily Wildfire Prediction with Spatial EDMD
+2611.34978,2026-10-27,cs.NI,cs.NI cs.DC,ROSS: Dual-Plane Simulation for Efficient and Accurate LLM Serving Systems
+2611.34981,2026-10-28,cs.LG,cs.LG cs.AI,Temporary Adaptation with Partial Feedback for Long-Term Value Prediction in Live Streaming
+2611.34982,2026-10-28,q-bio.BM,q-bio.BM cs.LG,MotionPlan: Training-Free LLM-Guided Residue Motion Planning for Protein Dynamics Generation
+2611.34983,2026-10-28,cs.LG,cs.LG,CED-MoE: Reversible Service Tiers from Frozen Expert Routers
+2611.34984,2026-10-28,cs.LG,cs.LG,TRAIL-UKB: A sparse-autoencoder atlas of disease-trajectory transformer representations
+2611.34985,2026-10-28,cs.LG,cs.LG,Interference-Aware DeltaNet for Streaming Data
+2611.34987,2026-10-29,cs.LG,cs.LG cs.AI hep-ph,"Retention You Can Predict, Scope and Delete: a $(μ,γ,T)$ Law and a Structural Deletion Guarantee for a Physics-Structured Memory Store"
+2611.34988,2026-10-29,cs.LG,cs.LG cs.AI math.DS nlin.CD stat.ML,The Dynamics of Spectral Bias in Operator Learning
+2611.34989,2026-10-29,cs.LG,cs.LG physics.ao-ph,ERA5-Derived Data and Resources for Generative Modeling of 2-m Air Temperature over South Asia
+2611.34990,2026-10-29,cs.LG,cs.LG,Hyperbolic machine learning moment closures for the Vlasov--Poisson--BGK equations
+2611.34992,2026-10-29,math.CO,math.CO cs.NA math.NA,"Asymptotically optimal $t$-design curves on $\operatorname{Gr}_{2,4}$ and $\operatorname{SO}(3)$"
+2611.34993,2026-10-30,cs.LG,cs.LG math.FA,Deep convolutional neural networks based on the special affine Fourier transform
+2611.34997,2026-10-30,eess.IV,eess.IV cs.CV cs.GR cs.MM,Preliminary Demonstration of Aerial 2D Projection via CT-Based Ray Superposition in Fog
+2611.37975,2026-10-08,cs.LO,cs.LO cs.AI cs.SE,Interval-based Verification of Neural Networks: Formally Verified!
+2611.37976,2026-10-10,cs.LO,cs.LO,A counterexample to Lemma 64 of the Kahrs and Smith proof for RTA-79
+2611.37977,2026-10-10,cs.LO,cs.LO cs.AI cs.SY eess.SY,AI Alignment as a Systems Problem: Toward Distributed Proof Checking at Runtime
+2611.37980,2026-10-21,cs.CL,cs.CL cs.AI,Do Language Models Rethink After Retraction? Characterizing Belief Revision Under Support Withdrawal
+2611.37981,2026-10-21,stat.AP,stat.AP cs.CL,"Leakage, Recall and the Limits of Temporal Holdouts: Auditing LLM Forecasts of Phase 3 Cancer Trial Completion"
+2611.37983,2026-10-22,cs.CL,cs.CL cs.AI cs.LG,Undercurrent: Production-Grade Activation Probing for Live LLM Inference
+2611.37984,2026-10-22,cs.CL,cs.CL cs.AI,Interactions with large language models increase support for refugees
+2611.37985,2026-10-23,cs.CL,cs.CL cs.AI,Towards Test-Time Adaptation for Emergent Language under Complexity Shifts
+2612.00005,2026-10-12,cs.LG,cs.LG physics.ao-ph,SURMA-Flow: A Deep Learning Rectified-Flow Rainfall Prior with Gauge and Satellite Guidance for 5-km Daily Analysis over Bangladesh
+2612.00006,2026-10-13,cs.CV,cs.CV cs.LG cs.RO eess.IV math.FA,Lebesgue Integral-based Shape Vector Descriptors with Applications to GPS-Denied UAV Localization
+2612.00007,2026-10-14,cs.LG,cs.LG astro-ph.EP astro-ph.IM physics.ao-ph,"Evaluating Mars 2.0 Across Past and Present Climates: Interpolation, Extrapolation, and Reanalysis"
+2612.00008,2026-10-15,cs.LO,cs.LO cs.MA,Space-Time Metrics and Analysis of Concurrent Networks
+2612.00009,2026-10-16,cs.LO,cs.LO,Auditability by Construction: A Semantics of Execution Records for Autonomous Agents
+2612.00010,2026-10-17,cs.LO,cs.LO cs.PL cs.SE,ALIEN: an Automatic Lean Verification Framework for UFO Ontological Models
+2612.00011,2026-10-26,cs.LG,cs.LG cs.MA cs.RO cs.SY eess.SY,Safe Multi-Agent Spacecraft Docking with Control Barrier Functions and Reinforcement Learning
+2612.00012,2026-10-27,cs.AI,cs.AI cs.CV cs.LG,When Road IDs Do Not Transfer: Road-Set-Adaptive Trajectory Recovery Across Cities
+2612.00013,2026-10-27,cs.CY,cs.CY cs.AI cs.CL,Art in Walled Gardens
+2612.00016,2026-10-29,cs.LO,cs.LO cs.AI,"Construction Paths and Scoped Logical Licenses: Admissibility, Alternative Support, and Claim Identity"
+2612.00018,2026-10-31,cs.AI,cs.AI cs.CL cs.LG,From Internal Evidence to Behavioral Commitment in Embodied Skill Selection
+2612.00019,2026-10-31,cs.SD,cs.SD cs.AI cs.CL eess.AS,JML: A Large-Scale Fongbe Speech Corpus for ASR and Tonal Modeling
+2612.02459,2026-10-30,cs.LG,cs.LG math.OC,Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement
+2612.02460,2026-10-30,cs.LG,cs.LG physics.data-an,Linked flows - accelerating flow matching using instantaneous transformations
+2612.02461,2026-10-30,cs.LG,cs.LG cs.CY cs.SI,Convolutional Neural Network-Driven Item Response Theory: Mechanisms for Accuracy Improvement in Computerized Adaptive Testing
+2612.02462,2026-10-31,cs.LG,cs.LG cs.NA math.NA,SympNO: Intrinsic structure-preserving symplectic neural operator for Hamiltonian PDEs
+2612.02463,2026-10-31,cs.LG,cs.LG,SCOPE: Decoupling Condition Scaffolds from Diffusion Targets for Probabilistic Traffic Imputation
+2612.04364,2026-10-22,cs.GT,cs.GT,An $O(\log\log n)$ Upper Bound on the Price of Stability for Undirected Multicast Shapley Games
+2612.04366,2026-10-26,cs.GT,cs.GT cs.CL,"Equilibrium or Retrieval? Do LLM Agents Derive or Recall Game-Theoretic Equilibria, and What That Means for Mechanism Design"
+2612.06325,2026-10-08,quant-ph,quant-ph cs.IT math.IT,New Generalization Bounds for Quantum Learning via $f$-Divergences and Maximal Leakage
+2612.06326,2026-10-20,cs.DC,cs.DC,"A Reproducible, Cross-Platform Study of Order-Book Data Structures in a Low-Latency Matching Engine"
+2612.06327,2026-10-22,cs.AI,cs.AI,"How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram"
+2612.06328,2026-10-30,cs.LG,cs.LG,Mixture-of-Chains: Learning Causal Graphs from Human Knowledge
+2612.08018,2026-10-01,cs.CV,cs.CV,Beyond the Visible: Learning Dense 4D Motion in Contact-Rich Deformable Worlds
+2612.08022,2026-10-09,cs.CV,cs.CV,Decoupled Semantic Transport and Canonical Evidence Consensus for Training-Free Open-Vocabulary Segmentation
+2612.08029,2026-10-15,cs.LG,cs.LG,"Fast, Data-driven Congestion Management using Phase-shifting Transformers"
+2612.08031,2026-10-18,cs.RO,cs.RO cond-mat.mtrl-sci cond-mat.soft,Convergent Additive Manufacturing Enables Multiscale and Multimaterial Printing of Microfluidics and Soft Robotics
+2612.08033,2026-10-18,cs.HC,cs.HC,GazeSync: Reproducible Synchronization of Screen Interaction and Multi-Source Eye Tracking
+2612.08035,2026-10-20,physics.med-ph,physics.med-ph cs.HC,"Leg up, tablet down: How excitation spectrum and sitting posture affect whole-body vibration transmission"
+2612.08036,2026-10-21,cs.RO,cs.RO cs.AI cs.HC,AsimovBM: Toward Automatic Evaluation of Human-Perceived Traits in Physical AI Robots
+2612.08037,2026-10-22,math.NA,math.NA cs.NA,Numerical Approximation of Quasilinear Hyperbolic Problems: A Comparison of PINNs and HHT-$α$ Finite Element Methods
+2612.08038,2026-10-22,cs.LG,cs.LG cs.RO,LAGEN: Are Vision-Language Agents Latency Aware?
+2612.08039,2026-10-22,math.NA,math.NA cs.NA,A unified analysis framework for high-order structure-preserving mimetic difference methods
+2612.08040,2026-10-23,cs.RO,cs.RO,Distal-Stable Beam for Continuum Robots
+2612.08041,2026-10-23,cs.RO,cs.RO,Geometric Suppression of Passive S-shaped Deformation for Stiffness Enhancement in Rod-Driven Continuum Robots
+2612.08042,2026-10-23,cs.RO,cs.RO,Beyond Success Rate: Phase-Conditioned Diagnosis of Behavior Cloning Policies for Robotic Manipulation
+2612.08044,2026-10-23,cs.RO,cs.RO,OrchardWorld-Sim: Physics-Grounded Action-Conditioned World Models for Robotic Apple Harvesting in Digital Orchards
+2612.08045,2026-10-24,cs.RO,cs.RO,A Rose by Any Other Name Is Not as Sweet: How Rephrasings Induce Failures in Embodied AI
+2612.08046,2026-10-24,cs.RO,cs.RO cs.HC,Comparing Symbolic Representations for Situation Awareness of Robot Behavior
+2612.08047,2026-10-25,cs.RO,cs.RO,FormationSense: Cooperative Anomaly Detection and Resilient Monitoring for Multi-UAV Systems
+2612.08048,2026-10-25,cs.RO,cs.RO cs.SY eess.SY,Learning Virtual Passive Dynamic Walking Using the Kneed Walker Model for Guiding Policies
+2612.08049,2026-10-26,cs.RO,cs.RO cs.CV,Specification Choices for Egocentric SLAM Capture Devices: A Replay Study
+2612.08051,2026-10-26,cs.RO,cs.RO,Modular Geometric Complementary Filtering of Distributed IMUs and Deformation Observation for a Flexible Link
+2612.08053,2026-10-26,cs.RO,cs.RO,AoII-Based Persistent Monitoring for Unmanned Surface Vehicles in Spatiotemporal Fields
+2612.08054,2026-10-26,cs.RO,cs.RO,Phaseformer: Minimum Requirements for Multimodal Behavior Cloning
+2612.08056,2026-10-29,cs.IT,cs.IT math.IT,Radar-Enabled Integrated Sensing and Backscatter Communication Systems in Mobile Scenarios
+2612.08058,2026-10-30,cs.RO,cs.RO,Ukemi-SafeFall: An Ukemi-inspired Injury-Aware Falling and Recovery
+2612.11736,2026-10-04,cs.LG,cs.LG,Continual World Models with Historical Distribution Regularization
+2612.11738,2026-10-16,cs.LG,cs.LG cs.AI,STP: A Parameter-level Sharing CFD Surrogate Model for Steady and Transient Tasks
+2612.11739,2026-10-16,cs.LG,cs.LG,Causal Discovery under Endogenous Contexts:Predictable Ancestor Errors and Reweighting Limits
+2612.11740,2026-10-18,cs.LG,cs.LG,MLP-Bench: Towards End-to-End Formal Research Assistance in Machine Learning Theory
+2612.11741,2026-10-23,cs.RO,cs.RO,Awomo-0.5 Technical Report
+2612.11742,2026-10-23,cs.CL,cs.CL cs.AI,Reflex-Guard: A Low-Latency Guardrail for LLM Prompt Safety Using Dense Semantic Embeddings
+2612.11743,2026-10-23,cs.CL,cs.CL cs.AI,Does an Agent Reason in Language? Lessons from Adult Lesions for Evaluation
+2612.11744,2026-10-23,cs.CL,cs.CL cs.MA,Where Decisions End and Generation Begins: Discriminative Decision Primitives for Medical Agents
+2612.11745,2026-10-24,cs.CL,cs.CL cs.AI,"Decision Models on Bengali: Accuracy, Calibration and Robustness to Romanization"
+2612.11746,2026-10-24,cs.DL,cs.DL cs.AI cs.CL,PreReviewBench: Benchmarking LLMs for Editorial Desk Screening in Scholarly Publishing
+2612.11747,2026-10-25,cs.CL,cs.CL cs.AI,IMPACT: Measuring Conditional Workflow Responses to Single-Span Model Substitution in Stateful LLM Agents
+2612.11748,2026-10-25,cs.LG,cs.LG cs.AI,A Comparative Analysis of Few-Shot Learning Models for Text-Based Diagnosis of Crop Pests and Diseases in Ghana
+2612.11749,2026-10-30,cs.LG,cs.LG cs.MA cs.RO,OpenCDA-MARL: A Unified Benchmarking Framework for Cooperative Autonomous Intersection Management with Multi-Agent Reinforcement Learning
+2612.12688,2026-10-26,q-bio.QM,q-bio.QM cs.RO,osim2mujoco: Validated Conversion of Lower-Limb Musculoskeletal Models from OpenSim to MuJoCo
+2612.12922,2026-10-21,cs.CL,cs.CL cs.AI,Do AI Reviewers Converge? Diversity Collapse in Model-Generated Peer Review
+2612.13013,2026-10-26,cs.LG,cs.LG cs.RO,Improving Human Traversal-Time Prediction by Learning Context-Dependent Walking Speed Dynamics
+2612.13753,2026-10-03,q-fin.PM,q-fin.PM cs.LG,Exploring the Performance of Lightweight LLMs for Portfolio Optimization
+2612.13754,2026-10-24,cs.CL,cs.CL cs.AI cs.CY stat.AP,Large language models' biased associations towards people with HIV
+2612.13755,2026-10-25,cs.CL,cs.CL cs.AI,Dial2Lang: Distilling Linguistic Memory for Emergent Language and Zero-Shot Transfer with LLMs
+2612.13756,2026-10-25,cs.CL,cs.CL cs.AI,SeaMem: Structured Evidence Access for Long-Term Agent Memory
+2612.15575,2026-10-21,cs.CL,cs.CL cs.AI,The Quality-Efficiency Frontier in Authorship Verification: When Are LLMs Worth the Cost?
+2612.17466,2026-10-15,stat.CO,stat.CO cs.NA math.NA,Why Quasi-Monte Carlo Can Remain Effective in SDE Simulation: An Effective Dimension Perspective
+2612.17468,2026-10-26,cs.CL,cs.CL cs.AI cs.DC,Millrace: Efficient Pipelined Training for Speculative Decoding
+2612.17469,2026-10-26,cs.CL,cs.CL cs.AI,Text-Enhanced Mask Probability Optimization for Long-Horizon Span-to-Span Attribution
+2612.17470,2026-10-26,cs.CL,cs.CL cs.AI,FitKV: Fitting the KV Cache Budget to Each Inputfor Long Context Inference
+2612.17471,2026-10-27,cs.CL,cs.CL cs.LG,Reasoning and learning about injected concepts in language models
+2612.17472,2026-10-27,cs.CL,cs.CL cs.AI,Language Models Demand New Computer Science
+2612.17473,2026-10-28,cs.CL,cs.CL cs.AI cs.CY,BIAS-LL: Understanding Bias in Legal Natural Language Processing
+2612.17474,2026-10-28,cs.CL,cs.CL cs.AI,Selective Tool-Context Calibration for MCP Agents
+2612.17475,2026-10-28,cs.CL,cs.CL cs.AI,Language Reshapes Experiential Learning in Humans and Machines
+2612.17476,2026-10-29,cs.CL,cs.CL cs.AI cs.LG,SynthDocQA: Infinite Ground Truth for File-Grounded Enterprise LLM Evaluation
+2612.17477,2026-10-29,cs.CL,cs.CL cs.AI,When High Accuracy Misleads: Unequal False-Positive Risk and Bias in AI-Text Detection
+2612.17478,2026-10-29,cs.CL,cs.CL,A Biomedical Text Corpora Dataset for Interpreting Clinical Vision-Language Models
+2612.17479,2026-10-31,cs.AR,cs.AR,The Reach and Ceiling of Rebuilding the Chip Design Toolchain with LLM Agents
+2612.18750,2026-10-01,cs.HC,cs.HC cs.AI cs.CY cs.IR,User Satisfaction with a Production-Grade Generative AI Copilot in Well Construction: Evidence from a PLS-SEM Field Study
+2612.18766,2026-10-09,cs.HC,cs.HC,Where to Look for Reflection in Writing Tasks: Challenges and Perspectives from a Study on Interactive Story Authoring for Mental Health
+2612.19071,2026-10-01,cs.DC,cs.DC cs.CR,Signed but Stale: Selective-Rollback Attacks on Benign Distributed Agent Teams
+2612.19074,2026-10-01,cs.CY,cs.CY,Research Software Phases and Types of RSEs
+2612.22973,2026-10-01,cs.DB,cs.DB cs.AI,FinOps over Heterogeneous Systems: Enabling Agentic Workflows via GraphQL
+2612.22975,2026-10-01,cs.DC,cs.DC cs.CL,Retry Safety in LLM Agents: Do Models Use or Misuse Idempotency Keys and Record Lookups?
+2612.22978,2026-10-02,cs.NI,cs.NI physics.data-an,Shortest-Path Multiplicity as a Routing Design Space: Theory and Low-Entropy Navigation in Hyperbolic Complex Networks
+2612.22979,2026-10-02,cs.HC,cs.HC cs.CY,From dietary data to dietary decisions: building reliable agentic AI systems for precision nutrition
+2612.22980,2026-10-02,eess.SY,eess.SY cs.SY,Language-Model Aircraft Concepts from Pre-1899 Sources: A Flight-Mechanics Audit
+2612.22983,2026-10-02,cs.DC,cs.DC,Making Every Willow Area Contiguous: Observations on Storage and Range Reconciliation
+2612.22984,2026-10-02,math.OC,math.OC cs.NA math.NA,On Optimality Conditions for Multivariate Chebyshev Relative Centers and Convex Analysis
+2612.22985,2026-10-03,q-fin.TR,q-fin.TR cs.NA math.NA,Modeling and optimization of financial networks mediated by a Central Counterparty using delay differential equations
+2612.22986,2026-10-03,cs.DC,cs.DC cs.AI cs.AR,"Measure Once, Search Anywhere: Cross-GPU Energy Prediction for Sustainable Model Design"
+2612.22987,2026-10-03,cs.PF,cs.PF cs.LG,Adaptive Execution for Out-of-Core LLM Inference
+2612.22988,2026-10-04,cs.DC,cs.DC,Episod: KV-Cache Affinity Routing for Distributed Multi-Turn LLM Serving
+2612.22989,2026-10-04,physics.app-ph,physics.app-ph cond-mat.mtrl-sci cs.LG,Dispersion Programming of Three-Dimensional Architected Metamaterials
+2612.22990,2026-10-04,q-fin.TR,q-fin.TR cs.LG,When Fabricated Risk Histories Alter LLM Trading Decisions
+2612.22991,2026-10-04,cs.CG,cs.CG cs.CV cs.GR cs.NA math.NA,Conditioning-aware surface parameterization for finite spectral geometry
+2612.22992,2026-10-05,cs.IR,cs.IR cs.AI,Cascade-Balanced Optimization: Learning to Interact with Rules for E-commerce Relevance Modeling
+2612.22993,2026-10-05,cs.DC,cs.DC,Balanced Hypergraph Partitioning in the Hyperedge-Stream Model
+2612.22994,2026-10-05,cs.AI,cs.AI cs.LG cs.LO,Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging
+2612.22995,2026-10-05,cs.IR,cs.IR cs.AI cs.MM,RoSC: Robust Semantic Communication for Cross-Modal Retrieval
+2612.22996,2026-10-05,cs.IR,cs.IR cs.LG,What If Recommender Systems Were Circuits?
+2612.23000,2026-10-06,cs.DC,cs.DC cs.CR,Preserving batch authorization under recipient aggregation
+2612.23001,2026-10-06,eess.SP,eess.SP cs.AI cs.LG,An Adaptive EEG Learning Framework for Early Mild Cognitive Impairment Detection Using Knowledge Distillation
+2612.23002,2026-10-06,cs.NI,cs.NI cs.LG,Stochastic Entropy-Regularized Deep Reinforcement Learning for TCP Congestion Control
+2612.23003,2026-10-06,eess.SP,eess.SP cs.AI cs.IT math.IT stat.AP,Self-Supervised Channel Charting from RSRP-Only Measurements of Commodity 5G Terminals
+2612.23004,2026-10-06,cs.DC,cs.DC,Evaluating Storage and I/O Efficiency of Geospatial Data Formats
+2612.23005,2026-10-06,cs.HC,cs.HC cs.AI,"Human-LLM Workflows in Knowledge Engineering: Patterns, Design Dimensions and Opportunities"
+2612.23006,2026-10-06,cs.HC,cs.HC,UFOP-EEG: A two-session eight-channel dry-electrode EEG dataset for biometric and motor-task analysis
+2612.23007,2026-10-06,cs.NI,cs.NI,A Network Tomography Approach to Impute Missing OD-Data in an IP/MPLS Network
+2612.23008,2026-10-07,cs.HC,cs.HC cs.AI,Multimodal Learning Analytics for Engagement Pattern Recognition in Collaborative Learning
+2612.23009,2026-10-07,cs.HC,cs.HC cs.CV cs.LG,Decoding User Satisfaction from EEG During Generated Image Evaluation
+2612.23011,2026-10-07,cs.AI,cs.AI cs.LG,Contractible Industrial AI: Evidence and Conditional Adoption
+2612.23012,2026-10-07,eess.SP,eess.SP cs.AI cs.HC cs.LG,QSTSENet: Lightweight Quantum Hybrid Architecture for EEG-based Cognitive Workload Detection
+2612.23014,2026-10-07,cs.DB,cs.DB cs.IR,"Understand Once, Retrieve Many Times: SAADI for Single-Pass Retrieval of Distributed Evidence in Long Documents"
+2612.23015,2026-10-07,q-fin.GN,q-fin.GN cs.CR,Public warnings elicit little precaution against Bitcoin's quantum vulnerability
+2612.23016,2026-10-07,cs.CY,cs.CY cs.LG,An Approach to Quantifying the Impact of Artificial Intelligence on the Sciences: Perspectives from Biomedicine
+2612.23017,2026-10-07,cs.IR,cs.IR cs.LG,W3alpha: A News-to-Alpha Benchmark for Utility-Driven Web3 Recommendation and Trading Backtesting
+2612.23018,2026-10-07,cs.PF,cs.PF cs.CL cs.LG math.OC stat.ML,Pareto Frontier of LLM Test-Time Compute: Adaptive Rollouts and Voting Under Token Budgets
+2612.23019,2026-10-07,eess.SY,eess.SY cs.SY,Improving Power Flow Solution Quality via Slack Bus Selection
+2612.23020,2026-10-07,cs.AI,cs.AI cs.LG,OPTAgent: From Standalone Solvers to Deployment-Aware Solver Ecosystems
+2612.23021,2026-10-07,cs.CY,cs.CY cs.AI cs.CL,The Social Mind of LLMs: Psychometric and Decision Bias Profiling of Large Language Models
+2612.23022,2026-10-07,cs.CY,cs.CY stat.AP,"Same Polls, Different Forecasts: AI Assistants and Prediction Markets before Brazil's 2026 First Round"
+2612.23023,2026-10-07,cs.DB,cs.DB cs.AI cs.LG,Synthetic Relational Priors (SRP) for Enhancing Relational Foundation Model Pretraining
+2612.23024,2026-10-08,cs.SD,cs.SD cs.AI cs.CL eess.AS,AudioLoop: Program-Guided Iterative Reasoning Over Long-Form Speech
+2612.23025,2026-10-08,cs.PL,cs.PL,Totally Correct Local Solvers for (Side-Effecting) Constraint Systems
+2612.23026,2026-10-08,cs.DC,cs.DC cs.AI,Albus: Network-Aware Expert Localization and Dynamic Balancing with Unified Scheduling for MoE Serving
+2612.23027,2026-10-08,cs.RO,cs.RO cond-mat.mtrl-sci,Adaptation by design in piezoelectric architected materials
+2612.23029,2026-10-08,eess.SY,eess.SY cs.AI cs.SY,Blockchain-Enabled P2P Energy Trading in Interconnected Microgrids Using Hybrid PSO-DE Optimization
+2612.23031,2026-10-08,cs.DC,cs.DC cs.LG cs.PF,Mixture-of-Quants: Hosting High-Precision LLMs at Low-Precision Memory Bandwidth
+2612.23032,2026-10-09,cs.HC,cs.HC cs.CL cs.CY,Self-Evolving LLM Counseling Agents with Auditable Human-in-the-Loop Control
+2612.23033,2026-10-09,cs.CY,cs.CY,Characterizing LLM Artificial Societies with the Standard Cross-Cultural Sample
+2612.23034,2026-10-09,q-fin.TR,q-fin.TR cs.GT cs.LG stat.ML,Completed Price Tapes Reduce Decision Complexity in AMM Execution
+2612.23037,2026-10-09,physics.app-ph,physics.app-ph cond-mat.mtrl-sci cs.CV,M$^3$Sculptor: A Knowledge-Driven Multimodal-Agent Framework for Automated Metamaterial Design
+2612.23038,2026-10-09,cs.CY,cs.CY econ.GN q-fin.EC,AI Disruption and Falling Costs in Theory Research
+2612.23039,2026-10-09,cs.LG,cs.LG cs.AI,MPMMine Leaderboard: a platform for systematic evaluation of Mathematical Programming model mining algorithms
+2612.23041,2026-10-10,cs.AI,cs.AI,Fast Decisions Like Jev: Dissecting System One Modeling for Multimodal Medical Reasoning
+2612.23042,2026-10-11,cs.RO,cs.RO cs.AI cs.CV,Autonomous Intracardiac Echocardiography View Acquisition by Closed-loop Robotic Control from Catheter-tip Ultrasound
+2612.23044,2026-10-11,cs.HC,cs.HC cs.AI,From Description to Interactive VR Scene: An LLM Agent for Authoring Immersive Experiences
+2612.23045,2026-10-12,cs.DB,cs.DB cs.LG cs.SE,AME and PETRA: A Method for Federated Engineering Data Orchestration and Drawing-Based Parameter Extraction
+2612.23046,2026-10-13,cs.NI,cs.NI cs.LG,Deep Reinforcement Learning Based Coordinated TDMA for IEEE 802.11bn (Wi-Fi 8)
+2612.23047,2026-10-13,q-fin.ST,q-fin.ST cs.LG,"Decoupling Calibration, Cross-Sectional Ranking, and Execution in Financial News Models"
+2612.23048,2026-10-13,q-fin.TR,q-fin.TR cs.LG,PEG-Bench: Auditing Predictive Rankings Against Post-Cost Performance
+2612.23051,2026-10-19,cs.HC,cs.HC cs.SE,Bridging the Visual-to-Code Gap in Android Fault Localization via Polyglot Code Graphs
+2612.23052,2026-10-21,cs.CL,cs.CL cs.AI cs.LG,Artificial Intelligence for Predicting Patient Reported Outcome Measures (PROMs) Scores from Free Text: A Proof-of-Concept Study with the EuroQol-5D-3L and Transformer Models
+2612.25151,2026-10-09,cs.HC,cs.HC cs.SE,Deep Monkey Studio: An AI-Native Platform for Programmable 3D Worlds
+2612.25152,2026-10-09,cs.AI,cs.AI cs.MA,RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning
+2612.25154,2026-10-11,eess.SY,eess.SY cs.SY,Scalable Lyapunov Analysis via Continuous-Time Riccati Equations
+2612.25157,2026-10-11,cs.PF,cs.PF cs.IT math.IT,Code-Aware Interleaver Metrics for Burst-Error Channels: Taxonomy and Validation on a Provenance-Governed Benchmark
+2612.25158,2026-10-12,physics.app-ph,physics.app-ph cs.LG,Physics-supervised Convergent Born Neural Operators for Full Waveform Modeling and Inversion
+2612.25159,2026-10-12,eess.SY,eess.SY cs.LG cs.SY,When chance is hard to beat: exact permutation nulls and degenerate baselines for bearing fault diagnosis and remaining useful life
+2612.25160,2026-10-12,cs.AI,cs.AI cs.CE cs.CL cs.LG cs.MA cs.MM,Calibrating Agentic LLMs for Clinical Prediction
+2612.25161,2026-10-12,cs.CY,cs.CY,Supervised and Unsupervised analysis of Student Academic Performance from Moodle Activity Logs
+2612.25162,2026-10-12,cs.RO,cs.RO cond-mat.mtrl-sci,Geometry and collective bubble response govern force generation in bubble-driven acoustic robots
+2612.25164,2026-10-13,cs.RO,cs.RO eess.IV,Toward Low-Altitude Electromagnetic Embodied Intelligence:An Ultra-Broad-Spectrum World Action Modeling Framework
+2612.25165,2026-10-13,cs.CY,cs.CY cs.SE,Let's Get Them All: Towards More Inclusive Marketing of Software Engineering Education
+2612.25166,2026-10-13,cs.CY,cs.CY cs.AI cs.CL,Architect of Silence: Persona-prompted Large Language Models Make Minority Population and Social Suffering Invisible
+2612.25167,2026-10-13,cs.RO,cs.RO cs.MA,AMPLIFIED: A Modular Toolchain for Evaluating Deliberative Planning and Verifiable Execution in Robotics
+2612.25168,2026-10-13,cs.CY,cs.CY cs.LG stat.AP,From Population Patterns to Individual Insights: Predicting and Interpreting School Withdrawal with Machine Learning
+2612.25169,2026-10-13,cs.GR,cs.GR,Computational Form-Finding and the Morphology of Arches - From Hooke's Catenary to Parametric Simulation
+2612.25170,2026-10-13,cs.CY,cs.CY,Surveys as Microfoundations of Social Simulations with Large Language Models
+2612.25171,2026-10-13,quant-ph,quant-ph cs.LG,Local Cost Observable Circuits for Loss Signal Supervision in Quantum Siamese Networks
+2612.25172,2026-10-13,math.OC,math.OC cs.NA cs.SY eess.SY math-ph math.DS math.MP math.NA,Extending geometric integrators to control systems -- an example study
+2612.25173,2026-10-13,cs.NI,cs.NI cs.LG,Early Reactive Jamming Detection in LoRaWAN for Resource-Constrained Gateways
+2612.25174,2026-10-13,eess.SP,eess.SP cs.CV,K-Radar+: 4D Radar Raw ADC Dataset and Array-Informed Network for Autonomous Driving
+2612.25175,2026-10-13,cs.HC,cs.HC cs.SE,Closed-Loop Observability and Reasoning for Layout Optimization in Enterprise Web Journeys
+2612.25176,2026-10-13,cs.IR,cs.IR cs.CL,Retrieval Usefulness as an Automatic Preference Signal for Small RAG Models
+2612.25177,2026-10-13,cs.AI,cs.AI cs.LG,Does Performance on Educational Tasks Depend on LLMs' Math Ability?
+2612.25178,2026-10-13,cs.CY,cs.CY cs.AI,FirmSafeEval: A Framework for Inconsistency Reporting in Multilingual Safety Evaluations
+2612.25179,2026-10-14,cs.DC,cs.DC cs.LG,AlignDiag: Stage-Aware Multi-Source Diagnosis for Cross-Hardware Training Migration
+2612.25180,2026-10-14,eess.SP,eess.SP cs.CY cs.LG,A Hybrid AI Architecture for Cardiac Arrest Early Warning Using Multimodal Foundation
+2612.25182,2026-10-14,cs.IR,cs.IR,Retrieval Strategies Matter: A Systematic Evaluation of LLM-Based Customs Tariff Classification
+2612.25184,2026-10-14,cs.CY,cs.CY cs.SE,AI Defenders: Large Language Model Opponents for Practising Mutation Testing in Code Defenders
+2612.25185,2026-10-14,cs.NI,cs.NI cs.CR cs.IT math.IT,Multi-AP Cooperative Distance Bounding in Cell-Free Massive MIMO Networks
+2612.25186,2026-10-14,cs.RO,cs.RO,Ad hoc Protocols with Code-as-Policy for Decentralized Multi-Robot Control
+2612.25188,2026-10-14,cs.PF,cs.PF cs.AR,Virtualized Multicore RISC-V-on-RISC-V Parallel Simulation with SystemC-TLM 2.0
+2612.25189,2026-10-14,cs.RO,cs.RO,Towards LLM-Driven Automated Testing of small Uncrewed Aerial Systems
+2612.25190,2026-10-14,q-fin.PM,q-fin.PM cs.LG math.OC q-fin.RM,Decoupled Schur Allocation: A Two-Channel Bridge between Risk Parity and Minimum Variance
+2612.25191,2026-10-14,cs.HC,cs.HC cs.LG,DarkPattern Teaming: Adaptive Discovery of LLM Dark Patterns in Multi-Turn Conversations
+2612.25194,2026-10-14,q-bio.NC,q-bio.NC cs.LG,Attention-based Routing for Interpretable Multimodal Brain Encoding
+2612.25195,2026-10-14,cs.CY,cs.CY cs.SE,Software Engineering in the Age of Delegation
+2612.25196,2026-10-14,cs.RO,cs.RO cs.CV,Industrial-Grade Visual Odometry: Tightly Coupled Encoder Fusion in cuVSLAM
+2612.25197,2026-10-14,cs.HC,cs.HC cs.CY cs.GR,"How Do We Know It Is Better? Truth, Validity, and Evaluation in Behavioral Simulation of Virtual Humans"
+2612.25198,2026-10-14,cs.AI,cs.AI cs.LG cs.SE,A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction
+2612.25199,2026-10-14,eess.SP,eess.SP cs.AI cs.ET,Towards Model-Ready AI for Apple Shelf-Life Estimation: A Fruit-Proximal Sensing Framework
+2612.25200,2026-10-14,cs.DB,cs.DB cs.DC,Text Editing with Character IDs: Collaboration Made Simple
+2612.25201,2026-10-15,cs.RO,cs.RO cs.AI cs.CL,Large Language Models on Social Robots: The Cost of Remote Placement and a Pre-Build Decision Procedure
+2612.25202,2026-10-15,cs.HC,cs.HC cs.AI cs.CL,How Fine-Grained Audience Profiling Shapes LLM Audience Simulation: A Study of Chinese Cultural Short Videos
+2612.25203,2026-10-15,cs.HC,cs.HC cs.MM,"Touching the Virtual, Seeing the Physical: Hybrid Simulation for Cultural Heritage in Multi-User VR"
+2612.25204,2026-10-15,cs.CY,cs.CY cs.AI,AI in IR: Replicating International Relations Experiments on Large Language Models
+2612.25206,2026-10-15,cs.DC,cs.DC cs.AI,AscendArena: Can Coding Agents Optimize Production-Grade NPU Kernels?
+2612.25209,2026-10-15,cs.RO,cs.RO cs.CE cs.CV,MachinePlan-10K: A BRep-Based Synthetic Dataset for Machining Process Planning with Tool-Aware Feature Sampling
+2612.25211,2026-10-16,cs.CY,cs.CY cs.CV cs.LG,Heat Resilience in Sight: Climate-Conditioned Thermal Affordance of Streetscapes Across Cities and Seasons
+2612.25212,2026-10-16,math.OC,math.OC cs.NA math.NA,Variable-Order Hadamard Fractional Calculus Via the Truncated Mellin Transform
+2612.25213,2026-10-16,cs.CY,cs.CY cs.HC,Adding AI Advice to Trading Interfaces Induces Overtrading and Reduces Investor Welfare
+2612.25214,2026-10-16,q-bio.NC,q-bio.NC cs.AI cs.CV,fMRI Emotion Recognition
+2612.25216,2026-10-16,cs.HC,cs.HC,AeroMaps: Selective Transfer of Consumer-Map Interaction to Pilot-Facing Electronic Flight Bags
+2612.25217,2026-10-17,cs.AI,cs.AI cond-mat.mtrl-sci physics.app-ph,AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics
+2612.25218,2026-10-17,cs.DC,cs.DC,"Orbital AI over Space Computing: Opportunities, Challenges, and Sustainable Architectures"
+2612.25219,2026-10-17,stat.CO,stat.CO cs.NA math.NA,Some transdimensional Langevin dynamics for grand canonical ensemble
+2612.25220,2026-10-17,cs.CE,cs.CE cs.LG,BIE-guided Fourier neural operators for targeted subsurface inference from surface measurements
+2612.25221,2026-10-17,cs.NI,cs.NI,Routing-aware early floorplanning via GNN-seeded simulated annealing
+2612.25223,2026-10-18,math.OC,math.OC cs.AI cs.LG cs.SE,Zero: Programming Long-Horizon Mathematical Research Across Agents and Tools
+2612.25224,2026-10-18,cs.PF,cs.PF cs.AI,Wenbo: Scaling Agent Reasoning via Dynamic DAG Scheduling
+2612.25226,2026-10-19,cs.IT,cs.IT math.CO math.IT,Generalized bent functions: applications to conjectures of Do Duc and Schmidt
+2612.25227,2026-10-19,cs.PF,cs.PF,Maven Build Processes of the Model-Driven IIoT Platform oktoflow - A Performance Analysis
+2612.25228,2026-10-19,eess.SY,eess.SY cs.IT cs.LG cs.SY math.IT,Energy-Constrained 3D UAV Trajectory Optimization over Multi-Access Channels via Penalty Barrier Hybrid Action Deep RL
+2612.25229,2026-10-19,cs.CY,cs.CY,"From ""not my code"" to ""this code is mine"": CS1 Student Ownership Dispositions Using Generative AI"
+2612.25230,2026-10-20,q-bio.NC,q-bio.NC cs.AI,Generative pretraining and measurement calibration for recovery of electroencephalographic contrasts
+2612.25232,2026-10-20,physics.optics,physics.optics cs.LG eess.SP,Single-Pass Neural Inversion of a Weak Difference Signal for Chip-Scale Spectropolarimetry
+2612.25234,2026-10-20,cs.DB,cs.DB cond-mat.mtrl-sci,Benchmarking database-grounded language-model agents for atomistic structure identification
+2612.25235,2026-10-20,cs.IR,cs.IR cs.LG,EnterpriseSaga: A Billion-Token Benchmark for Evidence Retrieval and Reasoning over Evolving Enterprise Knowledge
+2612.25236,2026-10-21,eess.SP,eess.SP cs.AI cs.SY eess.SY,Design of Hybrid Wind Turbine with Embedded Mechanical Storage providing Dispatch Capability
+2612.25237,2026-10-21,cs.DC,cs.DC cs.LG,Dynamic LLM Routing: When to Admit a New Model?
+2612.25238,2026-10-21,cs.DB,cs.DB,MCHRAG: Multi-Centroid Hierarchical Indexing for Efficient Incremental RAG
+2612.25239,2026-10-21,cs.CE,cs.CE,Global Optimization of an eVTOL Rotor Blade Using a Genetic Algorithm
+2612.25240,2026-10-21,cs.CY,cs.CY cs.AI,Web Automatic Investigator (WAI): an Agentic Framework for Regulatory Multimodal Analysis of Web Contents
+2612.25241,2026-10-21,cs.HC,cs.HC cs.AI cs.DL,From AI Reviewers to Evidence Assistants: Quantifying the Human-AI Responsibility Boundary in Peer Review
+2612.25242,2026-10-21,cs.IR,cs.IR cs.AI cs.CL cs.MA,Wikis That Disagree: Pluralism as a Representation Primitive for Deliberative Knowledge Systems
+2612.25243,2026-10-21,cs.NI,cs.NI math.PR,Modelling Skill-Based Queueing Systems using Pass-and-Swap Queues and Whittle Networks
+2612.25247,2026-10-21,cs.AI,cs.AI cs.RO,Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization
+2612.25249,2026-10-21,cs.HC,cs.HC cs.IR,TimeFolder: An Adaptive Compression Framework for Time-Oriented Data Visualization
+2612.25250,2026-10-21,eess.SY,eess.SY cs.AI cs.IT cs.SY math.IT,Bias-Aware Joint Optimization of Task Processing and Synchronization in Task-Driven Cognitive Digital Twins
+2612.25251,2026-10-21,cs.DL,cs.DL cs.AI cs.CL,Preserving Scientific Validity and Peer Review in the Earth and Space Sciences in the Era of AI
+2612.25252,2026-10-22,cs.IR,cs.IR cs.AI cs.CL,"We Told It Not to Trust Itself, and It Did Anyway: Models Follow What Is Served Over What Is Written"
+2612.25253,2026-10-22,cs.SD,cs.SD eess.AS,"Seeing Sound: An Audiovisual Interpretation of Lou Reed's ""Perfect Day"""
+2612.25254,2026-10-22,cs.CY,cs.CY cs.AI,"AI-Powered Prevention and Early Intervention for Stress, Depression, and Anxiety: A Randomized Clinical Trial"
+2612.25255,2026-10-23,cs.DC,cs.DC,Auto-KForge: Agentic Kernel Generation for Heterogeneous AI Accelerators
+2612.25256,2026-10-23,eess.SY,eess.SY astro-ph.EP astro-ph.IM cond-mat.mtrl-sci cs.SY,Mountains and Seas: Ceramic Fused Filament Fabrication (CF$^3$) of Lunar Regolith Mare and Highlands Simulant
+2612.25257,2026-10-25,cs.RO,cs.RO,Kinematic analysis of structural mechanics based on AI Agent
+2612.25258,2026-10-29,cs.DC,cs.DC,FlowMatch-Parallel: Low-Latency Multi-GPU Temporal Parallelism for Flow Matching Inference
+2612.25482,2026-10-22,cs.NI,cs.NI cs.IT cs.SY eess.SP eess.SY math.IT,"Hug the Sky, Not Blanket It: Mission-Driven Hugging Coverage for 6G Low-Altitude Wireless Networks"
+2612.25483,2026-10-22,cs.CY,cs.CY cs.AI,TaskNet: Building Occupational Task Inventories from Worker Interviews at Scale
+2612.25484,2026-10-22,cs.CY,cs.CY cs.CV cs.HC cs.LG,"Automating a Content-Analysis Codebook for Bodily Exposure in Brand Imagery: Post-Grouped Splits, Codebook-Aligned Person Gating, and Held-Out-Brand Evaluation"
+2612.25487,2026-10-22,cs.NI,cs.NI cs.AI,Real-World Deployment and Evaluation of Roadside Infrastructure-Enabled C-V2X Hazard Warning and Speed Advisory System on Rural Roadways: A Case Study
+2612.25489,2026-10-23,physics.app-ph,physics.app-ph cond-mat.mtrl-sci cs.LG,Reusable density control for inverse materials design with autoregressive models
+2612.25491,2026-10-23,q-fin.ST,q-fin.ST cs.AI,TRACE: A Three-block Reproducible Assessment Protocol for LLM-Conditioned Event Generators
+2612.25493,2026-10-23,cs.GR,cs.GR cs.MM eess.IV,Panoramic 3D Gaussian Splatting Compression via Spherical RD-Guided SH Reallocation
+2612.25494,2026-10-25,cs.CY,cs.CY cs.LG,"Motive, Opportunity, and AI as the Means"
+2612.25505,2026-10-25,cs.CE,cs.CE cs.LG cs.NA math.NA,Boundary-to-Grid Multiscale Operator Learning for Varying Domains and Boundary Conditions
+2612.27238,2026-10-24,cs.DC,cs.DC cs.AI,Benchmarking Large Language Models on Parallel Algorithmic Reasoning
+2612.27239,2026-10-23,cs.RO,cs.RO cs.AI,Offline Abstract World Model for Autonomous Racing from LiDAR
+2612.27240,2026-10-23,cs.DL,cs.DL cs.CL,SciLogic: From Scientific Papers to Scientific Reasoning
+2612.27241,2026-10-22,cs.CY,cs.CY cs.CV,"Every Stop Counts, Even the Illegal Ones: Passenger Demand from Bus CCTV and Telematics in Nairobi and Kigali"
+2612.27242,2026-10-26,cs.HC,cs.HC cs.LG cs.MM,KAN-WiFi: Benchmarking Kolmogorov-Arnold Networks for Wi-Fi CSI-Based Human Activity Recognition
+2612.27243,2026-10-25,cs.DL,cs.DL cond-mat.mtrl-sci,Learning the efficiency landscape of perovskite solar cells from fifty thousand published devices
+2612.27245,2026-10-24,cs.DC,cs.DC cs.AI,In STeP: Speculative Tensor Parallelism for Concurrent Heterogeneous Inference of LLMs
+2612.27246,2026-10-23,physics.optics,physics.optics cs.CV cs.GR,A Reflection-Aware Cramér-Rao Bound for Phase-Shifted Sinusoidal Structured Light
+2612.27248,2026-10-27,cs.IR,cs.IR cs.AI cs.CL,Compile-on-Read or Compile-on-Write? A Hybrid Context Graph for Agentic Retrieval
+2612.27249,2026-10-26,cs.DB,cs.DB cs.AI cs.SE,User-Intent Alignment in Text-to-SQL: Comparing Business-Intent and SQL-Realisation Clarification
+2612.27250,2026-10-26,cs.RO,cs.RO cs.AI,Online Predictive Coding for Adaptive Shape Control of Soft Robots
+2612.27251,2026-10-26,cs.RO,cs.RO cs.AI,AnchorNav: Long-Horizon 3D Game Navigation with Persistent Memory and Waypoint-Conditioned Control
+2612.27252,2026-10-25,math.OC,math.OC cs.AI cs.LG,"A Linear Reparameterization of PROMETHEE I and II Methods, with Applications to Achievable Flow Scores and Robust Ordinal Regression"
+2612.27253,2026-10-25,eess.SP,eess.SP cs.LG,Channel-State-Aware Decoder Routing Using Conformal Prediction
+2612.27255,2026-10-27,cs.NI,cs.NI cs.SE,Prospector: Synthesizing Log Alerting Rules with LLMs
+2612.27256,2026-10-27,cs.HC,cs.HC eess.SP,Affordance-Based Landing on a Moving Platform Using Optic Flow
+2612.27265,2026-10-27,cs.CE,cs.CE,A Bloch wave reduction scheme for ultrafast band diagram and dynamic response computation in periodic structures
+2612.27266,2026-10-27,cs.LG,cs.LG physics.ao-ph,Monthly Rainfall Forecasting Using Dynamic Bootstrap-Weighted Ensemble of Extreme Learning Machines with Mean Generating Function and Principal Component Analysis
+2612.27267,2026-10-27,eess.SP,eess.SP cs.IT math.IT,From Maxwell to Digital Twins: A Physics-Based Framework for Future AI-Native Wireless Communications
+2612.27268,2026-10-29,cs.NI,cs.NI,3D Obstacle Aware Mobile Integrated Access and Backhaul Deployment for Seaports with OAI Calibration
+2612.27269,2026-10-29,cs.NI,cs.NI cs.IT cs.LG math.IT,"Toward Wireless Foundation Models: Architecture, Training Pipeline, and Case Study"
+2612.27270,2026-10-29,cs.CY,cs.CY cs.AI,From Functional Superfluity to Social Dispensability: On the Bounded Authority of Technical Success
+2612.27271,2026-10-29,cs.IR,cs.IR cs.AI cs.MM,"AEGIS: Adaptive, Evidence-Grounded Interactive Search for Video Moment Retrieval"
+2612.27272,2026-10-29,cs.RO,cs.RO cs.AI,Amortizing Both Levels of Hierarchical JEPA Planning with Learned Macro-Action Proposals and Action Decoders
+2612.27273,2026-10-29,cs.CL,cs.CL cs.AI,CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG
+2612.27274,2026-10-29,cs.HC,cs.HC cs.AI,From Perception to Function: The Proximity of Robotic Social Emotion Expressions to Humans
+2612.27275,2026-10-29,cs.IR,cs.IR cs.AI cs.CL,Monosemantic Retrieval
+2612.27276,2026-10-29,cs.IR,cs.IR cs.AI,Reflect and Retrieve: Multimodal Agentic Retrieval with Reflection and Query Agents for Document Search
+2612.27277,2026-10-28,cs.DC,cs.DC,Now or Later: Scheduling Agent Inference Across Real-Time and Batch to Meet SLOs at Lower Cost
+2612.27278,2026-10-28,cs.CY,cs.CY cs.AI,Assessing and Tracing PFAS Contamination in Water and Agricultural Resources: the SAWGraph
+2612.27280,2026-10-28,cs.CY,cs.CY econ.GN q-fin.EC,From student-AI interaction to final artefact: Attributing methodological responsibility in a GenAI-supported postgraduate assignment
+2612.27281,2026-10-28,cs.DC,cs.DC cs.MA,ToolAssist: An Edge-First Function Calling Framework for Large Language Models with Adaptive Cloud Collaboration
+2612.27283,2026-10-28,cs.IR,cs.IR cs.CL,GraphReduce: Coverage-Preserving LLM Aggregation for E-commerce Review Insights
+2612.27284,2026-10-28,cs.CE,cs.CE,Machine-Checked Triple Correctness of Scientific Simulations
+2612.27285,2026-10-28,q-bio.NC,q-bio.NC cs.AI cs.NE,A Drosophila connectome prior enables adaptable embodied control
+2612.27288,2026-10-30,cs.CE,cs.CE,CROPRA: Crop Model Reuse and Orchestration
+2612.27289,2026-10-30,cs.GR,cs.GR cs.CG math.AT,Bounding the Topological Loss of Subsampled Scalar Fields
+2612.27290,2026-10-30,cs.HC,cs.HC cs.CV cs.SE,Automating Environment Configuration and Execution in Hardware-Dependent Test Suites: An Empirical Study
+2612.27291,2026-10-29,cs.DB,cs.DB cs.LG,Fuzzy Join of Data with Shared Features
+2612.27292,2026-10-29,cs.RO,cs.RO,Transformation Formulas for the Dual Moore--Penrose Generalized Inverse with Applications to Motion Estimation and Load Reconstruction
+2612.27293,2026-10-29,cs.DC,cs.DC cs.AI cs.MA,Heterogeneous Cognitive Processing: A Systems Perspective on Agentic Workloads
+2612.27294,2026-10-29,cs.AR,cs.AR cs.LG,Gx: Prefix-Coded Floating-Point Words with a Fitted Per-Tensor Precision Allocation
+2612.27295,2026-10-29,cs.NI,cs.NI,HeteroKV: Request-Level KV Tiering Across Heterogeneous Memory for LLM Decode
+2612.27296,2026-10-29,eess.SY,eess.SY cs.SY,An Energy-Based Model of Solo and Cooperative Cycling with Inverse Feasibility Analysis
+2612.27575,2026-10-11,cs.AI,cs.AI cs.IR,From Claims to Context: Holistic Information Verification Requires Contextual Signals
+2612.27579,2026-10-06,cs.IR,cs.IR cs.SE,"Auditing AI-Assisted Mathematical Formalization with Lean 4: A Case Study of Autonomy, Assisted Recovery, and Semantic Fidelity"
+2612.27580,2026-10-02,cs.IR,cs.IR,RAG Components Are Not Independently Rankable
+2612.28207,2026-10-31,cs.CL,cs.CL cs.AI cs.LG cs.MA,Keeping a Public Story Straight: Memory Interventions for LLM Agents in AIWolf
+2612.28442,2026-10-14,econ.GN,econ.GN cs.AI cs.CY q-fin.EC,Patent-as-a-Service: Frontier Labs Towards the Global Economy. When Does an Intellectual-Property Line Add to Tokens? A Conditional Analysis of Frontier AI Business Models
+2612.28468,2026-10-06,cs.HC,cs.HC,NoticeMore: Human-GenAI Co-Reflection on Classroom Challenges and Teachers' Blind Spots
+2612.28477,2026-10-06,cs.HC,cs.HC,"How is AI Relevant to My Future Career? Students' Perceptions of AI Capabilities, Limitations, Ethics, and Human-AI Collaboration Across Career Fields"
+2612.28989,2026-10-01,cs.AI,cs.AI,SURVEYOR: Training-Free Decomposition for Long-Range Latent World-Model Planning
+2612.28996,2026-10-02,cs.ET,cs.ET cs.LG q-bio.BM,Molecularizing Modern AI Models
+2612.29014,2026-10-02,cs.AI,cs.AI,Streamlining Reviewers' Efforts: Confidence-Stratified Acceptance Prediction for Peer Review
+2612.29032,2026-10-03,cs.NI,cs.NI cs.RO,Robust Collaborative Perception for Smart Cities and Low-Altitude Economy
+2612.29090,2026-10-05,cs.AI,cs.AI,Survey-to-Text Representation Learning for Cross-Instrument Predictive Modelling with Bootstrap-Regularised Uncertainty Quantification
+2612.29140,2026-10-08,cs.AI,cs.AI,Verifiable Literature Surveys with an Agent Skill: Evaluation on Three Benchmarks and Refinement from Its Own Traces
+2612.29143,2026-10-08,cs.AI,cs.AI cs.DL cs.IR,Matrica: Contribution Provenance in AI-Assisted Literature Reviews
+2612.29172,2026-10-08,cs.RO,cs.RO cs.AI cs.LG,When Maps Are Incomplete: Evaluating Vision-Language-Guided Navigation Against Nav2
+2612.29244,2026-10-12,cs.GR,cs.GR,CAD-Integrated Expert System for Manufacturability Assessment of Sheet Metal Parts
+2612.29422,2026-10-25,cs.IT,cs.IT math.IT,Exact classical baselines for QUBO-based multi-scattering radio-propagation path search
+2612.29464,2026-10-29,cs.ET,cs.ET,Beyond One-Hot Encoding: Native Potts Discrete Simulated Bifurcation Breaks G-set Max-k-Cut Records
+2612.29465,2026-10-29,cs.DC,cs.DC,VeriOps: Evidence-First Evaluation of Cloud Operations Agents via Immutable Contracts and Fenced Distributed Control
+2612.29467,2026-10-29,cs.CY,cs.CY cs.AI,HumAInFlow: A No-Code Tool for Socio-Technical Process Simulation and Fairness Analysis
+2612.29468,2026-10-31,eess.SP,eess.SP cs.IT math.IT,Measurement-Efficient Three-Step Calibration for Beam Misalignment Induced by Installation Errors in Intelligent Reflecting Surfaces
+2612.29471,2026-10-30,physics.app-ph,physics.app-ph cond-mat.mtrl-sci cond-mat.soft cs.SY eess.SY,PVDF/Ag-based Flexible and Multifunctional Pressure Sensors with Dynamic Energy Harvesting Capability
+2612.29477,2026-10-31,cs.PF,cs.PF cs.LG,Stacking LLM Inference Optimizations: When Individual Speedups Fail to Combine
+2612.29480,2026-10-31,cs.HC,cs.HC cs.MM cs.SD eess.AS,EpiGate: Epistemic Signal Gating via Mutual Cross-Reasoning Graphs for Noisy Embodied Audio-Visual Question Answering
+2612.29481,2026-10-30,cs.CY,cs.CY cond-mat.mtrl-sci cs.AI,Developing a Super Intelligence (SI) agent system for NCNR tools and data
+2612.29482,2026-10-30,cs.LG,cs.LG physics.ao-ph,DownViT: A CRPS-Based Alternative to Generative Models for Climate Precipitation Downscaling
+2612.29483,2026-10-30,cs.CY,cs.CY cs.SE,Agentic Process Patterns: Teaching Students to Solve Timeless Challenges
+2612.29485,2026-10-30,cs.HC,cs.HC cs.CV cs.CY,Validating Child Facial Valence in Classroom Video: Temporal Pooling and Interpretable Features
+2612.29486,2026-10-30,eess.SY,eess.SY cs.CL cs.SY,Power Grid Representation for Large Language Models: A Case Study on Voltage Control
+2612.29487,2026-10-30,cs.CY,cs.CY cs.CL,An AI-Based Virtual Client for Educational Role-Playing in the Training of Online Counselors
+2612.29598,2026-10-13,cs.DC,cs.DC cs.AI,"Settlement-Safe Serverless Compute: Verifying Exactly-Once Metering in Dyson, and Where It Still Over-Bills"
+2612.29694,2026-10-08,cs.IT,cs.IT cs.LG math.IT,Feature Codes from Weight Observations
+2612.29698,2026-10-09,cs.AI,cs.AI cs.MA,Encoding Move Recommendations using Hanabi Hints
+2612.29703,2026-10-09,cs.LG,cs.LG cs.AR,KAN Tables for Firmware: When to Replace Lookup Tables of Physics Models
+2612.31115,2026-10-27,cs.ET,cs.ET cs.GT cs.MM,Procedural 3D Alien Skeleton Design and an Exploratory Evolutionary Game-Theory Model
+2612.31405,2026-10-31,cs.DC,cs.DC cs.AI cs.LG,LMSysDojo: Building Scalable Analytical Agents for Optimizing LLM Serving Systems
+2612.31406,2026-10-31,cs.DC,cs.DC cs.DB cs.LG cs.PF cs.PL,CATWILD: Compiler Autotuning for TPU Workloads in the Wild
+2612.31407,2026-10-31,math.OC,math.OC cs.NA math.NA,Simultaneous Norm Optimality for Quadratic Regularization under Gain and Conditioning Constraints
+2612.31408,2026-10-31,cs.DB,cs.DB,Loka: Provenance for Retracting Model-Generated Triples in an RDF-star Store
+2612.31409,2026-10-30,cs.CY,cs.CY cs.SE,Empirical Evaluation of the Elephant--Goldfish Interaction Model in Undergraduate Agentic Software Engineering
+2612.31422,2026-10-31,cs.DB,cs.DB cs.CY,Rethinking uncertain geographic context and scale in urban trajectory data through hybrid quantum range queries
+2612.31423,2026-10-30,eess.SP,eess.SP cs.LG cs.RO,ErrorLens: Learning-based Error Modeling for MLS Point Cloud Quality Control
+2612.31549,2026-10-20,cs.CL,cs.CL,Automating a Systematic Review of Large Language Models in Ophthalmology Using LLM Agents
+2612.31567,2026-10-22,cs.DL,cs.DL cond-mat.mtrl-sci,An Open-Source Data Infrastructure for Alloy Synthesis Research: Stage 2 Validated Multi-Instrument Characterization Pipelines
+2612.31573,2026-10-23,cs.DL,cs.DL,Micro Reviews: The Value of Weak Estimators for Peer Review
+2612.31590,2026-10-30,cs.CL,cs.CL cs.DL,"Models Quote, Code Verifies, Humans Judge: Lessons for AI-Assisted Peer Review"
+2612.31595,2026-10-31,cs.LG,cs.LG q-fin.GN q-fin.ST,"RNAD: A Regime-Normalized, Tail-Robust and Direction-Aware Loss for Deep Time-Series Forecasting"
+2612.31608,2026-10-31,cs.AI,cs.AI,Knowing When to Ask: Multi-LLM Disagreement for Biomedical Mapping Review
+2612.31662,2026-10-18,cs.LG,cs.LG cs.CC,Spatial Communication Complexity of Proper Halfspace Learning

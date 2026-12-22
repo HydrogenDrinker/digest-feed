@@ -1,0 +1,29 @@
+topic_id,works_recent,share_recent_pct,share_prior_pct,momentum_log2,abs_growth_pct_per_yr,hit_rate,n_window,label,name,hit_rate_2014_20,hit_rate_2021_24,hit_rate_2025_prov,impact_momentum_log2,se_log2,reliable
+T11714,25692,1.283,0.4679,1.455,57.67,0.2311,5427,hot,Multimodal Machine Learning Applications,0.2311,0.1716,0.1925,-0.43,0.04831,True
+T13851,4793,0.2354,0.0893,1.398,56.48,0.02249,1156,hot,"Law, AI, and Intellectual Property",0.02249,0.04557,0.03912,0.9971,0.3059,True
+T13904,24560,1.226,0.4863,1.334,53.33,0.03717,8044,hot,Artificial Intelligence Applications,0.03717,0.06677,0.05703,0.8431,0.09361,True
+T14250,593,0.02943,0.01478,0.994,42.02,0.1114,431,emerging,Energy and Environmental Systems,0.1114,0.15,0.09152,0.4253,0.2724,True
+T10883,43664,2.164,1.107,0.9665,41.19,0.1144,14926,hot,Ethics and Social Impacts of AI,0.1144,0.1351,0.09639,0.2404,0.04128,True
+T14381,2192,0.1037,0.05874,0.8204,38.62,0.05249,1886,emerging,Cognitive Architectures and Artificial General Intelligence,0.05249,0.03824,0.02053,-0.4495,0.2563,True
+T10775,23231,1.176,0.6813,0.7872,34.52,0.1585,7938,hot,Generative Adversarial Networks and Image Synthesis,0.1585,0.1462,0.1711,-0.1169,0.04876,True
+T10028,51383,2.575,1.516,0.7649,34.26,0.1376,24304,hot,Topic Modeling,0.1376,0.1255,0.1363,-0.1326,0.03194,True
+T10764,32685,1.66,0.9803,0.7597,33.51,0.1182,15658,hot,Privacy-Preserving Technologies in Data,0.1182,0.134,0.1045,0.1811,0.04087,True
+T12357,8237,0.4139,0.2529,0.7108,32.47,0.1088,4927,hot,Digital Media Forensic Detection,0.1088,0.1327,0.09851,0.2857,0.07836,True
+T12026,18146,0.9183,0.5745,0.6767,31.13,0.1759,4548,hot,Explainable Artificial Intelligence (XAI),0.1759,0.1495,0.1178,-0.2356,0.05892,True
+T12702,9896,0.505,0.319,0.6624,30.33,0.1429,4423,hot,Brain Tumor Detection and Classification,0.1429,0.1269,0.09754,-0.1723,0.07157,True
+T11689,20853,1.054,0.6666,0.661,30.7,0.1958,5479,hot,Adversarial Robustness in Machine Learning,0.1958,0.131,0.1306,-0.5803,0.05305,True
+T10400,41299,2.085,1.428,0.5459,27.33,0.1415,31615,hot,Network Security and Intrusion Detection,0.1416,0.1874,0.1512,0.4046,0.02781,True
+T12127,8853,0.4428,0.3166,0.4842,25.91,0.09843,7447,hot,Software System Performance and Reliability,0.09843,0.119,0.1032,0.2729,0.07208,True
+T10862,29306,1.507,1.095,0.4606,24.07,0.1483,15016,hot,AI in cancer detection,0.1483,0.09015,0.0809,-0.7185,0.04171,True
+T11652,9168,0.4637,0.3426,0.4365,24.07,0.1258,5821,hot,Imbalanced Data Classification Techniques,0.1258,0.1077,0.08397,-0.2239,0.07173,True
+T10036,79030,4.062,3.007,0.4338,23.33,0.148,36468,hot,Advanced Neural Network Applications,0.148,0.1011,0.08333,-0.5509,0.02551,True
+T11902,7971,0.3968,0.3001,0.4031,23.77,0.06477,9820,hot,Intelligent Tutoring Systems and Adaptive Learning,0.06477,0.0958,0.102,0.5645,0.081,True
+T11644,9838,0.4998,0.3809,0.392,22.62,0.1867,9502,hot,Spam and Phishing Detection,0.1867,0.1713,0.1311,-0.1241,0.05022,True
+T12262,8278,0.4254,0.3258,0.3845,21.94,0.1383,3896,hot,Hate Speech and Cyberbullying Detection,0.1384,0.09386,0.07239,-0.5602,0.0809,True
+T11307,20625,1.071,0.8209,0.383,21.49,0.2347,7858,hot,Domain Adaptation and Few-Shot Learning,0.2347,0.1681,0.1248,-0.4817,0.04128,True
+T11273,13829,0.7148,0.5486,0.3818,21.63,0.1942,5381,hot,Advanced Graph Neural Networks,0.1942,0.1413,0.1064,-0.459,0.05509,True
+T12205,7445,0.3787,0.2914,0.3778,22.17,0.1382,7129,hot,Time Series Analysis and Forecasting,0.1382,0.1534,0.1801,0.1504,0.06382,True
+T14103,9213,0.474,0.3697,0.3587,21.17,0.0175,11828,hot,Educational Management and Quality,0.0175,0.05318,0.09588,1.601,0.1199,True
+T12611,4403,0.2265,0.1781,0.3469,20.84,0.1572,2437,hot,Neural Networks and Reservoir Computing,0.1572,0.1097,0.1085,-0.5194,0.09856,True
+T11512,10323,0.5278,0.4186,0.3344,20.74,0.1047,7740,hot,Anomaly Detection Techniques and Applications,0.1047,0.107,0.1037,0.03194,0.06711,True
+T13702,8073,0.4097,0.3284,0.319,20.61,0.1727,4660,hot,Machine Learning in Healthcare,0.1727,0.08999,0.1014,-0.9408,0.07491,True
