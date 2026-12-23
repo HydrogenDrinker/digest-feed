@@ -29988,3 +29988,16 @@ id,created,primary_cat,categories,title
 2612.32102,2026-11-27,cs.MA,cs.MA cs.AI,Communication-Mode Selection in Multi-Agent LLMs under Distributed Information
 2612.32107,2026-11-29,cs.MA,cs.MA cond-mat.mtrl-sci cs.AI cs.CL,Evolutionary scientific discovery with Decentralized Belief Agentic Network
 2612.32296,2026-11-26,cs.CV,cs.CV cs.CY cs.GR cs.MM,The Evidence Is Not in the Pixels: Code-Rendered AI Video and the Limits of Artifact-Based Detection and Labeling
+2612.35365,2026-11-06,cs.DS,cs.DS cs.DB,A Structural Classification of Resilience for $aRc \mid ba$
+2612.35377,2026-11-07,cs.CL,cs.CL cs.SD,The Cost of Sounding Different: Accent Bias in Audio Language Models
+2612.35471,2026-11-11,cs.LG,cs.LG math.OC stat.ML,"A general class of adaptive algorithms for approachability, regret and optimization"
+2612.35717,2026-11-15,cs.LG,cs.LG stat.AP,Generalized conservative confidence bounds for the reliability of software-based systems with different operational and test profiles
+2612.35719,2026-11-16,cs.CY,cs.CY cs.AI cs.LG math.CO,A Topological Approach to Modeling Knowledge States
+2612.35720,2026-11-16,cs.HC,cs.HC cs.AI,RateAD: Supporting Audio Description Quality Control through Structured Review
+2612.35723,2026-11-16,cs.CL,cs.CL cs.AI cs.IR,From rules to prompts: a preliminary evaluation of a local large language model pipeline for evidence retrieval in patient-safety incident review
+2612.35740,2026-11-17,cs.AI,cs.AI cs.LG quant-ph,Does Quantum Advantage Survive Classical Baseline Tuning? ECG and Collider Anomaly Detection
+2612.35749,2026-11-17,cs.CE,cs.CE cs.DC cs.LG cs.SY eess.SY math.OC,Towards a Modern Theory of Time Parallelization for Nonlinear ODEs
+2612.35755,2026-11-18,cs.LG,cs.LG cs.DC hep-ex physics.data-an,A CUDA-centric fixed-radius nearest-neighbor implementation for point clouds
+2612.35772,2026-11-19,cs.LG,cs.LG cs.CL,2DSD: Two-Dimensional Speculative Decoding for Looped Language Models
+2612.35883,2026-11-06,q-bio.QM,q-bio.QM cs.AI cs.SY eess.SY,A Distributed Parameter Identification Approach for Habitat-Modulated Population Dynamics via Physics-Informed Neural Networks
+2612.36199,2026-11-11,cs.CR,cs.CR cs.LG,DeFusion: Decompiling Large Neural Networks from Optimized x86 Binaries

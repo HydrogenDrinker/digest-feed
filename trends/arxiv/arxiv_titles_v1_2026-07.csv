@@ -17799,4 +17799,11 @@ id,created,primary_cat,categories,title
 2612.24468,2026-07-20,cs.DC,cs.DC cs.NI,Mr Real Slim dweb Please Stand Up
 2612.24490,2026-07-24,cs.IT,cs.IT cond-mat.stat-mech math.IT,Algorithmic Free Complexity: A Conditional Log-Partition Framework for Coarse-Grained Computational State Spaces
 2612.27419,2026-07-07,cs.LG,cs.LG,Heterogeneous Graph Reinforcement Learning with Edge Pruning and Rollout Enhancement for Dual-Resource Constrained Lithography Scheduling
+2612.34059,2026-07-11,cs.AR,cs.AR cs.LG,An Area-Time-Efficient Pipelined Design for Binary Neural Networks
+2612.35553,2026-07-13,physics.soc-ph,physics.soc-ph cs.CE cs.CV cs.LG,Sewer-agnostic AI-enabled urban flood prediction under climate change
+2612.35554,2026-07-13,cs.DB,cs.DB cs.LG,Bridging Common Data Models and AI: A Hybrid Neuro-Symbolic Architecture for Biomedical Interoperability
+2612.35555,2026-07-18,physics.app-ph,physics.app-ph cs.RO cs.SY eess.SY,Liquid-Cooled 3D Helmholtz Coil System with Active Manifold Flow Control for Long-Duration Small-Scale Robotic Actuation
+2612.35557,2026-07-21,eess.SY,eess.SY cs.SY,Digital Twins for Manufacturing Machine Tools: Architecture and Validation Principles
+2612.35558,2026-07-23,eess.SY,eess.SY cs.SY,STELLAR-3D: A Structured Thermal- and Warpage-aware LLM-aided Floorplanning Framework for 3D ICs
+2612.35570,2026-07-29,physics.optics,physics.optics cs.CV cs.LG,Physics-Labeled Dataset and Benchmark for Diffractive Optical Element Mask Design
 cs/0310060,2026-07-13,cs.CC,cs.CC,Machine-Checked Formalization of Earlier Arguments on $\mathbb{P}$ versus $\mathbb{NP}$ Using Isabelle/HOL

@@ -20118,4 +20118,12 @@ id,created,primary_cat,categories,title
 2612.28080,2026-08-29,cs.CL,cs.CL cs.LG,Judging Without Gold: Gold-Free Estimation of LLM-Judge Accuracy and Its Failure Modes
 2612.31860,2026-08-08,cs.LG,cs.LG,Separating Interception from Adaptation in Bayesian-Optimization Initialization Curves: An Exact Finite-Pool Baseline
 2612.32076,2026-08-29,cs.MA,cs.MA cs.SE,The Agent Operating System (AOS): Layer Definitions and Control Plane Specification
+2612.35569,2026-08-05,eess.SY,eess.SY cs.SY,Differentiable Thermal Proxies for Face-to-Face 3D Placement with PINN Audit
+2612.35573,2026-08-06,physics.optics,physics.optics cs.LG physics.bio-ph physics.data-an,Physics-Based Scientific Machine Learning Framework for Attenuation-Aware X-ray Fluorescence Tomography
+2612.35574,2026-08-07,q-fin.GN,q-fin.GN cs.CE q-fin.TR,"Opening Wide, Moving Fast: Polymarket Spread Dynamics"
+2612.35579,2026-08-18,cs.CE,cs.CE,Clustering principal stress directions for modular beam network design using machine learning
+2612.35580,2026-08-17,cs.CY,cs.CY cs.AI,A Confucian Relational Responsibility Framework for AI Governance
+2612.35581,2026-08-11,cs.DC,cs.DC cs.LG,"Fast Kernels Are Not Fast Pipelines: The Kernel Adoption Problem in Small-Batch Inference, and a Verified Structural Composition Layer for On-Device and Physical AI"
+2612.35584,2026-08-26,cs.DC,cs.DC cs.AI,From Package Hash to Governed Release: Two Fail-Closed Evidence Surfaces for Aethmere-OS
+2612.35587,2026-08-29,cs.DC,cs.DC cs.AI,LegitOnEdge: A Reliability Benchmark for Agentic LLMs on Edge Devices
 cs/0608061,2026-08-03,cs.DC,cs.DC cs.AR cs.PF,Concurrent Processing Memory
