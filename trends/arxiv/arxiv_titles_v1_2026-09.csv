@@ -25551,7 +25551,7 @@ id,created,primary_cat,categories,title
 2612.17422,2026-09-21,cs.AI,cs.AI,Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards
 2612.17423,2026-09-21,math.OC,math.OC cs.NA cs.SY eess.SY math.NA,The Adaptive Variational Dual Method for Nonlinear Nonsquare Algebraic Equations
 2612.17425,2026-09-22,cs.AI,cs.AI,Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports
-2612.17426,2026-09-22,eess.SY,eess.SY cs.SY,Exact approaches for Radio mean labeling: ILP and SAT
+2612.17426,2026-09-22,eess.SY,eess.SY cs.LO cs.SY,Exact approaches for Radio mean labeling: ILP and SAT
 2612.17427,2026-09-22,eess.SP,eess.SP cs.LG,Attention-based Multi-Anchor Direct-Path Detection for Robust TDoA Localization
 2612.17428,2026-09-22,q-fin.TR,q-fin.TR cs.GT cs.NA math.AP math.NA,Computational Validation of a Kinetic PDE for Reinforcement Learning in Market-Entry Games
 2612.17429,2026-09-22,eess.SP,eess.SP cs.LG,CardioClock: Phase-equivalent native-time modeling of asynchronous cardiac signals
@@ -25638,3 +25638,4 @@ id,created,primary_cat,categories,title
 2612.33505,2026-09-08,cs.IR,cs.IR cs.AI cs.CL,A Meta-Prompting Multi-Agent Framework with Self-Media Filtering for Authentic Smart Cultural Tourism Planning
 2612.35548,2026-09-26,cs.CY,cs.CY,AIrtist: Agentic Concept Development for Contemporary-Art Installations
 2612.35585,2026-09-01,cs.DC,cs.DC,Deploying Qwen3-1.7B on iPhone with Apple Core AI: A Static W8 Implementation and Same-Device Profile Evaluation
+2612.37849,2026-09-25,cs.MA,cs.MA cs.DC cs.LG cs.NI,OAPC: Structured Multi-Agent Coordination for Scalable Cooperative Edge Caching

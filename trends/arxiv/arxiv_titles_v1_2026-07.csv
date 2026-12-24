@@ -5849,7 +5849,7 @@ id,created,primary_cat,categories,title
 2607.01282,2026-07-01,cs.LG,cs.LG cs.AI,Domain Knowledge Based Temporal-Spatial Graph Convolution Network for ECG Recognition
 2607.01283,2026-07-01,cs.LG,cs.LG cs.AI,Scaling Laws for Grid-Based Approximate Nearest Neighbor Search in High Dimensions
 2607.01286,2026-07-01,cs.LG,cs.LG cs.DB,IonSense-QKG: A Quantum-Readiness Metadata Framework for Lithium-Ion Battery Dataset Discovery
-2607.01287,2026-07-01,cs.RO,cs.RO cs.AI cs.SY eess.SY,Adaptive Companionship for Group-Following Robots: Handling Dynamically Changing Group Formations
+2607.01287,2026-07-01,cs.RO,cs.RO cs.AI cs.HC cs.MA cs.SY eess.SY,Adaptive Companionship for Group-Following Robots: Handling Dynamically Changing Group Formations
 2607.01290,2026-07-03,cs.CV,cs.CV,AnchorSplat: Fast and Structure Consistent Detail Synthesis for Gaussian Splatting
 2607.01293,2026-07-01,cs.CL,cs.CL,RuleChef: Grounding LLM Task Knowledge in Human-Editable Rules
 2607.01295,2026-07-01,eess.AS,eess.AS cs.LG cs.SD eess.SP,CNN Models for Microphone Array Covariance Matrix Upsampling and Acoustic Imaging

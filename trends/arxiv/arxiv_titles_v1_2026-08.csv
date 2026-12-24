@@ -19536,7 +19536,7 @@ id,created,primary_cat,categories,title
 2609.25022,2026-08-12,cs.AR,cs.AR cs.CV,NPLSD: Accelerating Line-Segment Detection on NPU Microcontrollers
 2609.25024,2026-08-13,cs.LO,cs.LO,Pushout Attachments and Conditional Complexity of Executable Models
 2609.25028,2026-08-18,cs.CL,cs.CL,Retrieved-Span Training for Efficient Query-Focused Meeting Summarization on QMSum
-2609.25031,2026-08-20,cs.RO,cs.RO cs.SY eess.SY,Towards Adaptive Interaction Strategies for Human Companion Robot via Deep Reinforcement Learning
+2609.25031,2026-08-20,cs.RO,cs.RO cs.AI cs.HC cs.LG cs.SY eess.SY,Towards Adaptive Interaction Strategies for Human Companion Robot via Deep Reinforcement Learning
 2609.25034,2026-08-24,cs.CL,cs.CL cs.LG,From Tone to Trajectory: Continuous Sentiment and the Shape of Monetary Policy Communication
 2609.25036,2026-08-24,cs.AI,cs.AI,4DGS-JEPA: Temporally Compositional Joint-Embedding Prediction for Dynamic Gaussian Splatting
 2609.25039,2026-08-26,stat.ML,stat.ML cs.IT cs.LG math.IT,"What Does Chain-of-Thought Entropy Measure? A Channel Audit of Scaffolding, Routing, and Content"

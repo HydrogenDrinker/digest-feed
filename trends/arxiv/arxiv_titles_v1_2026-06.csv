@@ -11282,7 +11282,7 @@ id,created,primary_cat,categories,title
 2606.14312,2026-06-12,cs.DB,cs.DB,PLRTune: Importance Pre-Sampling and LLM-Guided Reinforcement Learning for Automatic Database Tuning
 2606.14313,2026-06-12,stat.ML,stat.ML cs.LG,Nonlocal Bayesian Modeling of Continuous Spatio-Temporal Dynamics
 2606.14314,2026-06-12,cs.AI,cs.AI,Communication Policy Evolution for Proactive LLM Agents
-2606.14315,2026-06-12,cs.CY,cs.CY,'AI Alignment' Encompasses Competing Technical Priorities
+2606.14315,2026-06-12,cs.CY,cs.CY cs.AI,'AI Alignment' Encompasses Competing Technical Priorities
 2606.14316,2026-06-12,math.NA,math.NA cs.NA,A new class of efficient linear higher-order schemes for the Landau-Lifshitz-Gilbert equation with reduced restriction on the damping parameter
 2606.14317,2026-06-12,cs.CV,cs.CV,CausalMotion: Structured Physical Reasoning as Keyframe and Trajectory Guidance for Training-Free Video Generation
 2606.14321,2026-06-12,cs.SD,cs.SD cs.MM,MaskedFOP: Polyglot Speaker Identification under Missing Visual Modality via Cascaded Graph Label Propagation

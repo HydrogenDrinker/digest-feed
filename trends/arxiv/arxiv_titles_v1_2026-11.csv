@@ -14043,7 +14043,7 @@ id,created,primary_cat,categories,title
 2611.10035,2026-11-10,cs.SE,cs.SE cs.SD,Ninada: Sub-Clause Split-Graph VITS Streaming and Capability-Routed 24 kHz Speech Synthesis Across Twelve Scripts
 2611.10037,2026-11-05,cs.CR,cs.CR cs.AI cs.CL,Toward Safety-Aware AI Agents in Realistic Social Engineering Attack Scenarios
 2611.10038,2026-11-05,cs.CR,cs.CR cs.DB,Towards a Privacy-Preserving Reliability-Aware Entity Resolution for Attributed Graphs [Vision] (Technical Report)
-2611.10039,2026-11-05,cs.DS,cs.DS cond-mat.stat-mech cond-mat.str-el quant-ph,Efficient classical simulation of Fermi-Hubbard models with Kramers symmetry
+2611.10039,2026-11-05,quant-ph,quant-ph cond-mat.stat-mech cond-mat.str-el cs.DS,Efficient classical simulation of Fermi-Hubbard models with Kramers symmetry
 2611.10040,2026-11-05,cs.SE,cs.SE cs.AI cs.CL,SPRING-5: Measuring Tool Documentation Repair for LLM Agents by Efficiency
 2611.10043,2026-11-05,eess.IV,eess.IV cs.AI cs.CV cs.LG,Covariate-Conditioned One-Step Diffusion for Multi-Horizon 3D Brain MRI Prediction in Aging and Neurodegeneration
 2611.10044,2026-11-10,cs.CL,cs.CL cs.AI,CulturalCrosswords: A Multilingual Benchmark of Answer Constraints and Grid Completion
@@ -30001,3 +30001,13 @@ id,created,primary_cat,categories,title
 2612.35772,2026-11-19,cs.LG,cs.LG cs.CL,2DSD: Two-Dimensional Speculative Decoding for Looped Language Models
 2612.35883,2026-11-06,q-bio.QM,q-bio.QM cs.AI cs.SY eess.SY,A Distributed Parameter Identification Approach for Habitat-Modulated Population Dynamics via Physics-Informed Neural Networks
 2612.36199,2026-11-11,cs.CR,cs.CR cs.LG,DeFusion: Decompiling Large Neural Networks from Optimized x86 Binaries
+2612.36653,2026-11-09,stat.AP,stat.AP cs.LG,Uncertainty-aware deep learning for downscaling air quality concentrations
+2612.37000,2026-11-14,stat.AP,stat.AP cs.AI cs.IR,The Reliability Horizon: A Temporal Stress Test for Forecast Recalibration
+2612.37004,2026-11-16,stat.AP,stat.AP cs.LG stat.ME,How Predictable Are Daily Physical Activity Trajectories? A Deep Functional Mixed-Effects Analysis of NHANES Accelerometry
+2612.37012,2026-11-19,stat.AP,stat.AP cs.AI,TriTaP-Bench: Loss Alignment and Cross-Country Generalisation in Effective Tax Rate ForecastingTriTaP-Bench: Loss Alignment and Cross-Country Generalisation in Effective Tax Rate Forecasting
+2612.37045,2026-11-30,stat.AP,stat.AP cs.IR,Scandalous: Characterizing Knowing Error in Football Decisions
+2612.37402,2026-11-24,eess.IV,eess.IV cs.CV stat.AP,Fusing Foundation-Model Imaging Features and Radiology Reports for Five-Year Chronic Disease Prediction
+2612.37574,2026-11-21,cs.CY,cs.CY cs.AI,Strategic opacity as a safeguard against gaming in AI-assisted peer review
+2612.37577,2026-11-21,cs.LG,cs.LG cs.AI cs.PF,Ultra-Low-Latency Streaming Inference for Fusion and XFEL Control Systems
+2612.37879,2026-11-24,cs.AI,cs.AI cs.CL,Rethinking Abstraction in AI
+2612.37903,2026-11-26,cs.IR,cs.IR,PARSE: Efficient SPARQL-based Question Answering over Knowledge Graphs with Graph-Grounded Query Refinement
