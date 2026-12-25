@@ -30011,3 +30011,39 @@ id,created,primary_cat,categories,title
 2612.37577,2026-11-21,cs.LG,cs.LG cs.AI cs.PF,Ultra-Low-Latency Streaming Inference for Fusion and XFEL Control Systems
 2612.37879,2026-11-24,cs.AI,cs.AI cs.CL,Rethinking Abstraction in AI
 2612.37903,2026-11-26,cs.IR,cs.IR,PARSE: Efficient SPARQL-based Question Answering over Knowledge Graphs with Graph-Grounded Query Refinement
+2612.39137,2026-11-08,cs.CL,cs.CL cs.AI,Lossy Calibration Archives for Exact Model Repair
+2612.39138,2026-11-08,cs.CL,cs.CL cs.AI,Drift-Proof RAG: Contrastive Hypothesis and Debate for Robust Rare Disease Diagnosis
+2612.39139,2026-11-08,cs.CL,cs.CL cs.AI,LLM Squid Game: A Factorial Benchmark for Measuring Functional Self-Preservation Drive in Large Language Models
+2612.39151,2026-11-09,cs.CL,cs.CL cs.AI cs.SD,Not All Token Flips Matter: Measuring Functional Fragility of Neural Speech Tokenizers
+2612.39155,2026-11-11,cs.CL,cs.CL cs.LG,In-gram: In-Context N-gram Memory for Hybrid Language Models with Fewer Attention Layers
+2612.39156,2026-11-10,cs.CL,cs.CL,Group Associations in Perspectives (GrAPe): Modeling Annotator Diversity in Subjective Tasks via a Two-Tower Framework
+2612.39363,2026-11-03,cs.CY,cs.CY cs.HC,Evaluating the models of communication: a study of collaborative design in virtual environments
+2612.39826,2026-11-13,cs.AI,cs.AI cs.CV,Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels
+2612.39830,2026-11-16,cs.IR,cs.IR cs.AI,RSE: Reasoning-Snapshot Multi-Embedding for E-Commerce Ad Video Representation
+2612.39831,2026-11-16,cs.DC,cs.DC cs.AI,RIO: Recursively Self-Improving Cloud Operations Agent via Evolving Its Ontology
+2612.39834,2026-11-16,cs.DC,cs.DC,RuleDiag: Multi-Agent Microservice Alert Diagnosis Guided by Executable Rules
+2612.39836,2026-11-15,cs.AI,cs.AI cs.DC cs.MA cs.PF cs.RO,Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves
+2612.39837,2026-11-15,cs.AI,cs.AI cond-mat.mtrl-sci,MateriAl: A virtual characterization engineer for short fiber-reinforced composites
+2612.39838,2026-11-15,cs.CL,cs.CL cs.AI,Is Multimodal Robustness Really Multimodal? Auditing and Matching Modality Utility under Text Degradation
+2612.39839,2026-11-15,cs.IR,cs.IR eess.IV,What Retrieval Measures and Reconstruction Needs: Shared Content and Retrieval-Selective Alignment in Neural Visual Decoding
+2612.39840,2026-11-15,cs.NI,cs.NI,In-Orbit Computing-Empowered Internet of Embodied AI Agents
+2612.39841,2026-11-15,cs.LO,cs.LO cs.PL cs.SE,Spatial Resiliency in Cyber-Physical Systems
+2612.39842,2026-11-15,math.OC,math.OC cs.LG cs.SY eess.SY,Scenario-Based Stochastic Optimal Control of Low-Thrust Trajectories Against Multiple Missed-Thrust Events
+2612.39845,2026-11-15,cs.CE,cs.CE cs.LG,Universal Differential Equations for Hybrid Modeling in Process Systems Engineering: Concepts and Case Studies
+2612.39847,2026-11-13,cs.HC,cs.HC cs.MA,NurseEdu: A Multi-Agent Nursing Education System with ISBAR Assessment
+2612.39849,2026-11-13,cs.RO,cs.RO cs.CV,Decision-Guided Adaptive Data Sampling for Autonomous Driving Model Training
+2612.39850,2026-11-12,cs.RO,cs.RO cs.AI,Trustworthy Agentic AI for High-fidelity Multidisciplinary Design Optimization of Aircraft
+2612.39856,2026-11-16,cs.AI,cs.AI,BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)
+2612.39860,2026-11-16,cs.RO,cs.RO cs.CV cs.LG,A Robust SLAM System Enhanced for Degenerate Motion Scenarios via Semantic Filtering and Bayesian Motion Consistency
+2612.39861,2026-11-15,cs.CY,cs.CY cs.AI,AI Alignment and Governance as Normative Institutional Design
+2612.39862,2026-11-18,cs.IR,cs.IR,DevMem: An Efficient On-Device Personal Memory System for Smartphones
+2612.39864,2026-11-18,cs.CL,cs.CL,"What Does Another Question Add? Speech Scores, Follow-up Items, and Interview Text at PHQ-9 Thresholds"
+2612.39915,2026-11-25,cs.LG,cs.LG cs.CY cs.DL,Scaling Laws of Machine Learning Conference Peer Review
+2612.39994,2026-11-21,cs.LO,cs.LO cs.PL,Definability and Diagonal Fixed Points: A Relative Formulation and Its Limits
+2612.39995,2026-11-20,cs.PL,cs.PL cs.AI cs.DC cs.PF,The Price of Control: An Empirical Study of Programming Representations and Profiling for LLM-Driven GPU Kernel Optimization
+2612.39998,2026-11-06,cs.PL,cs.PL,A Formal Semantics of Mojo 1.2 and Its Ownership Checker
+2612.40002,2026-11-19,cs.PL,cs.PL,Weft: A Composable Programming Model and Compiler for High-Performance CPU Kernels
+2612.40631,2026-11-12,cs.CL,cs.CL cs.AI,Structure-Aware Evolution for Controllable Scientific Hypothesis Generation
+2612.40633,2026-11-12,cs.CL,cs.CL cs.AI,A Wikidata-based Workflow for Entity Reconciliation Strategies Evaluation: A Study on Early Modern Polish Personal Names
+2612.40634,2026-11-11,cs.CL,cs.CL cs.AI,"Bud WaaV Interaction Mode: an Open, Self-Hosted Runtime for Voice Agents That Keep Talking While They Work"
+2612.40636,2026-11-11,cs.CL,cs.CL cs.AI,"Language Models Mishear Their Own Accents: Stable, Situational and Contagious Writing Habits in Frontier Models"

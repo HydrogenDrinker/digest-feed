@@ -11567,7 +11567,7 @@ id,created,primary_cat,categories,title
 2608.12853,2026-08-13,cs.CR,cs.CR,Beyond Source: An Empirical Study of Python Bytecode Security Risks
 2608.12857,2026-08-13,cs.HC,cs.HC,PolyPresentation: A Multimodal AI Platform for Slide-Aware Iterative Presentation Practice
 2608.12859,2026-08-13,cs.SE,cs.SE cs.CR,Dissecting Software Graphs: Structural Insights for Driver-Guided Fuzzing
-2608.12860,2026-08-13,cs.RO,cs.RO,HumanoidVLN: A Physics-Grounded Simulator and Benchmark for Vision-Language Navigation Across Diverse Humanoid Embodiments
+2608.12860,2026-08-13,cs.RO,cs.RO cs.CV cs.HC,HumanoidVLN: A Physics-Grounded Simulator and Benchmark for Vision-Language Navigation Across Diverse Humanoid Embodiments
 2608.12864,2026-08-13,cs.CR,cs.CR cs.LG,Discovering Persistent Behavioural Patterns for Interpretable Blockchain Forensics
 2608.12865,2026-08-13,cs.NI,cs.NI cs.SY eess.SY,"Digital Twin Satellite Networks: A Paradigm for Intelligent, Efficient, and Resilient Operations"
 2608.12866,2026-08-13,cs.RO,cs.RO,AMR-Pose: An Active LED Marker-Based Relative Pose Estimation Framework With Probabilistic Switching PnP for Cooperative AUVs
@@ -20126,4 +20126,6 @@ id,created,primary_cat,categories,title
 2612.35581,2026-08-11,cs.DC,cs.DC cs.LG,"Fast Kernels Are Not Fast Pipelines: The Kernel Adoption Problem in Small-Batch Inference, and a Verified Structural Composition Layer for On-Device and Physical AI"
 2612.35584,2026-08-26,cs.DC,cs.DC cs.AI,From Package Hash to Governed Release: Two Fail-Closed Evidence Surfaces for Aethmere-OS
 2612.35587,2026-08-29,cs.DC,cs.DC cs.AI,LegitOnEdge: A Reliability Benchmark for Agentic LLMs on Edge Devices
+2612.39299,2026-08-31,cs.AI,cs.AI cs.CY,Using Epistemic Observability in Agentic Systems for Combating Hallucinations
+2612.39777,2026-08-31,cs.CY,cs.CY cs.DL cs.HC,HikmaTech: AI-Driven University of the Future Model for Autonomous Knowledge Institutions
 cs/0608061,2026-08-03,cs.DC,cs.DC cs.AR cs.PF,Concurrent Processing Memory

@@ -14872,7 +14872,7 @@ id,created,primary_cat,categories,title
 2609.18782,2026-09-16,cs.LG,cs.LG cs.RO math.OC,A Convergence Framework for Deep $V$-Learning: Error Propagation and Sharp Action-Gap Bounds
 2609.18783,2026-09-16,cs.CR,cs.CR,s-MDM: Generative Virtualization of Multi-Device Hardware Variations for Portable DL-SCA
 2609.18788,2026-09-16,math.NA,math.NA cs.NA,Largest-dihedral-angle bisection algorithm does not preserve mesh regularity for tetrahedral partitions
-2609.18789,2026-09-16,cs.RO,cs.RO,AdaGeoVLN: Selective Geometry Across Representation Depth and Navigation Time for Vision-Language Navigation
+2609.18789,2026-09-16,cs.RO,cs.RO cs.AI cs.CL cs.CV,AdaGeoVLN: Selective Geometry Across Representation Depth and Navigation Time for Vision-Language Navigation
 2609.18792,2026-09-17,cs.AR,cs.AR,Quantifying the Effect of HCLs on a Fixed-Microarchitecture MXFP4 Accelerator
 2609.18797,2026-09-16,cs.NI,cs.NI,Reliability-Guided Trusted Repeater Node Selection in QKD-Enabled Metro Optical Networks
 2609.18801,2026-09-16,cs.SE,cs.SE cs.CY,Evaluating the Health of Open-Source Smart City Platforms
@@ -25639,3 +25639,7 @@ id,created,primary_cat,categories,title
 2612.35548,2026-09-26,cs.CY,cs.CY,AIrtist: Agentic Concept Development for Contemporary-Art Installations
 2612.35585,2026-09-01,cs.DC,cs.DC,Deploying Qwen3-1.7B on iPhone with Apple Core AI: A Static W8 Implementation and Same-Device Profile Evaluation
 2612.37849,2026-09-25,cs.MA,cs.MA cs.DC cs.LG cs.NI,OAPC: Structured Multi-Agent Coordination for Scalable Cooperative Edge Caching
+2612.40512,2026-09-07,cs.CL,cs.CL cs.AI,When Wrong Answers Sound Coherent: Evaluating Answer-Conditioned Explanatory Generation in LLMs
+2612.40516,2026-09-08,cs.CL,cs.CL cs.SD eess.AS,Zero-Shot Pronunciation Assessment Using Pre-trained Spoken Language Models
+2612.40519,2026-09-08,cs.CL,cs.CL cs.AI cs.IR,"Research Agents Feed Doubts, Not Beliefs: Auditing Belief Framing in Live-Web Search"
+2612.40523,2026-09-09,cs.CL,cs.CL,"smqBERT: A small, specialized encoder for the Kazakh language"

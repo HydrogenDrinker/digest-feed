@@ -19175,4 +19175,5 @@ id,created,primary_cat,categories,title
 2612.11720,2026-06-16,eess.SY,eess.SY cs.LG cs.SY,SOPEG: Short-Term Orbit Prediction and Ephemeris Generation for LEO Satellites
 2612.11722,2026-06-26,cs.DB,cs.DB,Designing an SME-adapted Data Maturity Assessment Framework
 2612.35550,2026-06-10,cs.DB,cs.DB cs.LG,ReplayKV: Bounded-Replay Long-Context Serving with a Self-Built Index
+2612.39776,2026-06-08,cs.DB,cs.DB cs.LG,AutoPrepAI: Explainable Multi-Agent Data Preprocessing
 cs/0201024,2026-06-29,cs.NE,cs.NE,Design of statistical quality control procedures using genetic algorithms
