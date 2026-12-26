@@ -1,12 +1,12 @@
 {
- "arxiv_through": "2026-12-24",
+ "arxiv_through": "2026-12-25",
  "backfill_from": "2025-09-01",
  "backfill_through": "2026-12-21",
  "history_start": "2025-09-01",
  "scope_note": "",
  "sources": {
   "arxiv": {
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "status": "ok"
   },
   "backfill": {
@@ -18,19 +18,19 @@
    "status": "ok"
   },
   "daily_brief": {
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "status": "ok"
   },
   "github": {
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "status": "ok"
   },
   "hackernews": {
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "status": "ok"
   },
   "huggingface": {
-   "last_ok": "2026-12-25",
+   "last_ok": "2026-12-26",
    "status": "ok"
   },
   "openalex_scan": {
