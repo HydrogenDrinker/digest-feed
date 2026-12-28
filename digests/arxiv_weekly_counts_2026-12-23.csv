@@ -1,0 +1,38 @@
+category,this_week,prior_week,change_pct,name
+cs.CV,985,1000,-1.5,Computer Vision and Pattern Recognition
+cs.LG,820,727,12.8,Machine Learning
+cs.AI,668,564,18.4,Artificial Intelligence
+cs.RO,479,472,1.5,Robotics
+cs.CL,409,331,23.6,Computation and Language
+cs.CR,216,218,-0.9,Cryptography and Security
+cs.DS,136,120,13.3,Data Structures and Algorithms
+cs.SE,135,100,35.0,Software Engineering
+cs.IT,117,116,0.9,Information Theory
+cs.DC,115,102,12.7,"Distributed, Parallel, and Cluster Computing"
+cs.HC,113,79,43.0,Human-Computer Interaction
+cs.IR,74,73,1.4,Information Retrieval
+cs.AR,61,65,-6.2,Hardware Architecture
+cs.GT,59,34,73.5,Computer Science and Game Theory
+cs.NI,54,60,-10.0,Networking and Internet Architecture
+cs.CE,49,52,-5.8,"Computational Engineering, Finance, and Science"
+cs.SD,48,42,14.3,Sound
+cs.CC,47,44,6.8,Computational Complexity
+cs.CY,43,29,48.3,Computers and Society
+cs.DB,39,41,-4.9,Databases
+cs.MA,37,24,54.2,Multiagent Systems
+cs.LO,24,37,-35.1,Logic in Computer Science
+cs.CG,21,20,5.0,Computational Geometry
+cs.DM,20,13,53.8,Discrete Mathematics
+cs.SI,20,13,53.8,Social and Information Networks
+cs.OS,19,21,-9.5,Operating Systems
+cs.ET,17,15,13.3,Emerging Technologies
+cs.NE,16,20,-20.0,Neural and Evolutionary Computing
+cs.PL,15,20,-25.0,Programming Languages
+cs.GR,14,25,-44.0,Graphics
+cs.PF,10,10,0.0,Performance
+cs.FL,9,9,0.0,Formal Languages and Automata Theory
+cs.DL,9,10,-10.0,Digital Libraries
+cs.MS,5,5,0.0,Mathematical Software
+cs.SC,5,0,,Symbolic Computation
+cs.MM,4,3,33.3,Multimedia
+cs.OH,0,1,-100.0,Other Computer Science
