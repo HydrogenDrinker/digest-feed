@@ -11026,6 +11026,7 @@ id,created,primary_cat,categories,title
 2611.04122,2026-11-03,cs.CR,cs.CR cs.LG,ScrambleMark: Zero-Query Watermark-Agnostic Black-Box Evasion of Modern Speech Watermarking
 2611.04123,2026-11-03,astro-ph.GA,astro-ph.GA cs.CV physics.data-an,An automated photometric pipeline for measuring the corotation radius of spiral galaxies
 2611.04126,2026-11-03,cs.AI,cs.AI,GlucoAgent: Personalized Glucose Forecasting from Multimodal Personal Context
+2611.04127,2026-11-03,math.DS,math.DS cs.MS math.RA,Algorithmic Non-dimensionalisation of Polynomial Dynamical Systems with CRNNondim
 2611.04128,2026-11-03,quant-ph,quant-ph cs.NI,Entanglement Allocation for Quantum Integrated Sensing and Communication
 2611.04137,2026-11-03,cs.LG,cs.LG cs.CL cs.DC,LoopKV: Loop-Aware KV Cache Compression for Serving Looped Transformers
 2611.04138,2026-11-03,cs.DC,cs.DC,PhotonZip: Lifecycle-Aware Compression for HDF5-Based Synchrotron Workflows
@@ -30039,7 +30040,7 @@ id,created,primary_cat,categories,title
 2612.39862,2026-11-18,cs.IR,cs.IR,DevMem: An Efficient On-Device Personal Memory System for Smartphones
 2612.39864,2026-11-18,cs.CL,cs.CL,"What Does Another Question Add? Speech Scores, Follow-up Items, and Interview Text at PHQ-9 Thresholds"
 2612.39915,2026-11-25,cs.LG,cs.LG cs.CY cs.DL,Scaling Laws of Machine Learning Conference Peer Review
-2612.39994,2026-11-21,cs.LO,cs.LO cs.PL,Definability and Diagonal Fixed Points: A Relative Formulation and Its Limits
+2612.39994,2026-11-21,cs.LO,cs.LO cs.PL math.CT math.LO,Definability and Diagonal Fixed Points: A Relative Formulation and Its Limits
 2612.39995,2026-11-20,cs.PL,cs.PL cs.AI cs.DC cs.PF,The Price of Control: An Empirical Study of Programming Representations and Profiling for LLM-Driven GPU Kernel Optimization
 2612.39998,2026-11-06,cs.PL,cs.PL,A Formal Semantics of Mojo 1.2 and Its Ownership Checker
 2612.40002,2026-11-19,cs.PL,cs.PL,Weft: A Composable Programming Model and Compiler for High-Performance CPU Kernels
@@ -30053,3 +30054,5 @@ id,created,primary_cat,categories,title
 2612.41116,2026-11-14,cs.CL,cs.CL cs.AI cs.LG,ASD: Auditing Source Dependence in LLM Judges For Scientific Benchmarking
 2612.41118,2026-11-14,cs.CL,cs.CL cs.AI cs.MA,Clinical Journey Crew: An Agentic Framework for Evidence-Grounded Longitudinal Summarization of Pediatric ASD Therapy Notes
 2612.41120,2026-11-15,cs.CL,cs.CL cs.LG,Fine-Tuning Creates Confident Errors: Clarification Failure in Bengali - English Agricultural Question Answering
+2612.42284,2026-11-23,cs.LO,cs.LO,Formalizing Game and Fixpoint Logics: Translations and a Generalized Bekic Principle
+2612.42654,2026-11-26,cs.LO,cs.LO cs.CL,Hundreds of Times the Energy for Fewer Theorems: LLM Provers vs. Automated Theorem Provers in Computational Metaphysics

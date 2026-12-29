@@ -6358,7 +6358,7 @@ id,created,primary_cat,categories,title
 2608.06992,2026-09-02,cs.CL,cs.CL cs.AI cs.DB,"GPTKB 2.0: Browsing, Querying, and Auditing a Disambiguated LLM-Derived Knowledge Base"
 2608.06994,2026-09-25,cs.RO,cs.RO cs.AI,Decoupling Intention from Trajectory: A Representational Deduction Framework for World Action Models
 2608.07045,2026-09-06,cs.RO,cs.RO cs.CV,C2Dex: Contact-Consistent Reconstruction and Retargeting for Dexterous Manipulation from Monocular Video
-2608.07047,2026-09-09,cs.SC,cs.SC,Stationarity is not enough: tightness of the quantum mechanical bootstrap and the copositive cone
+2608.07047,2026-09-09,cs.SC,cs.SC math-ph math.MP,Stationarity is not enough: tightness of the quantum mechanical bootstrap and the copositive cone
 2608.07066,2026-09-22,cs.AI,cs.AI,PTQ4SNN: Membrane-Aware Post-Training Quantization for Spiking Neural Networks
 2608.07073,2026-09-09,cs.DS,cs.DS,Streaming Algorithms for Monotonicity Testing
 2608.07123,2026-09-03,cs.HC,cs.HC cs.PF physics.data-an,Thermodynamic Human-Computer Interaction
@@ -8802,7 +8802,7 @@ id,created,primary_cat,categories,title
 2609.04283,2026-09-03,cs.CV,cs.CV,Joint Alignment and Distillation for Video Generation via Sample-Guided Distribution Matching
 2609.04286,2026-09-03,cs.AI,cs.AI,"From Matching Models to Recruiting Agents: A Systematized Narrative Review of AI Recruitment Systems, Evaluation, and Governance"
 2609.04287,2026-09-03,cs.AR,cs.AR,Huawei's $τ$ Chip Was Supposed to Melt?
-2609.04288,2026-09-03,cs.SD,cs.SD cs.AI eess.AS,Scalable Context Orchestration for Serving LLMs Over Voice
+2609.04288,2026-09-03,cs.SD,cs.SD cs.AI cs.CL cs.OS eess.AS,Scalable Context Orchestration for Serving LLMs Over Voice
 2609.04289,2026-09-03,cs.CL,cs.CL,"Memory as transformation: LETHE, a self-referential gan-inspired architecture"
 2609.04290,2026-09-03,cs.CL,cs.CL cs.AI cs.LG,Evidence Integration in Large Language Models
 2609.04292,2026-09-03,cs.LG,cs.LG cs.IT math.IT,BER-PEF: Unified Human Mobility Predictability Evaluation via Bayes Error Rate Estimation
@@ -11776,7 +11776,7 @@ id,created,primary_cat,categories,title
 2609.11458,2026-09-10,cs.AI,cs.AI,Flexible and Interpretable Accent Distance Measurements
 2609.11460,2026-09-10,cs.CL,cs.CL cs.IR,ReGround: Grounding Reviewer Comments in Multimodal Evidence
 2609.11463,2026-09-10,cs.CV,cs.CV,BruNet: A Cross-Domain Transfer Framework for Bruise Segmentation
-2609.11470,2026-09-10,cs.LO,cs.LO quant-ph,Statistical Symmetry Release for Equivariant Quantum Learning
+2609.11470,2026-09-10,cs.LG,cs.LG quant-ph,Statistical Symmetry Release for Equivariant Quantum Learning
 2609.11474,2026-09-10,cs.IT,cs.IT math.IT,Fundamentals of Energy-Efficient Hardware Configurations for Wireless Links with Sleep Modes
 2609.11475,2026-09-10,cs.NI,cs.NI,IPv6 Hitlist Service: Lessons Learned From 10 Years of Operation
 2609.11476,2026-09-10,cs.RO,cs.RO,3D Euler-Angle Orientation Control for Two-Ray Fading Mitigation in Maritime Air-to-Sea Communications
@@ -15124,7 +15124,7 @@ id,created,primary_cat,categories,title
 2609.19531,2026-09-17,cs.DC,cs.DC cs.AI cs.PL,Detecting Soft Errors in Parallel Software with LLM-tuned Instruction Duplication
 2609.19533,2026-09-17,cs.RO,cs.RO,SLAMSqueezeBench: Comparing SLAM Systems under Resource Constraints
 2609.19537,2026-09-17,cs.DS,cs.DS,A $(1+1/\sqrt{2})$-Approximation for the Multiple-Depot Traveling Salesman Problem
-2609.19538,2026-09-17,cs.AI,cs.AI cs.MA,Agentic AI Networking for Heterogeneous Unmanned Aerial Systems in Low-Altitude Wireless Networks
+2609.19538,2026-09-17,cs.IT,cs.IT cs.AI cs.MA math.IT,Agentic AI Networking for Heterogeneous Unmanned Aerial Systems in Low-Altitude Wireless Networks
 2609.19539,2026-09-17,cs.LG,cs.LG cs.AI stat.ME stat.ML,Compressed Active Subspaces for Scalable Bayesian Inference
 2609.19541,2026-09-17,cs.RO,cs.RO,Navigate or Relocate? Planning Among Movable Obstacles in Unknown Environments
 2609.19542,2026-09-18,cs.CV,cs.CV cs.RO,PerSeM: Persistent Semantic Memory for Long-Horizon Open-Vocabulary UAV Mapping

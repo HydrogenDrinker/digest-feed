@@ -773,7 +773,7 @@ id,created,primary_cat,categories,title
 2411.06807,2025-12-05,cs.SD,cs.SD eess.AS,Wavehax: Aliasing-Free Neural Waveform Synthesis Based on 2D Convolution and Harmonic Prior for Reliable Complex Spectrogram Estimation
 2411.06890,2025-12-05,cs.LG,cs.LG stat.ML,SPARTAN: A Sparse Transformer World Model Attending to What Matters
 2411.07167,2025-12-17,cs.CV,cs.CV,Cascaded Dual Vision Transformer for Accurate Facial Landmark Detection
-2411.07449,2025-12-18,cs.CV,cs.CV cs.CR cs.LG,Tracing the Roots: Leveraging Temporal Dynamics in Diffusion Trajectories for Origin Attribution
+2411.07449,2025-12-18,cs.CR,cs.CR cs.CV cs.LG,Tracing the Roots: Leveraging Temporal Dynamics in Diffusion Trajectories for Origin Attribution
 2411.07576,2025-12-23,math.NA,math.NA cs.CE cs.CV cs.NA eess.IV,Multiscale Corrections by Continuous Super-Resolution
 2411.07892,2025-12-19,cs.CL,cs.CL cs.CY,Mapping the Podcast Ecosystem with the Structured Podcast Research Corpus
 2411.08464,2025-12-11,cs.AI,cs.AI cond-mat.mtrl-sci,A Generation Framework with Strict Constraints for Crystal Materials Design

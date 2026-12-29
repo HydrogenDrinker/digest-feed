@@ -1,5 +1,5 @@
 date,arxiv_id,title,upvotes,comments,github_stars,last_seen
-2026-12-25,2507.14503,Knowledge Distillation as Conditional Generation,2,2,10.0,2026-12-28
+2026-12-25,2507.14503,Knowledge Distillation as Conditional Generation,2,2,10.0,2026-12-29
 2026-12-23,2605.10764,"Break the Brake, Not the Wheel: Untargeted Jailbreak via Entropy Maximization",1,2,,2026-12-27
 2026-12-23,2607.27465,Efficient Ensemble Attack for Semantic Segmentation,1,2,,2026-12-27
 2026-12-21,2612.04365,Spinning Straw into Gold: Small Amounts of Synthetic Derivations Improve Reasoning in Instruction-Tuned Models,4,2,1.0,2026-12-25
@@ -51,8 +51,11 @@ date,arxiv_id,title,upvotes,comments,github_stars,last_seen
 2026-12-18,2612.26210,"SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",21,2,19.0,2026-12-22
 2026-12-18,2612.26425,Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators,6,2,,2026-12-22
 2026-12-22,2612.26994,"Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",5,2,,2026-12-26
+2026-12-28,2612.27098,"Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",13,2,14.0,2026-12-29
 2026-12-18,2612.27258,Understudy: Training-Free IP Protection for Text-to-Image Generation by Reference-Based Early Audit and Escalating Repair,5,2,0.0,2026-12-22
+2026-12-28,2612.27322,MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages,1,2,,2026-12-29
 2026-12-18,2612.27404,"COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",51,4,21.0,2026-12-22
+2026-12-29,2612.27445,Improving Generalist Policies via Contrastive Flow at Test-Time,4,1,,2026-12-29
 2026-12-18,2612.27478,PixelPrism: Efficient High-Res Pixel Diffusion with High-Fidelity Preview,4,2,3.0,2026-12-22
 2026-12-18,2612.27545,ULoC: A Sparse Foundation Model for the Unified Ladder of Causation,3,2,,2026-12-22
 2026-12-21,2612.27680,TurboReflect: Infrastructure Optimization for Efficient Agentic Reflection,3,3,2.0,2026-12-25
@@ -115,7 +118,7 @@ date,arxiv_id,title,upvotes,comments,github_stars,last_seen
 2026-12-21,2612.30467,Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging,4,2,,2026-12-25
 2026-12-23,2612.30616,THIRD-ARC: Diagnosing Perceptual Bottlenecks of LLM Agents in Interactive Games with Unknown Rules,1,2,0.0,2026-12-27
 2026-12-21,2612.30758,WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention,23,2,,2026-12-25
-2026-12-25,2612.30876,SpaceNeXt: Spatial Understanding Is All About Language-Geometry Consistency,6,2,0.0,2026-12-28
+2026-12-25,2612.30876,SpaceNeXt: Spatial Understanding Is All About Language-Geometry Consistency,6,2,0.0,2026-12-29
 2026-12-21,2612.30884,Remembering What Still Holds: Deploying Versioned Memory for Advertiser Support,1,3,17.0,2026-12-25
 2026-12-21,2612.30946,CoTWatch: Activation Oracles as Chain-of-Thought Monitors,11,2,0.0,2026-12-25
 2026-12-23,2612.30987,"One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates",21,2,,2026-12-27
@@ -133,19 +136,20 @@ date,arxiv_id,title,upvotes,comments,github_stars,last_seen
 2026-12-22,2612.31735,NusaStack: An Open Zero-PyTorch Sovereign Indonesian AI Suite and NusaBench 1.0 Zero-Leakage Benchmarks,0,2,,2026-12-26
 2026-12-22,2612.31817,From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift,4,3,0.0,2026-12-26
 2026-12-22,2612.31846,HistoDelta: Forecasting Serial Histology by Learning Only What Changes,1,2,,2026-12-26
-2026-12-25,2612.31909,BambooSR: Super-Resolving Dark Matter Detection with Physics-Aware Implicit Neural Representation,8,2,2.0,2026-12-28
-2026-12-25,2612.31967,Organizational AGI: From Autonomous Agents to Self-Evolving Organizations,62,3,63.0,2026-12-28
+2026-12-25,2612.31909,BambooSR: Super-Resolving Dark Matter Detection with Physics-Aware Implicit Neural Representation,8,2,2.0,2026-12-29
+2026-12-25,2612.31967,Organizational AGI: From Autonomous Agents to Self-Evolving Organizations,63,3,64.0,2026-12-29
 2026-12-24,2612.32044,Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning,64,4,67.0,2026-12-28
-2026-12-25,2612.32047,Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding,10,2,,2026-12-28
+2026-12-25,2612.32047,Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding,10,2,,2026-12-29
 2026-12-22,2612.32063,Reframing GUI Grounding as Intent-Level Object Detection,4,3,4.0,2026-12-26
 2026-12-22,2612.32148,ANCHOR Your Data: Grounded Synthetic Supervision with Unique Support for End-to-End Retrieval-Augmented Generation,1,2,0.0,2026-12-26
-2026-12-25,2612.32186,ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM,78,2,,2026-12-28
+2026-12-25,2612.32186,ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM,81,2,,2026-12-29
 2026-12-22,2612.32252,Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data,15,2,20.0,2026-12-26
 2026-12-22,2612.32296,The Evidence Is Not in the Pixels: Code-Rendered AI Video and the Limits of Artifact-Based Detection and Labeling,1,2,,2026-12-26
 2026-12-22,2612.32299,Rosace: Serving Many Few-Step Diffusion Models for Image Generation and Editing,2,2,,2026-12-26
 2026-12-22,2612.32326,MiaodaBench: Benchmarking End-to-End Application Construction,13,3,11.0,2026-12-26
 2026-12-22,2612.32383,LiveAct: A Lightweight Agentic Full-Duplex Speech-to-Speech Framework,3,2,5.0,2026-12-26
 2026-12-24,2612.32469,Aligning Agent Policies with Preferences: Human-Centered Interpretable Reinforcement Learning,3,2,,2026-12-28
+2026-12-28,2612.32646,Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences,8,2,,2026-12-29
 2026-12-22,2612.32684,Pixel Perceiver: Turning Latent Video Diffusion Transformers into Pixel-Space Generators,7,2,,2026-12-26
 2026-12-23,2612.32866,"ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels",0,5,10.0,2026-12-27
 2026-12-23,2612.33016,Generalization Beyond Coding: An Empirical Comparison of Coding Agents and Purpose-Built Agents,3,2,,2026-12-27
@@ -155,7 +159,7 @@ date,arxiv_id,title,upvotes,comments,github_stars,last_seen
 2026-12-23,2612.33171,PostTrainBench-Pro: How Well Can AI Agents Post-Train Domain-Level Capabilities under Controlled Compute?,6,2,,2026-12-27
 2026-12-22,2612.33569,Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation,8,2,20.0,2026-12-26
 2026-12-22,2612.33656,Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality,115,5,4.0,2026-12-26
-2026-12-25,2612.33738,SingVL: Strengthening and Unifying Specialist Capabilities in Vision-Language Models,7,2,11.0,2026-12-28
+2026-12-25,2612.33738,SingVL: Strengthening and Unifying Specialist Capabilities in Vision-Language Models,7,2,13.0,2026-12-29
 2026-12-24,2612.33904,The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian,0,2,14.0,2026-12-28
 2026-12-22,2612.33907,Clicking the Past: When Screen History Misdirects Computer-Use Agents,5,4,,2026-12-26
 2026-12-22,2612.33947,ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?,19,2,25.0,2026-12-26
@@ -167,9 +171,10 @@ date,arxiv_id,title,upvotes,comments,github_stars,last_seen
 2026-12-22,2612.34082,RealQ-Bench: Evaluating AI Agents on Core Tasks for Autonomous Quantum Laboratories,14,2,,2026-12-26
 2026-12-23,2612.34253,RepeatMem: Scope-Aware Retrieval for Scope-Complete Queries in Long-Horizon Agent Memory,6,2,3.0,2026-12-27
 2026-12-23,2612.34255,VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers,5,2,1.0,2026-12-27
-2026-12-25,2612.34280,Language Models as Observers of Their Own Bias,3,2,,2026-12-28
-2026-12-25,2612.34295,Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices,3,2,,2026-12-28
+2026-12-25,2612.34280,Language Models as Observers of Their Own Bias,3,2,,2026-12-29
+2026-12-25,2612.34295,Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices,3,2,,2026-12-29
 2026-12-22,2612.34300,UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommenders,6,2,,2026-12-26
+2026-12-28,2612.34357,Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule,55,2,60.0,2026-12-29
 2026-12-23,2612.34425,Reinforcing Memory-Based Search Agents via Retained-State Credit Assignment,4,2,4.0,2026-12-27
 2026-12-22,2612.34550,Ichnia: From General to Medical Deep Research,53,1,34.0,2026-12-26
 2026-12-22,2612.34577,LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans,45,2,36.0,2026-12-26
@@ -181,7 +186,7 @@ date,arxiv_id,title,upvotes,comments,github_stars,last_seen
 2026-12-23,2612.34997,Looking Is Not Using: Training-Free LLM Reranking via OV-Circuit Attribution,2,2,1.0,2026-12-27
 2026-12-22,2612.35038,Measuring progress in embodied AI for autonomous scientific experimentation,9,2,54.0,2026-12-26
 2026-12-23,2612.35112,med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement,64,2,74.0,2026-12-27
-2026-12-25,2612.35130,MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?,3,2,14.0,2026-12-28
+2026-12-25,2612.35130,MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?,4,2,19.0,2026-12-29
 2026-12-22,2612.35146,Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents,16,1,39.0,2026-12-26
 2026-12-23,2612.35151,Contrastive Self-Distillation from User Feedback,15,2,4.0,2026-12-27
 2026-12-22,2612.35160,SciDet-Bench: Benchmarking AI-Generated Text Detection in Academic Writing,8,1,6.0,2026-12-26
@@ -199,7 +204,8 @@ date,arxiv_id,title,upvotes,comments,github_stars,last_seen
 2026-12-23,2612.35514,Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots,61,2,,2026-12-27
 2026-12-22,2612.35519,OmegaLoop: Towards Scalable Deep Looping in Language Models,14,1,,2026-12-26
 2026-12-23,2612.35523,States Before Pixels: Large-scale Text-to-Video Generation in Representation Space,26,2,57.0,2026-12-27
-2026-12-25,2612.35524,Omni-Agent: Harnessing Agents for Any Modality,68,3,33.0,2026-12-28
+2026-12-25,2612.35524,Omni-Agent: Harnessing Agents for Any Modality,71,3,46.0,2026-12-29
+2026-12-28,2612.35525,TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models,4,2,7.0,2026-12-29
 2026-12-22,2612.35527,StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache,13,2,30.0,2026-12-26
 2026-12-23,2612.35528,Atlas: Persistent Spatial Memory for Map-Grounded World Generation,3,3,3.0,2026-12-27
 2026-12-23,2612.35593,MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction,91,6,1448.0,2026-12-27
@@ -216,27 +222,31 @@ date,arxiv_id,title,upvotes,comments,github_stars,last_seen
 2026-12-23,2612.36899,WorkX: A Privacy-first and Cost-efficient AI Assistant,100,2,95.0,2026-12-27
 2026-12-23,2612.36984,"NeuraTensor: Binary Spikes as the Input of a Selective State-Space Layer, and the Cost of a Narrow Surrogate Gradient",1,2,1.0,2026-12-27
 2026-12-23,2612.36998,Looping Can Improve LLM Self-Assessment,39,2,12.0,2026-12-27
-2026-12-25,2612.37025,R^2: Geometric Regressors Are Effective Point Cloud Registration Learners,1,2,12.0,2026-12-28
+2026-12-25,2612.37025,R^2: Geometric Regressors Are Effective Point Cloud Registration Learners,1,2,13.0,2026-12-29
 2026-12-24,2612.37032,Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation,34,2,14.0,2026-12-28
 2026-12-24,2612.37079,Parallelizing Flows for One-Pass Action Generation,91,2,95.0,2026-12-28
 2026-12-23,2612.37124,"MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters",1,2,3.0,2026-12-27
-2026-12-25,2612.37326,SafeJev: Toward Scalable Monitoring through Question-Conditioned Activation Monitoring,8,2,,2026-12-28
+2026-12-25,2612.37326,SafeJev: Toward Scalable Monitoring through Question-Conditioned Activation Monitoring,8,2,,2026-12-29
 2026-12-23,2612.37373,VAgentX: Unifying Video Agent Capabilities and Evaluation,2,2,2.0,2026-12-27
 2026-12-24,2612.37438,Roll-JEPA: Compressing the World Without Losing Control,8,2,669.0,2026-12-28
 2026-12-23,2612.37516,RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents,6,2,24.0,2026-12-27
 2026-12-23,2612.37522,"Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",29,2,38.0,2026-12-27
 2026-12-24,2612.37536,Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents,217,11,,2026-12-28
+2026-12-28,2612.37545,Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training,12,5,54.0,2026-12-29
 2026-12-23,2612.37602,AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation,30,2,4.0,2026-12-27
+2026-12-28,2612.37610,"Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",30,3,,2026-12-29
 2026-12-23,2612.37697,VoxWM: A Self-Evolving Voxel World Model,4,2,2.0,2026-12-27
 2026-12-23,2612.37715,Camsistency: Consistent Multi-Trajectory Video Re-Rendering via Training-Free Attention Routing,4,2,,2026-12-27
 2026-12-23,2612.37736,Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction,3,2,0.0,2026-12-27
 2026-12-23,2612.37737,VOVR: Effective Vision-Only Video Restoration,22,2,61.0,2026-12-27
 2026-12-23,2612.37744,Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE,44,2,58.0,2026-12-27
+2026-12-28,2612.37753,UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation,6,2,10.0,2026-12-29
 2026-12-23,2612.37754,EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations,5,2,7.0,2026-12-27
 2026-12-24,2612.37769,Who Is on the Pitch Matters: Skill-Aware Intention Forecasting from Broadcast Tracking in Soccer,1,2,1.0,2026-12-28
 2026-12-24,2612.37874,Neural Cellular Automata for Combinatorial Optimization,2,2,1.0,2026-12-28
-2026-12-25,2612.37946,Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems,6,2,,2026-12-28
-2026-12-25,2612.38130,Adaptive Gradient Descent Breaks the Silver Rate,10,2,1.0,2026-12-28
+2026-12-25,2612.37946,Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems,6,2,,2026-12-29
+2026-12-25,2612.38130,Adaptive Gradient Descent Breaks the Silver Rate,10,2,2.0,2026-12-29
+2026-12-28,2612.38166,AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills,1,2,,2026-12-29
 2026-12-24,2612.38228,Gated and Higher-Rank Delta Learning,5,2,8.0,2026-12-28
 2026-12-24,2612.38306,WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model,31,2,10.0,2026-12-28
 2026-12-24,2612.38446,JevBot: Embodied Decision Models as Efficient Robot-Use Agents,15,2,6.0,2026-12-28
@@ -244,21 +254,22 @@ date,arxiv_id,title,upvotes,comments,github_stars,last_seen
 2026-12-24,2612.38500,Imagining: Text-Only Training for Streaming Omni-Modal Interaction,19,2,44.0,2026-12-28
 2026-12-24,2612.38570,Memory as Program: Should Agents Run Their Experience Instead of Rereading It?,10,2,9.0,2026-12-28
 2026-12-24,2612.38632,Memor: Scaling Flexible Memory Decoding for Spatial Intelligence,10,2,133.0,2026-12-28
+2026-12-29,2612.38874,Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers,0,1,,2026-12-29
 2026-12-24,2612.38888,Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training,24,4,2.0,2026-12-28
 2026-12-24,2612.38896,Environment-Free Learning from Agent Trajectories with Bottleneck Upsampling,10,3,0.0,2026-12-28
-2026-12-25,2612.38897,LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence,32,2,1338.0,2026-12-28
-2026-12-25,2612.38977,CalibFlow: Self-Calibrated Spectral Flow for Training-Free Model Merging,7,2,47.0,2026-12-28
+2026-12-25,2612.38897,LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence,33,2,1355.0,2026-12-29
+2026-12-25,2612.38977,CalibFlow: Self-Calibrated Spectral Flow for Training-Free Model Merging,7,2,57.0,2026-12-29
 2026-12-24,2612.38982,SunyaWM: Dissolving Platonic Forms into Co-Arising State-Action Flow,10,2,1.0,2026-12-28
 2026-12-24,2612.39004,The Economic and Financial Foundational Ontology: From Economic Claims to Warranted Conclusions,1,2,0.0,2026-12-28
-2026-12-25,2612.39025,Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work,5,3,,2026-12-28
-2026-12-25,2612.39173,DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models,5,2,,2026-12-28
+2026-12-25,2612.39025,Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work,5,3,,2026-12-29
+2026-12-25,2612.39173,DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models,5,2,,2026-12-29
 2026-12-24,2612.39200,See2Work: Benchmarking Working Agents in Realistic Visual Workspaces,23,2,8.0,2026-12-28
-2026-12-28,2612.39241,"Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",3,1,,2026-12-28
+2026-12-28,2612.39241,"Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",16,4,5.0,2026-12-29
 2026-12-24,2612.39286,Motion-Equivariant Pseudo-Video Augmentation: Video-Style Generalization from a Single Static Polyp Dataset,0,2,1.0,2026-12-28
 2026-12-24,2612.39322,What Attention Attends to in Hyperbolic PDE Operator Learning with PITT,1,2,,2026-12-28
-2026-12-25,2612.39353,Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate,49,2,45.0,2026-12-28
+2026-12-25,2612.39353,Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate,49,2,49.0,2026-12-29
 2026-12-24,2612.39464,SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation,8,4,5.0,2026-12-28
-2026-12-25,2612.39578,"WorldVerse: Any Views To Compose, One World To Traverse",37,2,34.0,2026-12-28
+2026-12-25,2612.39578,"WorldVerse: Any Views To Compose, One World To Traverse",37,2,44.0,2026-12-29
 2026-12-24,2612.39594,Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness,2,2,,2026-12-28
 2026-12-24,2612.39604,Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs,9,2,28.0,2026-12-28
 2026-12-24,2612.39608,Polyphase Looped Language Models,16,2,10.0,2026-12-28
@@ -266,27 +277,39 @@ date,arxiv_id,title,upvotes,comments,github_stars,last_seen
 2026-12-24,2612.39633,The Geometry of Action-Induced Change in World Models,1,2,2.0,2026-12-28
 2026-12-24,2612.39690,Session Master Kit: Running a Long-Lived Autonomous Loop,0,4,19.0,2026-12-28
 2026-12-24,2612.39740,ALBUM: Asset Localization By Unified Matching,2,2,33.0,2026-12-28
-2026-12-25,2612.39741,DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts,7,2,2.0,2026-12-28
+2026-12-25,2612.39741,DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts,7,2,2.0,2026-12-29
 2026-12-24,2612.39766,WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?,234,12,1256.0,2026-12-28
-2026-12-25,2612.39800,From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets,11,2,,2026-12-28
-2026-12-25,2612.39846,Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space,10,2,,2026-12-28
-2026-12-28,2612.40074,"Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",8,1,0.0,2026-12-28
-2026-12-25,2612.40097,State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs,13,5,,2026-12-28
-2026-12-25,2612.40502,The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache,15,5,73.0,2026-12-28
-2026-12-25,2612.40532,WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?,4,2,12.0,2026-12-28
-2026-12-25,2612.40749,What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast,8,2,,2026-12-28
-2026-12-28,2612.40783,Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback,5,1,,2026-12-28
-2026-12-25,2612.40954,From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf,3,2,2.0,2026-12-28
-2026-12-25,2612.40964,MoRA-World: A World Robots Can Practice In,20,2,23.0,2026-12-28
-2026-12-25,2612.41052,"PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",0,2,,2026-12-28
-2026-12-25,2612.41057,Nesterov Policy Optimization,14,2,14.0,2026-12-28
-2026-12-25,2612.41084,World2Code: Rethinking the Role of Video Diffusion in Code World Models,3,2,,2026-12-28
-2026-12-25,2612.41229,Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites,4,4,1.0,2026-12-28
-2026-12-25,2612.41291,3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements,233,8,37.0,2026-12-28
-2026-12-25,2612.41332,CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows,12,4,14.0,2026-12-28
-2026-12-25,2612.41368,"RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",34,4,,2026-12-28
-2026-12-25,2612.41432,Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning,10,2,228.0,2026-12-28
-2026-12-25,2612.41441,Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?,15,2,18.0,2026-12-28
-2026-12-25,2612.41443,PixRenderer: VAE-Free Streaming Generative Reference Rendering,36,2,243.0,2026-12-28
-2026-12-25,2612.41450,RSIBench: Can AI Agents Improve Their Own Harnesses?,187,7,65.0,2026-12-28
-2026-12-25,2612.41454,WAM Beats VLA on Most Tasks in a Controlled Comparison,15,4,20.0,2026-12-28
+2026-12-25,2612.39800,From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets,11,3,,2026-12-29
+2026-12-25,2612.39846,Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space,10,2,,2026-12-29
+2026-12-28,2612.40074,"Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",10,2,1.0,2026-12-29
+2026-12-25,2612.40097,State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs,13,9,,2026-12-29
+2026-12-28,2612.40160,Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS,1,2,,2026-12-29
+2026-12-28,2612.40423,Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts,2,3,,2026-12-29
+2026-12-28,2612.40471,HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction,2,2,,2026-12-29
+2026-12-25,2612.40502,The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache,15,5,104.0,2026-12-29
+2026-12-25,2612.40532,WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?,4,2,15.0,2026-12-29
+2026-12-28,2612.40707,BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests,3,4,2.0,2026-12-29
+2026-12-25,2612.40749,What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast,8,2,,2026-12-29
+2026-12-28,2612.40750,UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs,3,2,8.0,2026-12-29
+2026-12-28,2612.40783,Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback,11,3,,2026-12-29
+2026-12-28,2612.40950,SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos,0,2,2.0,2026-12-29
+2026-12-25,2612.40954,From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf,3,2,2.0,2026-12-29
+2026-12-25,2612.40964,MoRA-World: A World Robots Can Practice In,21,2,44.0,2026-12-29
+2026-12-25,2612.41052,"PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",0,2,,2026-12-29
+2026-12-25,2612.41057,Nesterov Policy Optimization,16,2,18.0,2026-12-29
+2026-12-25,2612.41084,World2Code: Rethinking the Role of Video Diffusion in Code World Models,3,2,,2026-12-29
+2026-12-25,2612.41229,Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites,4,4,1.0,2026-12-29
+2026-12-25,2612.41291,3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements,241,8,50.0,2026-12-29
+2026-12-25,2612.41332,CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows,12,4,14.0,2026-12-29
+2026-12-28,2612.41334,NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale,15,3,26.0,2026-12-29
+2026-12-25,2612.41368,"RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",34,6,,2026-12-29
+2026-12-25,2612.41432,Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning,11,2,245.0,2026-12-29
+2026-12-25,2612.41441,Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?,15,2,18.0,2026-12-29
+2026-12-25,2612.41443,PixRenderer: VAE-Free Streaming Generative Reference Rendering,36,2,292.0,2026-12-29
+2026-12-28,2612.41448,Motion World Models for Robot Control,3,2,9.0,2026-12-29
+2026-12-25,2612.41450,RSIBench: Can AI Agents Improve Their Own Harnesses?,193,11,71.0,2026-12-29
+2026-12-25,2612.41454,WAM Beats VLA on Most Tasks in a Controlled Comparison,16,4,22.0,2026-12-29
+2026-12-28,2612.41456,One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction,87,3,73.0,2026-12-29
+2026-12-29,2612.41890,"Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",2,1,,2026-12-29
+2026-12-29,2612.42213,TerraWeld: Persistent 3D Worlds from Imperfect Generated Views,7,1,,2026-12-29
+2026-12-29,2612.42338,Code2World2Action: Code-Guided World Action Models,1,1,,2026-12-29

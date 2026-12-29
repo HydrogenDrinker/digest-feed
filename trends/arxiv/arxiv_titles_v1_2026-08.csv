@@ -17372,7 +17372,7 @@ id,created,primary_cat,categories,title
 2608.26899,2026-08-27,cs.AI,cs.AI,Counterfactual Bias Testing for Application Tracking System
 2608.26901,2026-08-27,physics.med-ph,physics.med-ph cs.CV cs.LG,Dose-PlanNet: Physics Based Radiotherapy Dose Prediction with Deep Learning
 2608.26902,2026-08-27,cs.CV,cs.CV,"Tether the Subject, Release the Scene: Query-Aware Memory Routing for Long-Horizon Autoregressive Video Generation"
-2608.26907,2026-08-27,stat.AP,stat.AP cs.CV cs.LO,Climate Physics Dynamic Matching
+2608.26907,2026-08-27,cs.LG,cs.LG cs.CV cs.LO physics.ao-ph stat.AP,Climate Physics Dynamic Matching
 2608.26912,2026-08-27,cs.PF,cs.PF cs.IT cs.NA math.IT math.NA,TOPIQ: Statistical Error Propagation for Quantity-of-Interest Prediction under Lossy Compression
 2608.26913,2026-08-27,math.NA,math.NA cs.NA,Stiff Norm Estimates for Variable-Stepsize Peer Two-Step Methods
 2608.26921,2026-08-27,cs.CV,cs.CV cs.CL,AraMS-28k: The Largest Publicly Released Line-Level Dataset of Historical Arabic Manuscripts with Margin and Insertion-Anchor Annotations
@@ -19295,7 +19295,7 @@ id,created,primary_cat,categories,title
 2609.00494,2026-08-31,cs.CL,cs.CL,Human-Anchored Factuality Evaluation with Strategic Annotation
 2609.00495,2026-08-31,cs.CL,cs.CL cs.AI,Beyond Token Positions: Safety Alignment Across Denoising Steps in Diffusion Language Models
 2609.00497,2026-08-31,eess.SY,eess.SY cs.SY,Decentralized and Equilibrium-Set-Oriented Stability Analysis and Control for Power Systems
-2609.00498,2026-08-31,cs.AI,cs.AI,Validity-Aware Jailbreak Evaluation for Large Language Models
+2609.00498,2026-08-31,cs.AI,cs.AI cs.CL cs.CR,Validity-Aware Jailbreak Evaluation for Large Language Models
 2609.00499,2026-08-31,cs.LO,cs.LO cs.CC math.LO,Subgroup Accessibility in Group Order Logic
 2609.01625,2026-08-05,cs.SI,cs.SI cs.CL cs.CY,Whose Judgments Count? Representation Gaps in Crowdsourced Content Moderation Produce Unequal Protection from Perceived Toxicity
 2609.01627,2026-08-07,cs.IR,cs.IR cs.AI,The Utility of LLMs in Recommender Systems Explanation Evaluation
