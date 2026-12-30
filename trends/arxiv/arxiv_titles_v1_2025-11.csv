@@ -13207,7 +13207,7 @@ id,created,primary_cat,categories,title
 2512.00769,2025-11-30,cs.LG,cs.LG astro-ph.GA,AI Agent for Source Finding by SoFiA-2 for SKA-SDC2
 2512.00772,2025-11-30,cs.IR,cs.IR cs.AI cs.DL,SHRAG: AFrameworkfor Combining Human-Inspired Search with RAG
 2512.00773,2025-11-30,cs.CV,cs.CV,DEJIMA: A Novel Large-scale Japanese Dataset for Image Captioning and Visual Question Answering
-2512.00777,2025-11-30,cs.RO,cs.RO cs.CV,Sign Language Recognition using Bidirectional Reservoir Computing
+2512.00777,2025-11-30,cs.RO,cs.RO cs.AI cs.CV,Sign Language Recognition using Bidirectional Reservoir Computing
 2512.00789,2025-11-30,cs.CL,cs.CL,Auxiliary-Hyperparameter-Free Sampling: Entropy Equilibrium for Text Generation
 2512.00792,2025-11-30,cs.LG,cs.LG,Estimating the Effective Rank of Vision Transformers via Low-Rank Factorization
 2512.00794,2025-11-30,cs.CV,cs.CV,PolarGS: Polarimetric Cues for Ambiguity-Free Gaussian Splatting with Accurate Geometry Recovery

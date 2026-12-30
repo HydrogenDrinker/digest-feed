@@ -4,4 +4,4 @@
 
 - Weekly brief: [weekly_2026-12-23](digests/weekly_2026-12-23.md)
 
-- Daily brief: [2026-12-29](digests/daily/2026-12-29.md)
+- Daily brief: [2026-12-30](digests/daily/2026-12-30.md)

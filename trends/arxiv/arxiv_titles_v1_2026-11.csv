@@ -30000,6 +30000,7 @@ id,created,primary_cat,categories,title
 2612.35749,2026-11-17,cs.CE,cs.CE cs.DC cs.LG cs.SY eess.SY math.OC,Towards a Modern Theory of Time Parallelization for Nonlinear ODEs
 2612.35755,2026-11-18,cs.LG,cs.LG cs.DC hep-ex physics.data-an,A CUDA-centric fixed-radius nearest-neighbor implementation for point clouds
 2612.35772,2026-11-19,cs.LG,cs.LG cs.CL,2DSD: Two-Dimensional Speculative Decoding for Looped Language Models
+2612.35877,2026-11-05,q-bio.QM,q-bio.QM cs.LG q-bio.GN stat.ML,Identifiable Feedback-Controlled Latent Flow for Unpaired Single-cell Spatio-Temporal Dynamics
 2612.35883,2026-11-06,q-bio.QM,q-bio.QM cs.AI cs.SY eess.SY,A Distributed Parameter Identification Approach for Habitat-Modulated Population Dynamics via Physics-Informed Neural Networks
 2612.36199,2026-11-11,cs.CR,cs.CR cs.LG,DeFusion: Decompiling Large Neural Networks from Optimized x86 Binaries
 2612.36653,2026-11-09,stat.AP,stat.AP cs.LG,Uncertainty-aware deep learning for downscaling air quality concentrations
@@ -30056,3 +30057,15 @@ id,created,primary_cat,categories,title
 2612.41120,2026-11-15,cs.CL,cs.CL cs.LG,Fine-Tuning Creates Confident Errors: Clarification Failure in Bengali - English Agricultural Question Answering
 2612.42284,2026-11-23,cs.LO,cs.LO,Formalizing Game and Fixpoint Logics: Translations and a Generalized Bekic Principle
 2612.42654,2026-11-26,cs.LO,cs.LO cs.CL,Hundreds of Times the Energy for Fewer Theorems: LLM Provers vs. Automated Theorem Provers in Computational Metaphysics
+2612.43596,2026-11-24,q-fin.RM,q-fin.RM cs.CL,Interpretable Reward Models Hopfield Energy for Financial Model Risk
+2612.43597,2026-11-22,cs.DL,cs.DL cs.CY,"Peer-review rationing at AI and computer-science conferences: policy trends, 2023-2026"
+2612.43598,2026-11-18,cs.DL,cs.DL cs.CV,Large language models predict which studies replicate by pattern recognition
+2612.43600,2026-11-14,cs.DL,cs.DL eess.SP,Human Body Communication: A Living Survey of Integrated Circuits and Channel Models
+2612.43602,2026-11-12,cs.DL,cs.DL,"Assessing Reported Mathematical Contributions in 719 AI-Generated Manuscripts: Difficulty, Proof Architecture, and Formalization Scope"
+2612.43605,2026-11-09,cs.DL,cs.DL,"Goodbye Lenin: Why the ""post-Soviet"" category no longer works in scientometrics"
+2612.43709,2026-11-24,q-bio.QM,q-bio.QM cs.AI,Scaling Context in Blood Glucose Prediction with Multi-task Transformers and Unified Clinical Tokenization
+2612.43718,2026-11-25,q-bio.QM,q-bio.QM cs.LG,"Toward a Foundation Model for NAION Risk Stratification in GLP-1 Receptor Agonist Users: Machine Learning, Graph Neural Networks and Synthetic Digital Twins Built from PubMed-Indexed Evidence"
+2612.43721,2026-11-25,q-bio.QM,q-bio.QM cs.CL cs.LG stat.AP,Beyond Global Shuffles: Auditing the Construct Validity of Clinical Measurement-Text Pairing Evaluations
+2612.43722,2026-11-27,q-bio.QM,q-bio.QM cs.CV cs.LG,Measuring molecular recoverability in pathology foundation models
+2612.43872,2026-11-26,cs.MA,cs.MA cs.CY cs.HC cs.SY eess.SY,"Nominal Independence: Correction, Corroboration, and Trust in LLM Multi-Agent Systems"
+2612.44952,2026-11-30,q-bio.QM,q-bio.QM cs.AI,AI-Driven Synthetic Biology and Drug Manufacturing Optimization: A Benchmark for Budgeted Design under Calibrated Uncertainty

@@ -7906,7 +7906,7 @@ id,created,primary_cat,categories,title
 2512.13717,2025-12-09,cs.LG,cs.LG cs.AI,Federated Few-Shot Learning for Epileptic Seizure Detection Under Privacy Constraints
 2512.13723,2025-12-13,cs.CY,cs.CY cs.AI,"Made-in China, Thinking in America:U.S. Values Persist in Chinese LLMs"
 2512.13724,2025-12-13,q-bio.QM,q-bio.QM cs.AI q-bio.NC,"Graph AI generates neurological hypotheses validated in molecular, organoid, and clinical systems"
-2512.13725,2025-12-24,cs.AI,cs.AI,Compressed Causal Reasoning: Quantization and GraphRAG Effects on Interventional and Counterfactual Accuracy
+2512.13725,2025-12-24,cs.AI,cs.AI cs.CL cs.LG,Compressed Causal Reasoning: Quantization and GraphRAG Effects on Interventional and Counterfactual Accuracy
 2512.13726,2025-12-13,cs.LG,cs.LG cs.AI,Time-Constrained Recommendations: Reinforcement Learning Strategies for E-Commerce
 2512.13728,2025-12-13,cs.LG,cs.LG cs.AI,CurvaDion: Curvature-Adaptive Distributed Orthonormalization
 2512.13729,2025-12-13,cs.LG,cs.LG cs.AI cs.CV,Composite Classifier-Free Guidance for Multi-Modal Conditioning in Wind Dynamics Super-Resolution

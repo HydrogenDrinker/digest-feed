@@ -20128,4 +20128,8 @@ id,created,primary_cat,categories,title
 2612.35587,2026-08-29,cs.DC,cs.DC cs.AI,LegitOnEdge: A Reliability Benchmark for Agentic LLMs on Edge Devices
 2612.39299,2026-08-31,cs.AI,cs.AI cs.CY,Using Epistemic Observability in Agentic Systems for Combating Hallucinations
 2612.39777,2026-08-31,cs.CY,cs.CY cs.DL cs.HC,HikmaTech: AI-Driven University of the Future Model for Autonomous Knowledge Institutions
+2612.43149,2026-08-23,cs.AR,cs.AR cs.DC,Occupancy-Aware Expert Dispatch for Single-GPU Mixture-of-Experts Layers: A Measurement and Analytical Modelling Study
+2612.43152,2026-08-30,cs.AR,cs.AR,Residual-Misprediction-Driven Agent Search for Fixed-Budget Branch Predictors
+2612.43611,2026-08-25,cs.DC,cs.DC,Revisiting Transputers with RISC-V
+2612.43612,2026-08-20,cs.DC,cs.DC,Yet Another Parallel BFS: A Machine-Checked Lock-Free Work-Handoff Protocol
 cs/0608061,2026-08-03,cs.DC,cs.DC cs.AR cs.PF,Concurrent Processing Memory
