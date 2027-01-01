@@ -17806,4 +17806,5 @@ id,created,primary_cat,categories,title
 2612.35557,2026-07-21,eess.SY,eess.SY cs.SY,Digital Twins for Manufacturing Machine Tools: Architecture and Validation Principles
 2612.35558,2026-07-23,eess.SY,eess.SY cs.SY,STELLAR-3D: A Structured Thermal- and Warpage-aware LLM-aided Floorplanning Framework for 3D ICs
 2612.35570,2026-07-29,physics.optics,physics.optics cs.CV cs.LG,Physics-Labeled Dataset and Benchmark for Diffractive Optical Element Mask Design
+2612.49503,2026-07-31,cs.PF,cs.PF cs.SE,Programming Strategies for Low-Latency Applications
 cs/0310060,2026-07-13,cs.CC,cs.CC,Machine-Checked Formalization of Earlier Arguments on $\mathbb{P}$ versus $\mathbb{NP}$ Using Isabelle/HOL
