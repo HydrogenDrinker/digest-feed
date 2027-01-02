@@ -1,0 +1,26 @@
+topic_id,name,size,off_field,is_bucket,works_recent,momentum_log2,abs_growth_pct_per_yr,rel_hit_2014_20,rel_hit_2021_24,hit_lo95_rel,impact_momentum_log2,se_log2,same_age_rel_nonai_log2,same_age_z_rel_nonai,top_author_share,top5_author_share_sum,deep_cut_done,label
+T10848,Advanced Multi-Objective Optimization Algorithms,mid,,,6920,-0.09172,9.325,2.453,2.813,2.717,0.1976,0.04107,0.6376,3.451,0.03267,0.1179,,steady
+T11063,Rough Sets and Fuzzy Logic,small,,,2615,-0.4994,-1.255,1.873,2.498,2.36,0.4153,0.06102,0.4136,2.232,0.06084,0.2655,,losing_share
+T11241,Advanced Malware Detection Techniques,mid,,,8892,0.08309,14.12,2.156,2.179,2.097,0.01511,0.04303,0.8316,4.662,0.008633,0.03789,,steady
+T13553,Age of Information Optimization,small,,,1761,0.06855,12.74,4.299,2.034,1.87,-1.079,0.1013,,,0.06651,0.2294,,quiet_high_impact
+T13038,Internet of Things and AI,mid,,"Systems & software: SE, cloud, web/mobile, SOA, IoT",7392,-0.002431,11.38,1.651,1.9,1.82,0.2027,0.05689,0.7263,3.794,0.01136,0.04304,,steady
+T12536,Topological and Geometric Data Analysis,small,,,2850,-0.009663,12.01,1.955,1.859,1.725,-0.07215,0.08261,,,0.02504,0.1091,,quiet_high_impact
+T12292,Graph Theory and Algorithms,small,,,3385,-0.3675,2.449,1.915,1.758,1.647,-0.1234,0.06422,-0.04865,-0.309,0.07947,0.2437,,steady
+T10142,Formal Methods in Verification,mid,,,6575,-0.3695,2.087,1.718,1.709,1.63,-0.007028,0.04626,0.01846,0.1254,0.02426,0.09633,,steady
+T13182,Quantum-Dot Cellular Automata,small,,,877,-0.6524,-4.535,1.72,1.705,1.508,-0.01158,0.1194,-0.1714,-1.069,0.1163,0.3907,,losing_share
+T10286,Information Retrieval and Search Behavior,mid,,"Core IS: retrieval, recommendation, data/web mining",7549,-0.2376,6.052,1.108,1.516,1.441,0.4523,0.04992,0.0474,0.3434,0.03387,0.1309,,steady
+T12122,Physical Unclonable Functions (PUFs) and Hardware Security,small,,,4034,-0.2286,5.648,2.047,1.449,1.354,-0.498,0.06658,0.3102,1.87,0.06128,0.1894,,quiet_high_impact
+T11504,Advanced Authentication Protocols Security,mid,,,5589,-0.423,0.9977,1.26,1.409,1.331,0.1623,0.05649,0.8053,4.378,0.05206,0.1886,,losing_share
+T11605,Visual Attention and Saliency Detection,small,,,2884,-0.294,3.998,1.279,1.366,1.259,0.0952,0.08227,0.2104,1.042,0.04781,0.1833,,quiet_high_impact
+T10803,Innovative Human-Technology Interaction,mid,,,8763,-0.2375,5.926,1.345,1.352,1.287,0.007648,0.04799,0.5686,3.872,0.02261,0.06929,,steady
+T11424,Security and Verification in Computing,mid,,,6782,-0.2496,5.54,1.436,1.348,1.275,-0.09065,0.05405,0.3045,2.096,0.01771,0.07642,,steady
+T11017,Chaos-based Image/Signal Encryption,mid,,,6441,-0.1369,7.776,1.448,1.323,1.251,-0.1292,0.05858,0.3853,2.045,0.04789,0.1322,,steady
+T13523,"Mathematics, Computing, and Information Processing",small,,,489,0.01118,12.99,0.9071,1.294,1.027,0.5129,0.2461,,,0.1094,0.4531,,steady
+T11498,Security in Wireless Sensor Networks,small,,,2737,-0.5144,-1.259,1.11,1.272,1.168,0.197,0.08024,0.6169,3.533,0.02123,0.07856,,losing_share
+T12479,Web Application Security Vulnerabilities,mid,,"Security, privacy & blockchain",5800,0.1471,16.27,0.9244,1.242,1.16,0.4256,0.07519,0.09969,0.7231,0.01521,0.05947,,steady
+T10720,Complexity and Algorithms in Graphs,mid,,,7479,-0.4824,-0.2792,1.302,1.205,1.142,-0.1111,0.05071,-0.6431,-5.186,0.02391,0.08369,,losing_share
+T10789,Interactive and Immersive Displays,small,,,3762,-0.5723,-2.541,1.11,1.111,1.028,0.001845,0.06945,0.8082,5.912,0.03004,0.1201,,losing_share
+T11707,Gaze Tracking and Assistive Technology,mid,,,5075,-0.2238,5.992,1.173,1.09,1.014,-0.1054,0.06951,0.7145,4.537,0.02905,0.1009,,steady
+T11309,Music and Audio Processing,mid,,,9018,0.004385,11.87,1.435,1.083,1.024,-0.4069,0.0554,0.7216,4.843,0.02271,0.0881,,steady
+T11612,Stochastic Gradient Optimization Techniques,mid,,,5759,-0.2723,4.901,1.672,1.072,1.001,-0.6412,0.06823,,,0.02789,0.08898,,steady
+T13913,Blockchain Technology in Education and Learning,small,education,"Security, privacy & blockchain",2012,0.2082,16.95,1.698,1.384,1.246,-0.2966,0.1384,,,0.0623,0.2164,,quiet_high_impact
