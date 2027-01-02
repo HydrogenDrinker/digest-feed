@@ -1,2 +1,22 @@
 date,arxiv_id,title,upvotes,comments,github_stars,last_seen
-2027-01-01,2612.48314,Compiling Omni-Modality via Unified Programmatic Representation,1,1,,2027-01-01
+2027-01-01,2609.37656,Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning,2,2,,2027-01-02
+2027-01-01,2612.36489,"Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations",0,1,,2027-01-02
+2027-01-01,2612.39189,MetaEnv: Learning to Build an Agent-Native World,37,2,0.0,2027-01-02
+2027-01-01,2612.41929,ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting,0,2,2.0,2027-01-02
+2027-01-01,2612.43762,In Search of Lost Consistency in Dataset Distillation,3,2,3.0,2027-01-02
+2027-01-01,2612.44359,webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?,21,5,20.0,2027-01-02
+2027-01-01,2612.47348,CausalMix: Benchmarking Hybrid Causal Discovery with Language Models,3,2,1.0,2027-01-02
+2027-01-01,2612.47860,HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models,3,2,,2027-01-02
+2027-01-01,2612.47935,Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies,13,2,,2027-01-02
+2027-01-01,2612.48018,"Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",1,2,,2027-01-02
+2027-01-01,2612.48314,Compiling Omni-Modality via Unified Programmatic Representation,9,2,2.0,2027-01-02
+2027-01-01,2612.48539,ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction,1,3,,2027-01-02
+2027-01-01,2612.49288,MatDuet: Agentic Procedural Material Extraction from Generative Video Models,1,2,88.0,2027-01-02
+2027-01-01,2612.49296,Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation,9,2,10.0,2027-01-02
+2027-01-01,2612.49350,PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning,1,2,,2027-01-02
+2027-01-01,2612.49429,"Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",2,2,,2027-01-02
+2027-01-01,2612.49973,ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design,27,2,0.0,2027-01-02
+2027-01-01,2612.50249,The Return of Classical Operators: Medical Image Segmentation in the LLM Era,2,2,,2027-01-02
+2027-01-01,2612.51060,ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks,2,2,1.0,2027-01-02
+2027-01-01,2612.51119,It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers,4,2,,2027-01-02
+2027-01-01,2612.51192,DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models,36,3,3.0,2027-01-02
